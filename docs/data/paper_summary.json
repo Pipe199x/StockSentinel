@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "started": "2026-11-11",
   "config_hash": "c3f2b4fc9bfd",
   "counts": {
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.006105086991387121,
+  "total_return": -0.005409226672871581,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -65,6 +65,10 @@
     {
       "date": "2026-12-01",
       "equity": 0.9938949130086129
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 0.9945907733271284
     }
   ],
   "recent_closed": [
@@ -130,13 +134,13 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.11648618129668789,
-    "backtest_expected_value": 0.007653912075085752,
+    "backtest_sr_per_trade": 0.042678115083576426,
+    "backtest_expected_value": 0.0020146422312265766,
     "backtest_cpcv_range": [
-      0.06390839940741812,
-      0.11455575046526974
+      0.009780485023536001,
+      0.06531038928263372
     ],
-    "backtest_cpcv_median": 0.08090050048520886,
+    "backtest_cpcv_median": 0.05321823869256493,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
@@ -148,17 +152,17 @@
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.48170353294438106,
-    "p_backtest": 0.553072625698324,
-    "trades_required": 384,
+    "p_breakeven": 0.4831325601013539,
+    "p_backtest": 0.50093808630394,
+    "trades_required": 6185,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 5.577653631284916,
+    "years_to_go": 90.1640712945591,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.007653912075085752,
+    "backtest_ev": 0.0020146422312265766,
     "points": [],
     "status": "collecting"
   },
