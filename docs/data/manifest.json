@@ -6,15 +6,15 @@
     "MSFT"
   ],
   "news": {
-    "last_updated_utc": "2026-12-03T15:03:04.038981+00:00",
-    "fetched_utc": "2026-12-03T15:02:25.171236+00:00",
-    "articles": 409,
-    "history_articles": 1483,
+    "last_updated_utc": "2026-12-04T02:28:42.557141+00:00",
+    "fetched_utc": "2026-12-04T02:28:26.775413+00:00",
+    "articles": 393,
+    "history_articles": 1512,
     "window_days": 15
   },
   "stocks": {
-    "last_updated_utc": "2026-12-02T23:17:51.633105+00:00",
-    "as_of": "2026-12-02",
+    "last_updated_utc": "2026-12-04T02:28:43.595304+00:00",
+    "as_of": "2026-12-03",
     "config_hash": "c3f2b4fc9bfd",
     "rows": 62700,
     "tickers": [
@@ -45,11 +45,11 @@
       "TLT"
     ],
     "price_window_days": 60,
-    "dsr": 0.4225
+    "dsr": 0.8081
   },
   "paper": {
-    "last_updated_utc": "2026-12-02T23:17:51.633105+00:00",
-    "as_of": "2026-12-02",
+    "last_updated_utc": "2026-12-04T02:28:43.595304+00:00",
+    "as_of": "2026-12-03",
     "counts": {
       "pending": 0,
       "open": 7,
