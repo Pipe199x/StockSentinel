@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-05T09:42:25.124635+00:00",
+  "as_of": "2026-12-05T20:28:07.352705+00:00",
   "window_days": 15,
   "articles": [
     {
-      "id": "5a30c039c01697f802fe04e0fde4e01adda56d0feaddc08901bd51381dbcafb6",
-      "published_at": "2026-12-05T08:55:02Z",
+      "id": "6a053bfd749dbb4392f6c49c6bc8c333b7ee934814ea7e823914195db251058b",
+      "published_at": "2026-12-05T19:18:02Z",
       "source": "The Motley Fool",
-      "title": "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1",
-      "summary": "The article argues that Magnificent Seven stocks, which drove S&P 500 records through AI, have recently been pressured by inflation, rate-hike worries, doubts about the pace of AI infrastructure spending, and Nvidia governance concerns involving Jensen Huang and a suspected Chinese spy. Despite this, the author sees the long-term AI story as intact and picks Alphabet as the best bargain, citing dominant Google Search share (about 90% worldwide), new AI-compatible ad formats, explosive Google Cloud growth (up 103% to $30 billion on $127 billion total revenue), in-house Gemini models and chips, and a forward P/E of about 22x, which offers a balance of stability and growth.",
-      "url": "https://www.fool.com/investing/2026/12/05/if-you-can-only-buy-1-magnificent-seven-stock-before-2027-make-it-this-1/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F879b82f7b8628f938ff020840832c8deefb5288c-2309x1299.jpg&w=1200&op=resize",
+      "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report?",
+      "summary": "Nvidia's stock has fallen nearly 27% in the past month amid a broader sell-off in semiconductor and AI stocks and governance turmoil around CEO Jensen Huang, who resigned, was replaced by interim CEO Colette Kress, and was reinstated 11 days later. The company's latest quarter was strong, with revenue up 103% to $115.8 billion, data center revenue at about 93% of the total, and the new Vera Rubin platform bringing in nearly $20 billion in its first shipment quarter. The author says Nvidia isn't a no-brainer buy because governance uncertainty will likely keep the stock volatile, though its valuation (about 16.2x earnings versus a three-year average of 48.5x) looks attractive. He advises current holders not to panic-sell and suggests new buyers consider dollar-cost averaging.",
+      "url": "https://www.fool.com/investing/2026/12/05/down-27-in-the-past-month-is-nvidia-a-no-brainer-buy-after-its-latest-earnings-report/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
       "raw_tickers": [
         "GOOGL",
         "NVDA"
@@ -27,8 +27,427 @@
         "NVDA"
       ],
       "sentiment": {
+        "label": "negative",
+        "score": 0.6498
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "f1ac822dbd0c7f462192dfbe50a7ef50721c3af621a57b01c5537aa4dddeae2c",
+      "published_at": "2026-12-05T19:17:02Z",
+      "source": "The Motley Fool",
+      "title": "Stock Market Turbulence: Here Are the 2 Portfolio Moves I Make Every Time the Market Falls",
+      "summary": "Reuben Gregg Brewer explains his two-step approach to market downturns: first, stay calm and avoid panic by holding a portfolio of quality, long-term dividend stocks he is comfortable owning through a bear market; second, buy more of those holdings when prices fall, since a good business becomes more attractive at a lower price. He cites Procter & Gamble, a Dividend King bought when its yield was high, and Simon Property Group, bought during the COVID-19 selloff. He also suggests the Schwab U.S. Dividend Equity ETF as a similar, low-effort option for investors who prefer not to pick individual stocks.",
+      "url": "https://www.fool.com/investing/2026/12/05/stock-market-turbulence-here-are-the-2-portfolio-moves-i-make-every-time-the-market-falls/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2e2d22021c9b82b24c1f49e96e47b7a53c9a6477-2119x1414.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG",
+        "SCHD",
+        "SPG",
+        "SPGpJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9134
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "52a773707410ffa653ba47e10d5052bc7f3a0af68f67cd0b664c0bb201b1be7f",
+      "published_at": "2026-12-05T18:55:02Z",
+      "source": "The Motley Fool",
+      "title": "3 Dividend Stocks to Double Up Before the End of the Year",
+      "summary": "After the Federal Reserve raised rates in September, many dividend stocks fell as investors shifted to fixed-income assets. The author argues this turbulent market may be a good time for long-term investors to add to reliable dividend payers. The three highlighted picks are Coca-Cola, a Dividend King with a high-margin business model and room for future dividend hikes; Target, a Dividend King whose turnaround is showing results, with comparable sales rising for three straight quarters; and Realty Income, a REIT with monthly dividends, a high occupancy rate, and a yield of about 5.4%.",
+      "url": "https://www.fool.com/investing/2026/12/05/3-dividend-stocks-to-double-up-before-the-end-of-the-year/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd142bc5a12ad70d730994c87ff7ef0bc29c02b6b-2121x1414.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AMZN",
+        "KO",
+        "WMT"
+      ],
+      "all_tickers": [
+        "AMZN",
+        "KO",
+        "O",
+        "TGT",
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN",
+        "KO",
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.3983
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "3c856766136840ec1cac0d13fb11bb1bcd3c334b14c05cedd99b32c5464117ce",
+      "published_at": "2026-12-05T18:30:02Z",
+      "source": "The Motley Fool",
+      "title": "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip.",
+      "summary": "Meta Platforms (META) is down about 5% this year, lagging the S&P 500, but the author argues the dip is a buying opportunity. Meta's advertising business keeps growing (26% year-over-year revenue growth in the third quarter), its Muse AI assistant is gaining users (10 million U.S. downloads in 40 days and over 2.5 million daily active users), and Zuckerberg has floated selling compute as a neocloud. A legal settlement of up to $18 billion with 52 attorneys general, more than half already expensed, removes a major overhang. At a 21 P/E, the stock is considered reasonably valued, and the author expects 2027 to be stronger than 2026.",
+      "url": "https://www.fool.com/investing/2026/12/05/meta-platforms-has-been-dead-money-this-year-here-s-why-you-should-buy-the-dip/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ba0446c48e1fb4f563d2dec955933c58799e2e4-1290x860.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN",
+        "META",
+        "METAM",
+        "SPCX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8925
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "782f735c2f2cdda96c0a94705a4c637d17283814dddc007f314157b87be6dc32",
+      "published_at": "2026-12-05T17:56:12Z",
+      "source": "The Motley Fool",
+      "title": "Why Cerebras Systems Stock Surged This Week",
+      "summary": "Cerebras Systems (CBRS) stock jumped 11.8% this week after announcing a multiyear AI inference partnership with Nvidia, which pairs Nvidia server racks for handling prompts with Cerebras CS-3 systems that generate output tokens. The stock remains down 72.7% from its 52-week high of $386.34 and briefly rose as much as 39% intraday before settling. Cerebras reported a $161.2 million net loss on $210.8 million revenue last quarter and holds $7.8 billion in cash, but trades at roughly 27x forward sales. The joint solution is expected on Cerebras Cloud before year-end, but competition from hyperscalers' custom chips and AMD/Arm, plus concerns over OpenAI's stalled revenue and Nvidia's export-control issues, keep the outlook uncertain.",
+      "url": "https://www.fool.com/coverage/market-movers/2026/12/05/why-cerebras-systems-stock-surged-this-week/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff93ec9440c0b06d27ff79eb93f69c4c45d6c5ecd-1290x860.png&w=1200&op=resize",
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "AMD",
+        "ARM",
+        "CBRS",
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9742
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "410e9b6ee8a54ad8f5bbd240ce58b2e0dfa3efeadcb769ac4b73624d8f8fda73",
+      "published_at": "2026-12-05T17:45:02Z",
+      "source": "The Motley Fool",
+      "title": "The Humanoid Robot Stock Nobody Is Talking About Could Be 2027's Biggest Winner",
+      "summary": "Agility Robotics (AGLT), which began trading on the Nasdaq in November, already has its Digit humanoid robots working in warehouses, including a GXO Logistics facility where they have moved over 100,000 storage containers. The company has about $300 million in conditional multiyear orders and plans to commercialize its fifth-generation robot, Digit 5, in 2027, with early customer access in the first half and broader availability by year-end. It also offers a robots-as-a-service model and has a Oregon plant capable of producing up to 10,000 robots a year. However, sales fell to about $361,000 for the first nine months of 2026, the net loss was $458.7 million (largely stock-based compensation), and cash burn nearly doubled to about $131.6 million, so the company may need more capital. The author sees 2027 revenue conversion as the key test.",
+      "url": "https://www.fool.com/investing/2026/12/05/the-humanoid-robot-stock-nobody-is-talking-about-could-be-2027s-biggest-winner/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F558f5d05d9d859f4d93d20f6267ddca5774f44db-3000x1999.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "GXO",
+        "NVDA",
+        "TSLA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.6034
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "06b5547dc825c0326208b8203f51dfe4862b6552dc9965d6a4fab2e9549f01ae",
+      "published_at": "2026-12-05T16:45:02Z",
+      "source": "The Motley Fool",
+      "title": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market",
+      "summary": "Fidelity Research is bullish on the U.S. economy for 2027, seeing little near-term recession risk and expecting AI hyperscalers to spend over $1.3 trillion on capex in 2027, up from $470 billion in 2025. Fidelity argues that even if AI investment slows, the rest of the economy could keep growing, since technology capex historically leads the broader economy. It also suggests future AI winners may be companies that adopt AI and build AI-native businesses rather than those building AI tools. Fidelity did not recommend specific stocks, but the article notes broad S&P 500 exposure via VOO or tech-heavy exposure via QQQ as options for investors who share this optimism.",
+      "url": "https://www.fool.com/investing/2026/12/05/fidelity-research-shows-3-reasons-why-2027-could-be-a-good-year-for-the-stock-market/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F064bc98a04b4765c7fecf6f972e3ea7d88c91c76-7952x5304.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN",
+        "META",
+        "METAM",
+        "QQQ",
+        "VOO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
         "label": "positive",
-        "score": 0.6882
+        "score": 0.8056
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "d227f72ede06f7bfe46a63bbfe82b25842cbff7a83d3e6bb3d9e147045708f40",
+      "published_at": "2026-12-05T16:27:02Z",
+      "source": "The Motley Fool",
+      "title": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027",
+      "summary": "Microsoft (MSFT) has fallen about 15% amid an AI-related sell-off, but the author views it as fairly valued with solid growth. Azure revenue rose 48% year over year in the first quarter of fiscal 2027, and total revenue grew 19%, the best since the AI race began in 2023. Operating margins continue to rise, and the stock trades at about 22 times operating profit, near the low end of its decade-long range. Assuming roughly 20% growth in 2027 including buybacks and margin gains, the author predicts a stock price of about $570 by year-end 2027, from roughly $475.",
+      "url": "https://www.fool.com/investing/2026/12/05/prediction-this-will-be-microsoft-s-stock-price-by-the-end-of-2027/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F704a433b15a6c8b0f36bf1b59e85fb698bbfb77a-3653x2033.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.4938
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "527e94dc8406ba7f362bce5ec5a1586636813f198e131b5edc39400997d8bee3",
+      "published_at": "2026-12-05T15:30:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Robotic Surgery Market to Reach USD 63.73 Billion by 2035 as OTTAVA Lands Its First U.S. Hospital and Hugo Wins General Surgery Clearance",
+      "summary": "The global robotic surgery market is estimated at USD 16.07 billion in 2026 and projected to reach USD 63.73 billion by 2035, a 16.54% CAGR. Growth is driven by minimally invasive surgery, chronic disease, and robotics expanding into general surgery. In November 2026, Medtronic's Hugo received FDA clearance for general surgery, and Johnson & Johnson's OTTAVA was installed at its first U.S. hospital, Memorial Hermann-Texas Medical Center. Stryker committed about USD 400 million to CMR Surgical's Versius distribution and option rights. Intuitive announced pricing cuts of 3% to 5% in instrument revenue per procedure on high-volume benign procedures, while orthopedic robotics continues to broaden. Key challenges include system cost, pricing pressure, operating-room constraints, and workforce training.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415947/0/en/robotic-surgery-market-to-reach-usd-63-73-billion-by-2035-as-ottava-lands-its-first-u-s-hospital-and-hugo-wins-general-surgery-clearance.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/01eb1f79-0c67-420b-b423-376619f975cd",
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "ISRG",
+        "JNJ",
+        "MDT",
+        "SNN",
+        "SYK",
+        "ZBH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.5476
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "46fc3d09f0414154a4bc2201ed0ef47692a4c67331de4c25435f780796194665",
+      "published_at": "2026-12-05T14:43:02Z",
+      "source": "The Motley Fool",
+      "title": "AbbVie vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
+      "summary": "The article compares AbbVie and Johnson & Johnson as healthcare investments heading into 2027. AbbVie has grown revenue about 11% on immunology drugs Skyrizi and Rinvoq, but faces patent cliffs and revenue concentration in two products; it trades at a lower forward P/E (20.6x vs. 24.1x). Johnson & Johnson is more diversified, pairing Innovative Medicine with a MedTech arm and generating about $19.7 billion in free cash flow, with a stronger balance sheet, though it faces significant talc litigation. The author concludes AbbVie is the better pick for 2027 based on its cheaper valuation and slightly faster expected growth.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/05/abbvie-vs-johnson-and-johnson-which-healthcare-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc23399e0a71714feff3d0b57dbbacf3f94162eee-2000x1200.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "ABBV",
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7164
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "f06e64518cec69120a24a3b5db7c423ad9c097f5f7b7167c8baa8cdbbe15a609",
+      "published_at": "2026-12-05T14:32:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Bragar Eagel & Squire, P.C. Announces that a Class Action Lawsuit Has Been Filed Against Build-A-Bear Workshop, Inc. and Encourages Investors to Contact the Firm",
+      "summary": "A securities class action has been filed against Build-A-Bear Workshop (NYSE: BBW) in the U.S. District Court for the Eastern District of Missouri on behalf of investors who bought shares between May 28, 2026 and August 26, 2026 and suffered losses. The lawsuit alleges the company made misleading statements, including that its guidance stayed overstated after a single 2026 guidance cut and that it overstated the strength of its relationship with Walmart. The lead plaintiff deadline is January 19, 2027.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415945/0/en/bragar-eagel-squire-p-c-announces-that-a-class-action-lawsuit-has-been-filed-against-build-a-bear-workshop-inc-and-encourages-investors-to-contact-the-firm.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/29481954-f2ff-4756-b5a9-d982a6497bd0",
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "BBW",
+        "EYPT",
+        "FRVO",
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9179
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "5fc33ff8b1e4ade7f4dd10265e1df83909599223bd4bd5a13c5f9addb9b52ada",
+      "published_at": "2026-12-05T12:15:02Z",
+      "source": "The Motley Fool",
+      "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
+      "summary": "The article argues the AI memory supercycle is far from over, with DRAM prices rising more than 400% from 2024 to 2026 according to JPMorgan Chase Global Research estimates. It highlights two memory stocks: Penguin Solutions, a smaller CXL memory maker with 68% year-over-year fourth-quarter growth, new hyperscaler customers, and raised fiscal 2027 revenue guidance of 40% at the midpoint; and Sandisk, a NAND flash producer that nearly quintupled revenue in its fiscal 2027 first quarter, trades at a 3.2 forward P/E versus the S&P 500's 17.7, and may have significant upside.",
+      "url": "https://www.fool.com/investing/2026/12/05/got-usd10000-unstoppable-growth-stocks-building-artificial-intelligence-ai-memory-supercycle/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7b9be34dc4ee3fd838ed2df3f672dff2c9d9800e-1300x731.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "AMJB",
+        "JPM",
+        "JPMpC",
+        "JPMpD",
+        "JPMpJ",
+        "JPMpK",
+        "JPMpL",
+        "JPMpM",
+        "MRVL",
+        "PENG",
+        "SNDK",
+        "VYLD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9386
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "c0ee8a58808db7a89670fbbe98d613e2d6e8f5cd6b60c2c2cc1b5998df5028f1",
+      "published_at": "2026-12-05T11:31:02Z",
+      "source": "The Motley Fool",
+      "title": "2 Oil Giants, 2 Different Bets Heading Into 2027. Which One Should You Buy?",
+      "summary": "ExxonMobil plans to raise capital spending to $28-30 billion in 2027 and repurchase $20 billion of shares, aiming for production of about 5 million barrels of oil equivalent per day to fuel growth. Chevron is taking a disciplined approach, budgeting $18.5-19.5 billion for 2027, cutting U.S. shale spending by 15% while keeping U.S. output above 2 million barrels per day and redirecting capital to international projects. Both companies generate strong free cash flow and pay growing dividends, and oil prices will likely drive their stock performance, as their total returns have historically been similar.",
+      "url": "https://www.fool.com/investing/2026/12/05/2-oil-giants-2-different-bets-heading-into-2027-which-one-should-you-buy/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa08dda2ef1db0b1a4b2a06b95162563f921c9d87-2121x1414.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "CVX",
+        "XOM"
+      ],
+      "all_tickers": [
+        "CVX",
+        "XOM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CVX",
+        "XOM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9213
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "50ff8531cfa86ba9dfddc3bc12f5181f2a7e1ec65ec9049980de79b0bc6c7b03",
+      "published_at": "2026-12-05T11:30:02Z",
+      "source": "The Motley Fool",
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
+      "summary": "Apple shares rose nearly 30% in 2026, outperforming the Nasdaq Composite, and the company is the world's largest by market value at about $5 trillion. Fiscal 2026 revenue grew 15% to $478.8 billion, helped by iPhone sales and services, even as the smartphone market shrinks. Analysts expect earnings growth to slow sharply to about 5% in fiscal 2027, with higher memory costs pressuring margins. With Apple trading at 39 times earnings versus 27 for the Nasdaq-100, and a median price target of $360 near the current price, the article suggests the stock may be priced for perfection and offer limited upside unless component costs fall.",
+      "url": "https://www.fool.com/investing/2026/12/05/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F555bc616da8133fd7ad0e3b0ad6e1736179972e4-1290x860.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9116
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "32c56c438bd896976cbeed2318a4a4e0e12f0d70d83943fa0816fa477ab7f735",
+      "published_at": "2026-12-05T11:17:02Z",
+      "source": "The Motley Fool",
+      "title": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
+      "summary": "Netflix expects revenue growth to slow for a fourth straight quarter to 11.5%, and its shares are down about 37% in 2026, though its margins and valuation are strong. Streaming makes up nearly all of Netflix's revenue, so a prolonged slowdown would hurt it. Amazon's streaming-related subscription services are only about 7% of its sales, while its AWS cloud unit grew 39% and drives most of its operating income. The author concludes Amazon is the stock that would hold up better if streaming growth keeps slowing, despite its higher price-to-earnings ratio.",
+      "url": "https://www.fool.com/investing/2026/12/05/netflix-vs-amazon-which-stock-holds-up-better-if-streaming-growth-keeps-slowing/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fad4d809a54b4f1270727fe15bd7b300374c2ea41-2000x1200.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN",
+        "NFLX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9273
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "18225bf19bb07b29b4db50247e7306a028efcbc927bfef9fd288740db4ac1d97",
+      "published_at": "2026-12-05T09:15:02Z",
+      "source": "The Motley Fool",
+      "title": "4 Dividend Stocks With Higher Yields Than Coca-Cola",
+      "summary": "Coca-Cola is a classic Dividend King with a 64-year dividend increase streak, but its yield has fallen to about 2.2% after a 38% year-to-date stock gain. The article highlights four higher-yielding alternatives. Procter & Gamble, a Dividend King with 70 years of increases, has strong brands and a 2.5% yield. Starbucks, with a 2.3% yield, is recovering under CEO Brian Niccol, with U.S. comparable sales up 7.9%. Kimberly-Clark offers a 4.8% yield after a Kenvue acquisition that investors have doubted. Nike, with a 4.5% yield, is struggling with sales declines but may offer passive income during its turnaround.",
+      "url": "https://www.fool.com/investing/2026/12/05/4-dividend-stocks-with-higher-yields-than-coca-cola/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe500e745d068a46ebf248b8fd6e115b0c45c634f-1440x960.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "KO",
+        "PG"
+      ],
+      "all_tickers": [
+        "KMB",
+        "KO",
+        "NKE",
+        "PG",
+        "SBUX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO",
+        "PG"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8568
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -63,34 +482,6 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "3f2c3c8f4c8ba6c677ecd4d96f867c3479d312932a31a904d70f190227635144",
-      "published_at": "2026-12-05T07:30:02Z",
-      "source": "The Motley Fool",
-      "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
-      "summary": "SpaceX (SPCX), which went public last June, is growing fast, with Q3 2026 revenue up 161% year over year, driven mainly by Starlink, whose subscribers nearly doubled to 13.6 million, and by an 830% jump in its AI Super Intelligence segment. Its roughly $1.8-1.9 trillion valuation makes a 100-fold rise to $1 million unlikely for a small investor starting today. The author suggests a steadier path: consistently investing about $833 a month alongside a $10,000 start, which could reach $1 million in 25 years at a 10% annualized return, and balancing growth stocks with blue chips.",
-      "url": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffa223dbf29d09693cbc24357a80a17ab367e6827-2560x1707.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "NVDA",
-        "SPCX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8134
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
       "id": "89905abfad0aa3b20440ef2a818840f9416ab12cac521aebbe41c97f78fb3698",
       "published_at": "2026-12-05T07:05:02Z",
       "source": "The Motley Fool",
@@ -111,44 +502,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.955
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "09c042c8a578fd84461568ae01b5f1c7a437ee156530951b359f16fc3297528c",
-      "published_at": "2026-12-05T06:35:02Z",
-      "source": "The Motley Fool",
-      "title": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up?",
-      "summary": "Nvidia's stock has fallen more than 40% from its October record of $239.24 to under $140, despite strong results: Q3 fiscal 2027 revenue rose 103% to $115.8 billion, and Q4 guidance is about $130 billion. The author sees a long-term opportunity as Nvidia expands into networking, CPUs, software, and full AI systems. Key risks include possible cuts to hyperscaler AI spending, competition from customers' custom chips, and key-person and governance concerns after Jensen Huang's brief resignation and reinstatement. The author says buying makes sense only for investors with strong long-term conviction, and advises building a position gradually.",
-      "url": "https://www.fool.com/investing/2026/12/05/nvidia-stock-is-down-more-than-40-is-it-time-to-load-up/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2cfd4e56575e2cd8176d6b2470cde5d9e5e75c84-4500x3000.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "META",
-        "METAM",
-        "MSFT",
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9408
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -202,35 +555,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.9412
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "91dba06e10d1e1adeff2682250373b4e27dd364a70e655dc6b8fef923ea71c6c",
-      "published_at": "2026-12-05T01:06:05Z",
-      "source": "The Motley Fool",
-      "title": "1 Reason IonQ Could Be the Best Quantum Computing Stock to Buy Before 2027",
-      "summary": "IonQ holds the top two-qubit gate fidelity on Entangled Future's tracker, with a 99.99% accuracy result announced in October 2025. Its third-quarter revenue rose 336% to $173.8 million, though nearly half came from the acquired chip foundry SkyWater, and management expects $505 million to $515 million for 2026. The business still lost $433 million from operations, and its net income came from a noncash warrant gain. The main risk is that the industry is shifting toward error-corrected logical qubits, where IonQ trails rivals like Quantinuum, which has eight logical qubits versus IonQ's zero.",
-      "url": "https://www.fool.com/investing/2026/12/04/1-reason-ionq-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F33502d8250148a8ae9a850821673088b574fb5a5-3840x2160.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "IONQ",
-        "QNT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5112
       },
       "sentiment_model": "ProsusAI/finbert"
     },
