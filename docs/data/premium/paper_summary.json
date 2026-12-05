@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "started": "2026-11-11",
   "config_hash": "c3f2b4fc9bfd",
   "counts": {
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.00491883753864697,
+  "total_return": -0.004751991023707158,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -73,6 +73,10 @@
     {
       "date": "2026-12-03",
       "equity": 0.995081162461353
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 0.9952480089762928
     }
   ],
   "positions": [
@@ -88,7 +92,7 @@
       "status": "open",
       "entry_date": "2026-11-12",
       "entry_price": 355.07000732421875,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -111,7 +115,7 @@
       "status": "open",
       "entry_date": "2026-11-12",
       "entry_price": 346.0199890136719,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -134,7 +138,7 @@
       "status": "open",
       "entry_date": "2026-11-12",
       "entry_price": 277.0,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -157,7 +161,7 @@
       "status": "open",
       "entry_date": "2026-11-12",
       "entry_price": 86.93000030517578,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -180,7 +184,7 @@
       "status": "open",
       "entry_date": "2026-11-13",
       "entry_price": 79.3,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -203,7 +207,7 @@
       "status": "open",
       "entry_date": "2026-11-17",
       "entry_price": 28.48,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -226,7 +230,7 @@
       "status": "open",
       "entry_date": "2026-11-19",
       "entry_price": 49.31,
-      "last_checked": "2026-12-03",
+      "last_checked": "2026-12-04",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -301,13 +305,13 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.09070031008505754,
-    "backtest_expected_value": 0.007108745263451798,
+    "backtest_sr_per_trade": 0.09069921759021564,
+    "backtest_expected_value": 0.0071087441827230105,
     "backtest_cpcv_range": [
-      0.022305746879706056,
-      0.060550909117161184
+      0.022305700424045744,
+      0.06055089355980296
     ],
-    "backtest_cpcv_median": 0.04760734645611421,
+    "backtest_cpcv_median": 0.047607430015216376,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
@@ -319,7 +323,7 @@
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.4697737115948267,
+    "p_breakeven": 0.46977372067133527,
     "p_backtest": 0.533210332103321,
     "trades_required": 486,
     "live_trades": 0,
@@ -329,7 +333,7 @@
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.007108745263451798,
+    "backtest_ev": 0.0071087441827230105,
     "points": [],
     "status": "collecting"
   },
@@ -338,48 +342,48 @@
     {
       "ticker": "HD",
       "signal_date": "2026-11-11",
-      "sessions_elapsed": 15,
-      "pnl_sigma": -0.005093884758732326,
+      "sessions_elapsed": 16,
+      "pnl_sigma": 0.04380561817181615,
       "p_entry": 0.5819945931434631,
-      "n_similar": 362,
-      "p_tp_now": 0.016574585635359115,
-      "p_profit_now": 0.46685082872928174
+      "n_similar": 240,
+      "p_tp_now": 0.0,
+      "p_profit_now": 0.45
     },
     {
       "ticker": "JPM",
       "signal_date": "2026-11-11",
-      "sessions_elapsed": 15,
-      "pnl_sigma": -0.8328205776176503,
+      "sessions_elapsed": 16,
+      "pnl_sigma": -0.9343113017323618,
       "p_entry": 0.6171746253967285,
-      "n_similar": 398,
+      "n_similar": 260,
       "p_tp_now": 0.0,
-      "p_profit_now": 0.1407035175879397
+      "p_profit_now": 0.03076923076923077
     },
     {
       "ticker": "MCD",
       "signal_date": "2026-11-11",
-      "sessions_elapsed": 15,
-      "pnl_sigma": 0.1724968390477666,
+      "sessions_elapsed": 16,
+      "pnl_sigma": 0.3294689625812335,
       "p_entry": 0.5076612830162048,
-      "n_similar": 430,
-      "p_tp_now": 0.06046511627906977,
-      "p_profit_now": 0.786046511627907
+      "n_similar": 295,
+      "p_tp_now": 0.010169491525423728,
+      "p_profit_now": 0.847457627118644
     },
     {
       "ticker": "NEE",
       "signal_date": "2026-11-11",
-      "sessions_elapsed": 15,
+      "sessions_elapsed": 16,
       "pnl_sigma": 0.07818430943792708,
       "p_entry": 0.5171687602996826,
-      "n_similar": 362,
-      "p_tp_now": 0.016574585635359115,
-      "p_profit_now": 0.46685082872928174
+      "n_similar": 240,
+      "p_tp_now": 0.0,
+      "p_profit_now": 0.45
     },
     {
       "ticker": "TLT",
       "signal_date": "2026-11-12",
-      "sessions_elapsed": 14,
-      "pnl_sigma": -0.22193748591214815,
+      "sessions_elapsed": 15,
+      "pnl_sigma": -0.47113045255035224,
       "p_entry": 0.5009915828704834,
       "n_similar": 398,
       "p_tp_now": 0.010050251256281407,
@@ -388,22 +392,22 @@
     {
       "ticker": "PFE",
       "signal_date": "2026-11-16",
-      "sessions_elapsed": 12,
-      "pnl_sigma": 0.07888690747448701,
+      "sessions_elapsed": 13,
+      "pnl_sigma": -0.1873564052519049,
       "p_entry": 0.5018745064735413,
-      "n_similar": 362,
-      "p_tp_now": 0.016574585635359115,
-      "p_profit_now": 0.46685082872928174
+      "n_similar": 398,
+      "p_tp_now": 0.010050251256281407,
+      "p_profit_now": 0.32914572864321606
     },
     {
       "ticker": "BAC",
       "signal_date": "2026-11-18",
-      "sessions_elapsed": 10,
-      "pnl_sigma": 0.49027292159143643,
+      "sessions_elapsed": 11,
+      "pnl_sigma": 0.6761456226343442,
       "p_entry": 0.6588156819343567,
-      "n_similar": 551,
-      "p_tp_now": 0.15245009074410162,
-      "p_profit_now": 0.7023593466424682
+      "n_similar": 397,
+      "p_tp_now": 0.19899244332493704,
+      "p_profit_now": 0.8690176322418136
     }
   ]
 }

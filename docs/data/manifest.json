@@ -6,17 +6,17 @@
     "MSFT"
   ],
   "news": {
-    "last_updated_utc": "2026-12-04T20:48:50.632761+00:00",
-    "fetched_utc": "2026-12-04T20:48:08.675859+00:00",
-    "articles": 422,
-    "history_articles": 1543,
+    "last_updated_utc": "2026-12-05T09:42:25.158138+00:00",
+    "fetched_utc": "2026-12-05T09:41:52.507706+00:00",
+    "articles": 408,
+    "history_articles": 1565,
     "window_days": 15
   },
   "stocks": {
-    "last_updated_utc": "2026-12-04T02:28:43.595304+00:00",
-    "as_of": "2026-12-03",
+    "last_updated_utc": "2026-12-05T09:42:26.578167+00:00",
+    "as_of": "2026-12-04",
     "config_hash": "c3f2b4fc9bfd",
-    "rows": 62700,
+    "rows": 62725,
     "tickers": [
       "AAPL",
       "MSFT",
@@ -48,8 +48,8 @@
     "dsr": 0.8081
   },
   "paper": {
-    "last_updated_utc": "2026-12-04T02:28:43.595304+00:00",
-    "as_of": "2026-12-03",
+    "last_updated_utc": "2026-12-05T09:42:26.578167+00:00",
+    "as_of": "2026-12-04",
     "counts": {
       "pending": 0,
       "open": 7,
