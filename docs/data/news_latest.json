@@ -1,7 +1,553 @@
 {
-  "as_of": "2026-12-05T20:28:07.352705+00:00",
+  "as_of": "2026-12-06T20:29:18.362263+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "64edc41539455cb51259d48d438d6fe663227fec74b7952609b7014ebd13099e",
+      "published_at": "2026-12-06T19:55:47Z",
+      "source": "The Motley Fool",
+      "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
+      "summary": "Semafor reported that Nvidia is expected to delay its Form 10-Q for the quarter ended Oct. 25, and the stock fell about 7% on Friday. No reason has been given yet. In 2006, Nvidia missed a 10-Q deadline during a review of its stock option grants; that episode lasted about 11 weeks, ended with restated financials, and included no finding against management. The author notes today's situation differs because investors don't yet know the cause, which reportedly involves export-control investigations and a CEO who resigned and returned within two weeks. He is waiting to learn the explanation before considering a purchase.",
+      "url": "https://www.fool.com/investing/2026/12/06/nvidia-is-expected-to-miss-its-10-q-deadline-here-s-what-happened-the-last-time-in-2006/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9617
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "25771c8250dd0183aef13392d763dea094d9884868b20639e96f709f080436aa",
+      "published_at": "2026-12-06T19:35:02Z",
+      "source": "The Motley Fool",
+      "title": "Warren Buffett Turned $1.3 Billion Into More Than $37 Billion With 1 Stock You Already Know",
+      "summary": "Berkshire Hathaway has held its 400 million Coca-Cola shares since buying them for about $1.3 billion, and the stake is now worth roughly $37.8 billion, about 29 times cost. Coca-Cola paid $816 million in dividends in 2025 alone, equal to 63% of the original cost. Greg Abel, Berkshire's new CEO, named Coca-Cola as a company expected to compound for decades. However, after a roughly 35% rally in 2026, Coca-Cola trades near 28 times earnings with a dividend yield of only about 2.2%, so new buyers face a much less compelling entry point than Berkshire did, though the stock may still be attractive.",
+      "url": "https://www.fool.com/investing/2026/12/06/warren-buffett-turn-usd1-3-billion-into-usd37-billion-with-stock-you-already-know-ko/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fba68a2d7f45455d4435557fffbbb4894b329bc4d-3600x2396.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "BRK.A",
+        "BRK.B",
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.6961
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "7c0de871b2fc4ba3b2320fd3bf5ff36c7d758bda181c44474184c5b1fb8d1b2b",
+      "published_at": "2026-12-06T18:46:34Z",
+      "source": "The Motley Fool",
+      "title": "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
+      "summary": "Elon Musk posted on X that Google has expressed interest in renting more computing power from SpaceX, but no contract has been signed and Musk gave no details on size or timing. Google already pays SpaceX about $920 million per month for roughly 110,000 Nvidia chips under a deal running from October 2026 through June 2029, and SpaceX's AI segment now generates over half its revenue, with Anthropic accounting for 34.5% of sales. Google has described its current deal as short-term bridge capacity, and either side can cancel after Dec. 31 with 90 days' notice. With a $1.8 trillion market cap and about 54 times trailing sales, the author considers SpaceX expensive and would prefer a lower price, recommending investors watch whether Google commits to more compute and whether customer concentration falls.",
+      "url": "https://www.fool.com/investing/2026/12/06/elon-musk-says-google-wants-more-spacex-compute-here-s-what-he-didn-t-say/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6b417004f6f88493a9efe0aaabf03a1d914ee525-1290x860.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "GOOGL",
+        "NVDA"
+      ],
+      "all_tickers": [
+        "ANT",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN",
+        "NVDA",
+        "SPCX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL",
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7422
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "d18003e729715edba8fbe8138546f2023ed554e6ce1316760e813715013022df",
+      "published_at": "2026-12-06T18:30:02Z",
+      "source": "The Motley Fool",
+      "title": "2 Top Cloud Stocks to Buy for 2027 and Beyond",
+      "summary": "The article argues that cloud computing still has substantial growth ahead, since Andy Jassy says 85% of IT spending remains on-premises. It recommends Amazon, whose AWS segment grew 39% year over year to $46 billion in Q3 with a $578 billion backlog and drives most of the company's operating income despite heavy AI-related spending. It also recommends Alphabet, whose Google Cloud revenue rose 103% to $30.7 billion in Q3 with a $561 billion backlog, while noting the stock has lagged the market this year due to AI spending and negative free cash flow.",
+      "url": "https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa2d6e2dcd13f25cd4145724525e89299d40855cd-1290x860.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AMZN",
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "AMZN",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN",
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8433
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "86291786cd925f8f8b9ce4a72f9dd86650269eb302061a575f179c8edcfe4c5e",
+      "published_at": "2026-12-06T17:51:02Z",
+      "source": "The Motley Fool",
+      "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
+      "summary": "Motley Fool analyst Matt DiLallo compares Anthropic (around $121, near its record high) and Nvidia (around $139, about 42% below its October record). Anthropic's revenue is growing extraordinarily fast, reaching $17 billion in Q3 2026, but it posts large operating losses, has committed to $895.4 billion in computing spending, and trades at a valuation that already assumes enormous success. Nvidia is highly profitable, with Q3 fiscal 2027 revenue up 103% to $115.8 billion and a forward valuation under 15 times trailing earnings. Based on his five-year scenario models, DiLallo would buy Nvidia first and watch Anthropic for a price below $70, while noting risks for both, including slowing AI infrastructure spending for Nvidia and leadership challenges.",
+      "url": "https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F73fbd05091fd99a4bb6d995f0e43a8782bf43b6f-1280x854.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "ANT",
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7541
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "f6df3e653200acf84c99ff90ecbe67324412b614fd91d00a60045538db6c8949",
+      "published_at": "2026-12-06T17:38:02Z",
+      "source": "The Motley Fool",
+      "title": "Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now?",
+      "summary": "AI stocks sold off in November as investors grew concerned about the high cost of AI infrastructure, uncertain returns on data center spending, and the cost and availability of financing. The article advises investors not to abandon AI stocks but to be more selective. It recommends favoring established firms with strong balance sheets and positive cash flow over speculative companies that rely on external financing, tracking the actual returns on AI spending through metrics like capital expenditures, margins, and free cash flow, and not buying a stock just because its price has fallen, since valuation may have risen as earnings expectations drop. Dollar-cost averaging can help, but averaging down into a deteriorating business can make losses worse.",
+      "url": "https://www.fool.com/investing/2026/12/06/artificial-intelligence-stocks-are-crashing-what-should-investors-do-now/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23e2dbc24ee49a9a8d4caa807f00da12556948ac-8256x5504.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8398
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "ade815c09dffca0c667a0d5f51411f50bd10bc8db8dbe88bffdb54c16ad9e9a3",
+      "published_at": "2026-12-06T17:00:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Bank of America Corporation (NYSE: BAC) — Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+      "summary": "Bronstein, Gewirtz & Grossman, LLC announced a securities class action against Bank of America on behalf of investors who bought BAC securities between August 1, 2025 and October 13, 2026. The complaint alleges Bank of America's Bank Secrecy Act and anti-money laundering compliance program had systemic weaknesses, failed to adequately remediate deficiencies after the 2024 Consent Order, had sanctions compliance gaps, and that the company's statements about these issues and related costs and penalties were misleading. The lead plaintiff deadline is December 15, 2026. The announcement is a law firm solicitation, and the allegations are unproven.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/06/3415995/9788/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-bank-of-america-corporation-nyse-bac-investors-who-suffered-losses-are-encouraged-to-contact-the-fir.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/60f856c5-87a3-4ed5-8a7e-c79d51a4afea",
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC",
+        "BACpB",
+        "BACpE",
+        "BACpK",
+        "BACpL",
+        "BACpM",
+        "BACpN",
+        "BACpO",
+        "BACpP",
+        "BACpQ",
+        "BACpS",
+        "BMLpG",
+        "BMLpH",
+        "BMLpJ",
+        "BMLpL",
+        "MERpK"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9173
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "249a0f18cc61934ef39f588ca452666fda7f54405770c6b68a848785fbfa30a7",
+      "published_at": "2026-12-06T17:00:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Build-A-Bear Workshop, Inc. (NYSE: BBW) — Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+      "summary": "A class action lawsuit has been filed against Build-A-Bear Workshop, Inc. on behalf of investors who bought or acquired its securities between May 28, 2026 and August 26, 2026. The complaint alleges the company continued to provide overstated guidance after reducing its 2026 outlook and misled investors about the strength of its relationship with Walmart. Affected investors have until January 19, 2027, to seek appointment as lead plaintiff, though they can share in any recovery without serving in that role.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/06/3415994/9788/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-build-a-bear-workshop-inc-nyse-bbw-investors-who-suffered-losses-are-encouraged-to-contact-the-firm.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/60f856c5-87a3-4ed5-8a7e-c79d51a4afea",
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "BBW",
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9188
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "b1e7d9a546dc8aa0428b82b5e1a71b541fe96e56d6916c03a6af96ab86c3291e",
+      "published_at": "2026-12-06T14:30:02Z",
+      "source": "The Motley Fool",
+      "title": "Tech Sell-Off: The 1 \"Magnificent Seven\" Stock Most Likely to Double by 2030",
+      "summary": "Brett Schafer argues Amazon is undervalued despite shares trailing the S&P 500 over five years and a tech sell-off. He points to AWS growing 39% year over year to $46 billion in quarterly revenue, fueled by a large AI-driven backlog, and to steady North American e-commerce growth with improving margins. Projecting AWS ARR growth of 30% a year and e-commerce margin expansion to 10%, he estimates 2030 operating earnings near $248 billion. Assuming a multiple of about 20 times earnings, he concludes Amazon's market cap could double to $5.5 trillion, with its stock price doubling as well.",
+      "url": "https://www.fool.com/investing/2026/12/06/tech-sell-off-the-1-magnificent-seven-stock-most-likely-to-double-by-2030/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc2ac81e49a60bcf94bc1093d77d47ac08c19d46b-1865x1294.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9523
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "9f39daaea8479905d0f852d987b883a977f8b75c598777f2b43d4a6807adeea0",
+      "published_at": "2026-12-06T13:19:02Z",
+      "source": "The Motley Fool",
+      "title": "C3.ai Just Delivered More Bad News for Investors",
+      "summary": "C3.ai reported a 29% year-over-year revenue decline to $53.2 million for its fiscal 2027 second quarter and guided to as little as $47 million for the third quarter, signaling further weakness. Revenue has shrunk since founder Thomas Siebel stepped away for health reasons in September 2025, and although he has returned, the decline continues. The company lost $176.9 million on a GAAP basis in the first half of fiscal 2027 and holds $636.9 million in cash, enough to cover near-term losses but limiting its ability to raise funds at a low share price. The stock, near an all-time low, trades at a P/S ratio of about 4.5, which the author considers slightly more expensive on a forward basis given expected revenue declines through fiscal 2028. The author sees C3.ai as not a buy until revenue growth resumes, amid intense competition from Anthropic, OpenAI, and cloud providers.",
+      "url": "https://www.fool.com/investing/2026/12/06/c3-ai-just-delivered-more-bad-news-investors/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb1ecf048dffd7a835b749e7a059ebf7b09861067-2000x1333.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AMZN",
+        "MSFT"
+      ],
+      "all_tickers": [
+        "AI",
+        "AMZN",
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN",
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.974
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "6e777a5099d40b7df1b41013bab2996a1727d2618a9d2ea2d0cd77d77f7d60dd",
+      "published_at": "2026-12-06T09:02:02Z",
+      "source": "The Motley Fool",
+      "title": "Warren Buffett's Legacy: This Investment Is a Key Part of It and Is One He Recommended for All Investors",
+      "summary": "Following Warren Buffett's death on Dec. 1 at age 96, the article highlights his recommendation that all investors hold a low-cost S&P 500 index fund alongside stock picking. Buffett praised American business and said a low-cost S&P 500 index fund achieves the goal of owning a cross-section of companies likely to do well. He also instructed that 90% of his cash go into an S&P 500 index fund for his wife after his death. The article points to the Vanguard S&P 500 ETF (VOO) as a low-cost option with a 0.03% expense ratio.",
+      "url": "https://www.fool.com/investing/2026/12/06/warren-buffett-s-legacy-this-investment-is-a-key-part-of-it-and-is-one-he-recommended-for-all-investors/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff02a2f3bf4ae18595979874dc2ffefd81d68ed79-5580x3720.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "BRK.A",
+        "BRK.B",
+        "KO",
+        "VOO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8208
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "289caa473133334dd24a636c483a2bd860f27c89f6aaae55fa0086c81a6528eb",
+      "published_at": "2026-12-06T06:44:23Z",
+      "source": "The Motley Fool",
+      "title": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
+      "summary": "Qualcomm's fourth-quarter fiscal 2026 earnings call (Nov. 4, 2026) showed the chipmaker diversifying beyond smartphones. Custom accelerator shipments to Amazon Web Services began in October, with a target of $15 billion in data center revenue by fiscal 2029. Automotive revenue reached an annualized run rate of about $8 billion, above the $7 billion management expected, with fourth-quarter automotive revenue up nearly 90% year over year. Multiyear licensing renewals with Apple, Huawei, and Transsion stabilize its high-margin QTL licensing revenue. Management expects nonhandset chip sales to exceed 50% of chip sales in fiscal 2027, though investments in data center growth are pressuring near-term gross margins.",
+      "url": "https://www.fool.com/earnings/takeaways/2026/12/06/qualcomm-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL",
+        "QCOM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9586
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "20feb4ff2d1de0c2f4da37b0630fb9b6b17911257bb71f9cde568f9ac2764e30",
+      "published_at": "2026-12-06T03:35:02Z",
+      "source": "The Motley Fool",
+      "title": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
+      "summary": "Elon Musk and Jensen Huang have both highlighted electricity as AI's key bottleneck, as data centers strain grids and draw public and political pushback over power costs. The article suggests three ways to invest in the power theme: NextEra Energy, a large utility leaning into AI demand through its regulated and clean energy businesses and its planned Dominion Energy acquisition; Bloom Energy, whose fuel cells let AI companies bring their own power and whose sales rose 138% year over year, though it is highly volatile; and Caterpillar, whose generators and construction equipment serve data center buildouts, with more diversified and conservative appeal. The author notes that AI spending slowdowns are a risk for all three, and that NextEra may suit investors preferring a steadier option.",
+      "url": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F966e6b7238dec442a1dc1e6e4cae342d4c3c8928-1285x734.png&w=1200&op=resize",
+      "raw_tickers": [
+        "CAT",
+        "NEE"
+      ],
+      "all_tickers": [
+        "BE",
+        "CAT",
+        "NEE",
+        "NEEpN",
+        "NEEpS",
+        "NEEpT",
+        "NEEpU",
+        "NEEpV",
+        "NEEpW"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CAT",
+        "NEE"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7868
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "2731685df0d1a1064023b313eb1b0a2317e47fe10cf042b032fcde30209791a1",
+      "published_at": "2026-12-06T00:30:02Z",
+      "source": "The Motley Fool",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "summary": "The S&P 500 fell about 11.6% from its October 6 record high to November 20, then regained about 6% by December 4. A CNBC analysis found that since 1946, only 8 of 13 S&P 500 bear markets overlapped with recessions, because stock prices are forward-looking and don't always track the current economy. Forecasters, including S&P Global, Goldman Sachs, and Fidelity, expect solid U.S. growth in 2027, partly due to AI data center investment. The author argues that a bear market in 2027 would not necessarily mean a recession, and that long-term investors should keep buying and holding diversified, low-cost index funds like the Vanguard S&P 500 ETF.",
+      "url": "https://www.fool.com/investing/2026/12/05/history-shows-since-1946-8-of-13-s-and-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F05581ecd8eeb90200c290f88773766d23b0e72a2-1280x853.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS",
+        "GSpA",
+        "GSpC",
+        "GSpD",
+        "SPGI",
+        "VOO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8969
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "98aa385272c504d317cb979d85ab2c1ed5f77607e6dc7754f90441828d7de16b",
+      "published_at": "2026-12-06T00:05:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "BAC DEADLINE ALERT: ROSEN, NATIONAL TRIAL COUNSEL, Encourages Bank of America Corporation Investors to Secure Counsel Before Important December 15 Deadline in Securities Class Action - BAC",
+      "summary": "Rosen Law Firm reminds investors who bought Bank of America (NYSE: BAC) common stock between August 1, 2025 and October 13, 2026 that the lead plaintiff deadline is December 15, 2026. A securities class action alleges that Bank of America and its subsidiary BANA made false or misleading statements by failing to disclose weaknesses in its anti-money laundering and sanctions compliance programs, inadequate remediation under a 2024 Consent Order, and expected costs and penalties. No class has been certified, and investors may join or remain absent class members. The release also includes separate notices for CVRx, Inc. and Build-A-Bear Workshop, Inc. securities class actions.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/06/3415968/673/en/bac-deadline-alert-rosen-national-trial-counsel-encourages-bank-of-america-corporation-investors-to-secure-counsel-before-important-december-15-deadline-in-securities-class-action-.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/745335af-3a3a-4fb5-84c0-fdedc9adf092",
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC",
+        "BACpB",
+        "BACpE",
+        "BACpK",
+        "BACpL",
+        "BACpM",
+        "BACpN",
+        "BACpO",
+        "BACpP",
+        "BACpQ",
+        "BACpS",
+        "BBW",
+        "BMLpG",
+        "BMLpH",
+        "BMLpJ",
+        "BMLpL",
+        "CVRX",
+        "MERpK"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8247
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "bb59090996f96dd932678cbb23836ab9948c450b49df200a0ffbd82e7743bd53",
+      "published_at": "2026-12-06T00:04:51Z",
+      "source": "The Motley Fool",
+      "title": "Kimberly-Clark vs. Starbucks: Which Stock Is a Better Buy for 2027?",
+      "summary": "The article compares Kimberly-Clark, a steady consumer staples maker of Huggies, Kleenex and Cottonelle, with Starbucks, the global coffee chain. Kimberly-Clark has lower valuation (forward P/E 15.1x vs. 34.1x), a higher dividend yield and beat profit estimates six quarters in a row, but its sales fell about 8.3%, its diaper sales in China slipped and the Kenvue acquisition is expected to weigh on 2027 profit per share. Starbucks has higher revenue (about $37.9B, up 1.9%), a strong comeback with U.S. comparable sales up nearly 8%, and rising profit, though it has a thinner net margin (about 6.7%) and a high P/E. The author picks Starbucks as the better buy for 2027.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/05/kimberly-clark-vs-starbucks-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F497213577468110e4ae04f3160ed91a99378c474-1280x853.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "KMB",
+        "NSRGY",
+        "SBUX",
+        "SUZ",
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6773
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "ffb2b736c0db7c499f2d949cfc216093d11e4efb39a6d4126ae5d89667678c9b",
+      "published_at": "2026-12-05T22:38:15Z",
+      "source": "The Motley Fool",
+      "title": "Chipotle Mexican Grill vs. Monster Beverage: Which Stock Is a Better Buy for 2027?",
+      "summary": "The article compares Chipotle Mexican Grill and Monster Beverage as consumer stock investments. Chipotle is recovering with 84 new restaurant openings and a return of customers after a weak 2025, but its existing-restaurant sales grew only slightly, profit per share fell, and its net margin (about 10.8%) has declined. Monster Beverage shows stronger growth, with revenue up about 20.2%, a net margin of about 22.7%, essentially no debt, and international sales up 28%. Chipotle looks cheaper on valuation (forward P/E 35.5x vs. 39.1x for Monster), but the author favors Monster as the better buy for 2027 due to its global energy drink growth, zero-sugar product leadership, and pricing power, while noting its reliance on Coca-Cola for distribution as a risk.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/05/chipotle-mexican-grill-vs-monster-beverage-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F497213577468110e4ae04f3160ed91a99378c474-1280x853.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "CMG",
+        "KO",
+        "MNST"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8262
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "4f4741a4fb19b745110bdb206de6e54098f539911ef456e8708585d19aaf4552",
+      "published_at": "2026-12-05T22:00:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "The Pentagon May Spend $1 Billion Just to Plug Into Elon Musk's Network.",
+      "summary": "The Space Force hired SpaceX for a $2.29 billion contract to build the backbone of its new space data network, but SpaceX's laser-linked satellites don't easily connect with other military systems, which may require roughly $1 billion in translator satellites. The article argues this shows SpaceX's lead in satellite networking, which could help its plan to launch up to one million AI data center satellites. The piece is promotional, sponsored by James Altucher's presentation, so its claims about Musk's advantage are opinion rather than independent analysis.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415960/0/en/the-pentagon-may-spend-1-billion-just-to-plug-into-elon-musk-s-network.html",
+      "image_url": "https://www.globenewswire.com/news-release/2026/12/05/3415960/0/en/the-pentagon-may-spend-1-billion-just-to-plug-into-elon-musk-s-network.html",
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8783
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "b0017ab58645bcbf456982ba499f9827900810ad5d1ebf0de597f2b920f92c3a",
+      "published_at": "2026-12-05T21:10:02Z",
+      "source": "The Motley Fool",
+      "title": "Better AI Stock: Anthropic vs. Nvidia",
+      "summary": "Anthropic, the developer of Claude, has exploded in revenue, with run-rate sales near $81 billion, but its roughly $1.5 trillion market value and about $901 billion in compute commitments leave little room for error. Nvidia supplies much of the hardware behind that spending, owns about 120 million Anthropic shares, and raised its fiscal 2028 growth outlook to about 75%. Nvidia faces hearings, an SEC accounting review, and new export rules, but the author considers it the better AI stock for long-term investors, with Anthropic kept on a watch list until lock-ups expire and compute costs look under control.",
+      "url": "https://www.fool.com/investing/2026/12/05/better-ai-stock-anthropic-vs-nvidia/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
+      "raw_tickers": [
+        "AMZN",
+        "NVDA"
+      ],
+      "all_tickers": [
+        "AMZN",
+        "ANT",
+        "NVDA",
+        "TSM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN",
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7501
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "6a053bfd749dbb4392f6c49c6bc8c333b7ee934814ea7e823914195db251058b",
       "published_at": "2026-12-05T19:18:02Z",
@@ -145,63 +691,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.9742
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "410e9b6ee8a54ad8f5bbd240ce58b2e0dfa3efeadcb769ac4b73624d8f8fda73",
-      "published_at": "2026-12-05T17:45:02Z",
-      "source": "The Motley Fool",
-      "title": "The Humanoid Robot Stock Nobody Is Talking About Could Be 2027's Biggest Winner",
-      "summary": "Agility Robotics (AGLT), which began trading on the Nasdaq in November, already has its Digit humanoid robots working in warehouses, including a GXO Logistics facility where they have moved over 100,000 storage containers. The company has about $300 million in conditional multiyear orders and plans to commercialize its fifth-generation robot, Digit 5, in 2027, with early customer access in the first half and broader availability by year-end. It also offers a robots-as-a-service model and has a Oregon plant capable of producing up to 10,000 robots a year. However, sales fell to about $361,000 for the first nine months of 2026, the net loss was $458.7 million (largely stock-based compensation), and cash burn nearly doubled to about $131.6 million, so the company may need more capital. The author sees 2027 revenue conversion as the key test.",
-      "url": "https://www.fool.com/investing/2026/12/05/the-humanoid-robot-stock-nobody-is-talking-about-could-be-2027s-biggest-winner/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F558f5d05d9d859f4d93d20f6267ddca5774f44db-3000x1999.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "GXO",
-        "NVDA",
-        "TSLA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.6034
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "06b5547dc825c0326208b8203f51dfe4862b6552dc9965d6a4fab2e9549f01ae",
-      "published_at": "2026-12-05T16:45:02Z",
-      "source": "The Motley Fool",
-      "title": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market",
-      "summary": "Fidelity Research is bullish on the U.S. economy for 2027, seeing little near-term recession risk and expecting AI hyperscalers to spend over $1.3 trillion on capex in 2027, up from $470 billion in 2025. Fidelity argues that even if AI investment slows, the rest of the economy could keep growing, since technology capex historically leads the broader economy. It also suggests future AI winners may be companies that adopt AI and build AI-native businesses rather than those building AI tools. Fidelity did not recommend specific stocks, but the article notes broad S&P 500 exposure via VOO or tech-heavy exposure via QQQ as options for investors who share this optimism.",
-      "url": "https://www.fool.com/investing/2026/12/05/fidelity-research-shows-3-reasons-why-2027-could-be-a-good-year-for-the-stock-market/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F064bc98a04b4765c7fecf6f972e3ea7d88c91c76-7952x5304.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "META",
-        "METAM",
-        "QQQ",
-        "VOO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8056
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -448,60 +937,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.8568
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "78e6b043dfc39d1e24ea3a2a4f465d3de6d44911d0d70703e6df3ff1f1d6aba6",
-      "published_at": "2026-12-05T08:45:02Z",
-      "source": "The Motley Fool",
-      "title": "3 Dividend Stocks With 50-Year Streaks That Can Keep Raising Payouts, Even if the Sell-Off Worsens",
-      "summary": "Three Dividend Kings, Coca-Cola, Johnson & Johnson, and Procter & Gamble, have raised their dividends for at least 64 consecutive years and are well positioned to keep increasing payouts even if the stock market sell-off worsens. All three generate strong free cash flow and have resilient business models tied to everyday products. Johnson & Johnson faces a patent cliff from Stelara and other drugs, but its strong pipeline should help offset the losses. The S&P 500 has recovered from a near-12% correction, but the rebound's staying power is uncertain.",
-      "url": "https://www.fool.com/investing/2026/12/05/3-dividend-stocks-with-50-year-streaks-that-can-keep-raising-payouts-even-if-the-sell-off-worsens/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff105e6d51ff8103de7e26661c8d92e9df3bf2417-2560x1707.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "JNJ",
-        "KO",
-        "PG"
-      ],
-      "all_tickers": [
-        "JNJ",
-        "KO",
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ",
-        "KO",
-        "PG"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8139
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "89905abfad0aa3b20440ef2a818840f9416ab12cac521aebbe41c97f78fb3698",
-      "published_at": "2026-12-05T07:05:02Z",
-      "source": "The Motley Fool",
-      "title": "Worried About an AI Bubble? This Is How Long It Took for Dot-Com Stocks to Recover.",
-      "summary": "Investors are increasingly worried that AI stocks are in a bubble that could pop, with surveys from Bank of America and Natixis and betting markets showing rising fears. History offers guidance: during the dot-com crash, Amazon's stock fell nearly 95% from its 1999 peak, while Pets.com collapsed and was liquidated. The Nasdaq Composite lost about 78% and took more than 15 years to regain its March 2000 high. The S&P 500 fell less than 50% and recovered in about seven years. Because AI stocks now make up over 40% of the S&P 500, diversifying away from AI may require more than buying broad market indexes.",
-      "url": "https://www.fool.com/investing/2026/12/05/worried-about-an-ai-bubble-this-is-how-long-it-took-for-dot-com-stocks-to-recover/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F36e4a710bf96d9017134b43497956a85890b3f42-1499x820.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.955
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -11961,438 +12396,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.8731
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "a18ac676cd23e570be1ec4a441aeddc37afba6228b66fad998b315f7041fd685",
-      "published_at": "2026-11-21T23:41:01Z",
-      "source": "The Motley Fool",
-      "title": "Nvidia Without Jensen Huang: 3 Things That Could Go Right and 3 That Could Go Wrong",
-      "summary": "Following Jensen Huang's resignation as Nvidia CEO amid allegations of affairs, the company faces both opportunities and risks. Positive factors include an intact supply chain moat, continued strong growth forecasted at 75% for fiscal 2028, and potential stock multiple expansion. However, risks include potential deterioration of the SpaceX relationship, slowdown in AI infrastructure investment, and margin compression from increased competition and eroding CUDA moat.",
-      "url": "https://www.fool.com/investing/2026/11/21/nvidia-without-jensen-huang-3-things-that-could-go-right-and-3-that-could-go-wrong/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F630a3e11180bfcac2afb514fac5b754a2046dc48-5000x2814.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AMD",
-        "NVDA",
-        "SKHY",
-        "SPCX",
-        "TSM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8455
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "30d5d27e7ed04356b9d8758cb224770047996c6438ea81ad9fb5a1429adc4940",
-      "published_at": "2026-11-21T23:40:25Z",
-      "source": "The Motley Fool",
-      "title": "Intuit vs. Oracle: Which Technology Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Intuit and Oracle as investment choices for 2027. Intuit dominates consumer tax and small business accounting with a sticky ecosystem, strong profitability, and healthy cash flow, while Oracle is aggressively expanding cloud infrastructure for AI workloads but carries heavy debt and negative free cash flow. The analyst recommends Intuit for long-term investors due to its profitable growth, lower leverage, and expanding customer base.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/21/intuit-vs-oracle-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F497213577468110e4ae04f3160ed91a99378c474-1280x853.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL",
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "INTU",
-        "MSFT",
-        "ORCL",
-        "ORCLpD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL",
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8027
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "2674d5266196c8a90cc753bcd477b5ffd0ab8827ee138cf1a7ea02aac536d5d7",
-      "published_at": "2026-11-21T23:33:02Z",
-      "source": "The Motley Fool",
-      "title": "Realty Income Pays Dividends Every Month. Here's What You Can Expect $10,000 Invested to Pay Monthly in 2027.",
-      "summary": "Realty Income (REIT) offers reliable monthly dividends with a 5.6% yield and has raised its dividend for 29+ years. A $10,000 investment would generate approximately $48.27 monthly in 2027. The company operates 15,500+ properties leased to major retailers with a 98.8% occupancy rate, though recent stock performance has been pressured by high interest rates affecting its debt servicing costs.",
-      "url": "https://www.fool.com/investing/2026/11/21/realty-income-pays-dividends-every-month-heres-what-you-can-expect-10000-invested-to-pay-monthly-in-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb09c4d197d11aef6608f7c182e4ae902899b9550-1280x854.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "HD",
-        "WMT"
-      ],
-      "all_tickers": [
-        "DG",
-        "HD",
-        "O",
-        "WMT",
-        "WYNN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "HD",
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6454
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "9242c2e673e0f760653d6259bd9dda42fc6b179a4ecf5bc71d5482bc7446b87a",
-      "published_at": "2026-11-21T23:19:26Z",
-      "source": "The Motley Fool",
-      "title": "AppLovin vs. Reddit: Which Technology Stock Is a Better Buy for 2027?",
-      "summary": "The article compares AppLovin and Reddit as investment options for 2027. AppLovin, an ad-tech platform, shows strong profitability with 66% net margins and 46.5% revenue growth, though it faces volatility and platform dependency risks. Reddit is profitable with 62% revenue growth but faces headwinds from Google's AI search reducing traffic and declining U.S. user engagement. The analyst recommends AppLovin for its superior growth trajectory, profitability, and expansion into online shopping advertising.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/21/applovin-vs-reddit-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F497213577468110e4ae04f3160ed91a99378c474-1280x853.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL",
-        "AMZN",
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "AMZN",
-        "APP",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "META",
-        "METAM",
-        "RDDT",
-        "U"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL",
-        "AMZN",
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7679
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "0cdcc1ec8907d30d62dccec4ade2eafe8e9f9d056cd010ac2e787606334f27f4",
-      "published_at": "2026-11-21T23:00:48Z",
-      "source": "The Motley Fool",
-      "title": "Alphabet Stock Just Hit a 1-Year Low. Why Is Google's Parent Borrowing So Much Money?",
-      "summary": "Alphabet's stock has fallen 34% from its May peak and hit a 1-year low as the company aggressively borrows money to fund massive data center expansion. The company has added over $78 billion in long-term debt this year and spent $132 billion on property and equipment in the first nine months of 2026, exceeding its operational cash flow. While Alphabet remains financially stable with strong cloud growth, investors are questioning whether the company's massive AI infrastructure bet will pay off.",
-      "url": "https://www.fool.com/investing/2026/11/21/alphabet-stock-just-hit-a-1-year-low-why-is-google-s-parent-borrowing-so-much-money/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F797699fbf1875c417ab31fe20e9be0ca09a16aa7-3969x2897.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "BRK.A",
-        "BRK.B",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9689
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "1c5d00e2c614886ecd07beefd6f6d71b241c1a8a64f7b05ab81760db47f3c151",
-      "published_at": "2026-11-21T22:34:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Musk Filed This Plan Long Before the Election. Now It Looks Like He Saw It Coming.",
-      "summary": "Following midterm election results where voters backed limits on new AI data centers, SpaceX's FCC filing for one million AI satellites in orbit has become significantly more relevant. Tech analyst James Altucher argues Elon Musk anticipated this regulatory pushback and positioned SpaceX to bypass ground-based construction challenges through orbital infrastructure, potentially worth $25 trillion annually in the AI market.",
-      "url": "https://www.globenewswire.com/news-release/2026/11/21/3407927/0/en/musk-filed-this-plan-long-before-the-election-now-it-looks-like-he-saw-it-coming.html",
-      "image_url": "https://www.globenewswire.com/news-release/2026/11/21/3407927/0/en/musk-filed-this-plan-long-before-the-election-now-it-looks-like-he-saw-it-coming.html",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7168
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "aa621b8d487912f4c8b4302056455c7669e9ceebff16668ab4054683b7789687",
-      "published_at": "2026-11-21T20:27:02Z",
-      "source": "The Motley Fool",
-      "title": "Is Shopify Stock Too Expensive to Buy for the Next 10 Years?",
-      "summary": "Shopify is a fast-growing e-commerce powerhouse with impressive 32% year-over-year revenue growth and gross merchandise volume exceeding Amazon's online sales. However, the stock is extremely expensive by all valuation metrics, making it a risky buy at current prices. The author recommends waiting for a better entry point, citing PayPal as a cautionary example of a pioneer that gained only 53% over a decade.",
-      "url": "https://www.fool.com/investing/2026/11/21/is-shopify-stock-too-expensive-to-buy-for-the-next-10-years/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6f7689d076174e693deb2f88676d7de36dc984c5-1320x880.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "PYPL",
-        "SHOP"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7205
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "0a10f23c5f3b9aae3ac92bfaadbadc3c11ce23d0018e4b1001c7d2a153be82b6",
-      "published_at": "2026-11-21T18:08:01Z",
-      "source": "The Motley Fool",
-      "title": "If the Fed Hikes Rates This Year, I'm Loading Up on This 1 ETF",
-      "summary": "The Vanguard Energy ETF (VDE) is positioned as an attractive investment ahead of expected Federal Reserve rate hikes. With a year-to-date gain of 43%, the $11.9 billion fund benefits from rising oil prices and historically strong energy sector performance during rate increases. However, risks include oil price volatility and concentration in ExxonMobil and Chevron, which together represent nearly 40% of the fund's holdings.",
-      "url": "https://www.fool.com/investing/2026/11/21/if-the-fed-hikes-rates-this-year-im-loading-up-on-this-1-etf/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F047b90d8453cf66b65f3804ee2a2974c47a52a25-2121x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "CVX"
-      ],
-      "all_tickers": [
-        "CVX",
-        "VDE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CVX"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8805
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "759f677ab2af49056b7534ffc55318a09a16ce276296f54cb069ef136be4304b",
-      "published_at": "2026-11-21T17:30:02Z",
-      "source": "The Motley Fool",
-      "title": "Here's How Many Shares of Coca-Cola You'd Need for $1,000 in Monthly Income",
-      "summary": "Coca-Cola, a Dividend King with 64 years of consecutive dividend increases, would require approximately 5,661 shares (worth ~$560,000) to generate $1,000 in monthly dividend income at its current $0.53-per-share dividend. While the stock offers dividend durability and growth averaging 4.45% annually over the past decade, recent valuation has reached 28.5 times forward earnings, suggesting it may be richly priced after its recent rally.",
-      "url": "https://www.fool.com/investing/2026/11/21/heres-how-many-shares-of-coca-cola-youd-need-for-1000-in-monthly-income/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0e0af1a312a62a08047b2d2339b56c4a979efab5-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "BRK.A",
-        "BRK.B",
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7941
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ed6d22880415ee101aed3efe4a048e8054009714305d4f1177e5e54ee371026b",
-      "published_at": "2026-11-21T14:21:02Z",
-      "source": "The Motley Fool",
-      "title": "ASML vs. Broadcom: Which Tech Stock Is a Better Buy for 2027?",
-      "summary": "The article compares ASML and Broadcom as investment choices for 2027. ASML holds a monopoly on advanced lithography machinery for chip production with strong margins (>30%) and lower valuation (P/E 31.16), while Broadcom dominates networking infrastructure with exceptional revenue growth (48.7%) and higher margins (66.54%) but trades at a premium valuation (P/E 38.86). The author recommends Broadcom for 2027 despite ASML's monopoly position, citing Broadcom's superior revenue growth and strong margins as more compelling for long-term investors.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/21/asml-vs-broadcom-which-tech-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2a6d1cab1ce003d5537854f068f56a5df19b286e-8416x5060.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "ASML",
-        "AVGO",
-        "TSM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8153
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "e99789b4fac05b0a93af37867fc534b50bd7c2fba17c68d38b6b63dea870a45d",
-      "published_at": "2026-11-21T13:37:44Z",
-      "source": "The Motley Fool",
-      "title": "Why Isn't Walmart's Stock Bouncing Back After Weak Earnings Results?",
-      "summary": "Walmart's Q3 fiscal 2027 results barely beat analyst estimates with 5.2% revenue growth and 4.8% adjusted EPS growth, both significantly lower than Q2 performance. While the company raised full-year guidance, investors were disappointed by decelerating growth in key metrics including e-commerce (17% vs 23% prior quarter) and advertising (25% vs 38% prior quarter). The stock initially slumped but recovered as investors rotated into defensive retail stocks from struggling tech.",
-      "url": "https://www.fool.com/investing/2026/11/21/why-isn-t-walmart-s-stock-bouncing-back-after-weak-earnings-results/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F706532d225f3b266475048d08405f90047aaf4f7-1290x860.png&w=1200&op=resize",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9656
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "111ede3aa5bd2e6fa6ba9d4b5725b12138ab7d5b207f2336fe0f1dfe65b95f78",
-      "published_at": "2026-11-21T13:10:02Z",
-      "source": "The Motley Fool",
-      "title": "AbbVie (ABBV) Stock Just Got a 5.2% Dividend Increase. Here's How Many Shares You Need to Generate $1,000 a Year.",
-      "summary": "AbbVie increased its quarterly dividend by 5.2% to $1.82, continuing its 53-year streak as a Dividend King. To generate $1,000 annually, investors would need approximately 137 shares at the current $284 price (~$39,000 investment). However, the author cautions that current valuations appear elevated compared to historical averages, suggesting investors consider waiting for a better entry point or starting a small position for long-term holding.",
-      "url": "https://www.fool.com/investing/2026/11/21/abbvie-just-raised-its-dividend-52-heres-how-many-shares-you-need-to-generate-1000-a-year/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7665addb70f1c26b95e161afb8630d17a4d9cb34-2121x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "ABBV",
-        "LLY",
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9166
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "42459d651de07a733598036a0a0c489fa6298eb673b57c55e5a47e324b149f61",
-      "published_at": "2026-11-21T12:40:02Z",
-      "source": "The Motley Fool",
-      "title": "Here's How Many Shares of Starbucks You’d Need to Cover $744 in Coffee Using Dividends Alone",
-      "summary": "To cover $744 in annual Starbucks coffee purchases through dividends alone, you would need to invest approximately $31,524 in Starbucks stock (296 shares at $106.50). While the company pays $2.52 per share annually, the analyst cautions against this investment due to Starbucks' high valuation at 33.5x forward earnings and slowing dividend growth of only 1.6%, suggesting the stock lacks compelling upside potential despite recent strong performance.",
-      "url": "https://www.fool.com/investing/2026/11/21/heres-how-many-shares-of-starbucks-youd-need-to-cover-744-in-coffee-using-dividends-alone/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F8ba38995dd23ca7b1b55a664e09bc3ac38554578-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "MCD"
-      ],
-      "all_tickers": [
-        "MCD",
-        "SBUX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MCD"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8809
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "9b59eeb1d5048cde94f0d07a36356ee97a226fe91038e138fcad5b9f9a3759b0",
-      "published_at": "2026-11-21T12:30:02Z",
-      "source": "The Motley Fool",
-      "title": "Breakfast News: When Tech Wobbles, Dividends Pay",
-      "summary": "As tech stocks experience significant volatility with the Nasdaq-100 down over 13% in one month, dividend-paying stocks have proven more resilient. Motley Fool analysts highlight dividend aristocrats and growth compounders as attractive alternatives, emphasizing that consistent dividend increases signal company confidence and provide steady cash returns regardless of market conditions.",
-      "url": "https://www.fool.com/investing/breakfast-news/2026/11/21/breakfast-news/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fmisc-assets%2Flive-1121-tech-div.png&w=1200&op=resize",
-      "raw_tickers": [
-        "KO",
-        "PFE"
-      ],
-      "all_tickers": [
-        "ABBV",
-        "AXP",
-        "BRK.A",
-        "BRK.B",
-        "CSCO",
-        "DPZ",
-        "GE",
-        "KO",
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO",
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6805
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "3c3c815326403444563c4959fba9a1002ef31ec01f19ebec7632d96958540621",
-      "published_at": "2026-11-21T00:44:50Z",
-      "source": "The Motley Fool",
-      "title": "Report: Goldman Sachs Predicts the S&P 500 Will Gain 26% in 12 Months",
-      "summary": "Goldman Sachs strategists predict the S&P 500 will reach 8,700 points by November 2027, representing a 26% gain from current levels. Despite recent market volatility and a 10.4% decline over the prior month, Goldman believes tech stock valuations have become attractive after their sell-off, with the S&P 500 forward P/E ratio trading at a 15% discount to its five-year average. The firm recommends buying low-cost index funds like S&P 500 ETFs to capitalize on expected gains.",
-      "url": "https://www.fool.com/investing/2026/11/20/report-goldman-sachs-predicts-the-s-and-p-500-will-gain-26-in-12-months/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa3b62a353264e4d99da8c2d7f615604fe27f210e-2560x1707.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS",
-        "GSpA",
-        "GSpC",
-        "GSpD",
-        "VOO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.948
       },
       "sentiment_model": "ProsusAI/finbert"
     }
