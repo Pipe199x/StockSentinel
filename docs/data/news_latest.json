@@ -1,7 +1,447 @@
 {
-  "as_of": "2026-12-08T01:58:43.275694+00:00",
+  "as_of": "2026-12-08T15:17:13.934133+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "0fbffa89c16d39d309cbf0be07b44582e40dbeb627b927a3ceafc716367aefa0",
+      "published_at": "2026-12-08T15:00:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Morpholio Unveils Trace Ultra, Extending the Power of Sketching Across the Design Process",
+      "summary": "Morpholio, from Vectorworks, has launched Trace Ultra, its highest subscription tier for the Trace iPad design app. It introduces a new hybrid infinite-resolution engine that stores drawings as raster and vector data, new vector editing and Smart Shapes tools, DWG export and CAD/BIM data exchange, 3D model sketching with Clip Cube and new render modes, and expanded layer management (up to 50 layers with nested Layer Groups). Trace Ultra is available on the App Store for iOS 26 or later, and Trace for Business subscribers get all Ultra features.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417464/0/en/morpholio-unveils-trace-ultra-extending-the-power-of-sketching-across-the-design-process.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/3687c46d-e2bb-4dd8-ae19-384c491ba65b",
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL",
+        "NEMKY"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7259
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "715ff6dfe3fc2206f7a78d970bcf92b3e1202d6836ff6229289a535ffb9b3dfa",
+      "published_at": "2026-12-08T15:00:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Muutokset Nokia Oyj:n omien osakkeiden omistuksessa",
+      "summary": "Nokia transferred 2,595,913 of its treasury shares without consideration to participants in its share-based incentive programs, as part of the board's October 2, 2025 decision to fulfill incentive commitments. After the transfer, Nokia holds 77,718,746 treasury shares. Related headlines cover a Nokia threat intelligence report on AI-driven network attacks, and an expanded Nokia and NVIDIA AI-RAN collaboration with T-Mobile.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417459/0/fi/muutokset-nokia-oyj-n-omien-osakkeiden-omistuksessa.html",
+      "image_url": "https://ml-eu.globenewswire.com/Resource/Download/e6523d78-c43a-4057-8aa9-68206d3af4a8",
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA",
+        "TMUS",
+        "TMUSI",
+        "TMUSL",
+        "TMUSZ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9032
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "568bd5f5eb259aa853caf9ae21f195678c923ef47c8c8d05ead466efefb71b2e",
+      "published_at": "2026-12-08T14:40:01Z",
+      "source": "The Motley Fool",
+      "title": "Will the Stock Market Crash in 2027?",
+      "summary": "The S&P 500 has fallen toward correction territory, now up less than 6% year to date after reaching highs above 7,800 earlier in the year. Author David Jagielski argues that rising interest rates, inflated valuations, and scrutiny of Nvidia, following negative press about CEO Jensen Huang, could pressure markets in 2027, and a crash may be probable though not certain. Because crashes are nearly impossible to predict, he recommends that long-term investors stay invested in S&P 500 index funds, since the index has recovered from all past crashes, while more cautious investors might consider dividend or utility stock funds.",
+      "url": "https://www.fool.com/investing/2026/12/08/will-the-stock-market-crash-in-2027/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7ece26a0a149d5f029c45b39d3d0413b52ca569a-5472x3648.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9503
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "48419c94ab90774e8c0ebe6ef8fb69a35138ca13ace667a967e97cfcafbd6861",
+      "published_at": "2026-12-08T14:30:02Z",
+      "source": "The Motley Fool",
+      "title": "Nvidia's Greatest Asset Is Also Its Greatest Risk. Here's Why.",
+      "summary": "The article argues that Jensen Huang, Nvidia's co-founder and longtime CEO, has been a major competitive advantage for the company, helping drive its CUDA platform and AI leadership. However, recent events, including Huang's brief resignation and reinstatement within 11 days, closed-door and public congressional hearings on personal relationships and chip diversion to China, a delayed quarterly filing, and disclosed material weaknesses in internal controls, have exposed governance concerns. The author contends that Nvidia's long-term success depends on building leadership depth, effective board oversight, and an institution that can innovate without over-reliance on one individual.",
+      "url": "https://www.fool.com/investing/2026/12/08/nvidia-s-greatest-asset-is-also-its-greatest-risk-here-s-why/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6eed2fbd2d30fd4d309582aeac2450eb3d8d38ea-1280x853.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5254
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "145205452dcecee857628c8220b427bde44096c0ffe0c0abb0fcdfe18c6ca347",
+      "published_at": "2026-12-08T14:15:02Z",
+      "source": "The Motley Fool",
+      "title": "3 AI Software Stocks Could Soar Between 35% and 124% in 2027, According to Wall Street",
+      "summary": "Wall Street analysts see significant upside in three AI software stocks heading into 2027: Salesforce and Microsoft each imply about 35% upside, while Oracle implies roughly 124%. Salesforce's Agentforce targets payroll budgets alongside software spending, and its fiscal third-quarter revenue rose 13% to a record $11.6 billion, with a $25 billion buyback cutting its share count by 14%. Microsoft's Copilot is embedded in widely used Office programs, and its fiscal first-quarter revenue rose 19% with Azure up 48%. Oracle's cloud infrastructure revenue jumped 121%, and its AI agent applications leverage its database strength, but it is the riskiest of the three after selling $20 billion of stock and posting negative free cash flow of $5 billion.",
+      "url": "https://www.fool.com/investing/2026/12/08/3-ai-software-stocks-could-soar-between-35-and-124-in-2027-according-to-wall-street/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F595eb2e46e8200538b9f08ec1725c8d189699ccb-2121x1414.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "CRM",
+        "MSFT",
+        "ORCL",
+        "ORCLpD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9064
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "54b5afde0e8bbfdc397049ba0d7b9d68640de18e3c3f98b49c9562197d869e99",
+      "published_at": "2026-12-08T14:00:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Neo Extends AI Security Controls to Microsoft 365 Copilot",
+      "summary": "Neo, an AI security platform, announced support for Microsoft 365 Copilot. Its platform inspects prompts in the Copilot app on the device and applies the same policies already used for Claude, ChatGPT, coding agents and browser extensions. Inspection happens locally, and prompts are flagged or blocked based on organizational policies. Copilot has over 30 million paid seats, and the announcement highlights use cases in finance, healthcare, and legal/M&A.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417256/0/en/neo-extends-ai-security-controls-to-microsoft-365-copilot.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/0019d61b-588c-4365-879e-7c63255d4530",
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8693
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "ad033da13912a50c7a5556814db06703eed09a95d4a353b6aa8755a6bd5a162e",
+      "published_at": "2026-12-08T13:35:02Z",
+      "source": "The Motley Fool",
+      "title": "Want Income for Life? These 3 Healthcare Stocks Have Raised Their Payouts Through Every Kind of Market",
+      "summary": "The article highlights AbbVie, Johnson & Johnson, and Becton, Dickinson as reliable income stocks because all three are Dividend Kings with 50+ consecutive annual dividend increases. Healthcare is resilient through economic cycles, and the three companies offer a mix of pharmaceutical, diversified, and medical device exposure. AbbVie has a shorter dividend track record inherited from Abbott Labs and yields about 2.3%. BD is reworking its business after selling its life sciences operations and yields about 1.9%. J&J has the longest dividend streak in healthcare at 64 years and yields about 2%, making it a good fit for conservative investors. The author notes higher-yielding options exist but argues dividend consistency matters most for those relying on income.",
+      "url": "https://www.fool.com/investing/2026/12/08/want-income-for-life-these-3-healthcare-stocks-have-raised-their-payouts-through-every-kind-of-market/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F30453c3871ed5ebb9597f3f95510b34594774078-1280x853.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "ABBV",
+        "BDX",
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7378
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "894f31869b02d5256e60263a770783dc43d1bdc0dce34b8951263f7cc642d935",
+      "published_at": "2026-12-08T11:30:02Z",
+      "source": "The Motley Fool",
+      "title": "Prediction: Bitcoin Will Be Worth $2 Trillion by 2030",
+      "summary": "Motley Fool contributor Dominic Basulto predicts Bitcoin will double in value to a $2 trillion market cap by 2030, requiring roughly a 20% compound annual growth rate. He notes Bitcoin is down 46% year to date amid panic selling over AI and quantum computing security fears, but has recovered from past drawdowns of 73% (2018) and 64% (2022) and grew at a 32% CAGR over the past decade. Key catalysts include resolving quantum cryptography risks through post-quantum encryption proposals, wider institutional adoption, and pro-crypto legislation, though the 2026 midterm results may make the last harder. He stays bullish long term, expecting a recovery in 2027 and beyond if no major crypto disasters occur.",
+      "url": "https://www.fool.com/investing/2026/12/08/prediction-bitcoin-will-be-worth-usd2-trillion-by-2030/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F07927cc2a2426d9035d6aaf67ee94e9649041601-2309x1299.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL",
+        "ANT",
+        "META",
+        "METAM",
+        "SPCX",
+        "TSLA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8992
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "04c73bc2535e7bea4f6f9c92eb938a81e390815f15899a1d0442bb35433f8a80",
+      "published_at": "2026-12-08T11:10:01Z",
+      "source": "The Motley Fool",
+      "title": "Berkshire Hathaway Paid 1 Cash Dividend in Warren Buffett's 60 Years in Charge. Here's What Shareholders Got in Return.",
+      "summary": "Berkshire Hathaway paid only one cash dividend, $0.10 per share in January 1967, during Warren Buffett's 60 years as CEO, which Buffett later called \"a bad dream.\" Buffett preferred to reinvest cash flow into growth and income holdings rather than pay it out. Berkshire lagged during several tech-led rallies, including the dot-com era and the recent AI boom, but its patient, value-oriented approach outperformed over the long term. Since 1966, Berkshire's A shares have returned about 88% more than the S&P 500's total net return, with roughly 11% annualized gains since 2000 versus 8% for the index.",
+      "url": "https://www.fool.com/investing/2026/12/08/berkshire-hathaway-paid-1-cash-dividend-in-warren-buffetts-60-years-in-charge-heres-what-shareholders-got-instead/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb0ebca7eebf3fc65eefe9753af9a29b4c1bb1a8b-3000x2000.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "BAC",
+        "CVX",
+        "KO"
+      ],
+      "all_tickers": [
+        "AXP",
+        "BAC",
+        "BACpB",
+        "BACpE",
+        "BACpK",
+        "BACpL",
+        "BACpM",
+        "BACpN",
+        "BACpO",
+        "BACpP",
+        "BACpQ",
+        "BACpS",
+        "BMLpG",
+        "BMLpH",
+        "BMLpJ",
+        "BMLpL",
+        "BRK.A",
+        "BRK.B",
+        "CVX",
+        "KO",
+        "MERpK"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC",
+        "CVX",
+        "KO"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.4748
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "9103cfd7b3355c14dbdcbc641e61451c9ca130e02d1c3bd5fdba3fec53c1b516",
+      "published_at": "2026-12-08T11:00:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Eclipse Foundation launches vendor-neutral AI Registry to bring transparency and trust to the AI agent ecosystem",
+      "summary": "The Eclipse Foundation has launched the beta of AI Registry, an open source, vendor-neutral registry for discovering and assessing AI agent components such as MCP servers, Agent Skills, Agent Plugins, A2A agents, and sandbox extensions. It lists over 1,500 components from more than 100 upstream sources without hosting them. Organisations can publish their own approvals and choose whose approvals they recognise, which aims to reduce duplicated security reviews and support consistent governance. The registry complements existing security assessments rather than declaring components safe, and it builds on the Open VSX ecosystem and integrates with Eclipse Theia.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417000/0/en/eclipse-foundation-launches-vendor-neutral-ai-registry-to-bring-transparency-and-trust-to-the-ai-agent-ecosystem.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/882632cf-89a7-439e-8c1e-dc16d3f4cde5",
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8692
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "ab3f3d884f402610d25fb2471ea414312f5b16e522cb5cd8e96c8e78a5a9244e",
+      "published_at": "2026-12-08T10:45:02Z",
+      "source": "The Motley Fool",
+      "title": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.",
+      "summary": "Anthropic published cryptography research in late November 2026 that sparked fears about cryptocurrency security. The papers concern lattice cryptography and only describe a theoretical threat that would require quantum computers far beyond current capabilities. The NSA later said leading AI companies had found discoveries affecting some cryptographic systems in use, without naming them. Bitcoin fell about 14%, while Zcash rose about 30%. The author argues Ethereum is better prepared than Bitcoin, and Zcash is best positioned because it is moving quickly toward post-quantum security, with ties to the cryptographers behind its design. The article recommends buying Zcash.",
+      "url": "https://www.fool.com/investing/2026/12/08/anthropic-s-latest-announcement-sent-crypto-into-a-fearful-frenzy-here-s-what-to-buy/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F05581ecd8eeb90200c290f88773766d23b0e72a2-1280x853.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "ANT",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.6676
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "a6e829d11a839b438834d45bc3b4f0cdcb806353462ea131176b4c5038269454",
+      "published_at": "2026-12-08T09:48:01Z",
+      "source": "The Motley Fool",
+      "title": "Anthropic Stock Is Up 40% Since Its IPO. What Happens Next May Shock Investors.",
+      "summary": "Anthropic (ANT), the AI company behind Claude, raised $81.3 billion in its November IPO at $83 per share and now trades near $116, about 40% above that price. The author argues the stock could fall sharply: historically, the median large U.S. IPO has declined 43% within its first year, and applying that to Anthropic implies a price near $47 by November 2027. Anthropic is gaining enterprise AI market share, with projected 55% of LLM API spending in 2026 and revenue up over 1,100% in the third quarter. However, it trades at 59 times sales, so forecasts for 101% to 149% annual revenue growth leave little room for disappointment. The author advises waiting for a better entry point despite Wall Street's median target of $135.",
+      "url": "https://www.fool.com/investing/2026/12/08/anthropic-stock-up-40-since-ipo-what-happens-next/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F438b2caf3bc032dd9943acbd0095f7e0d8017ef1-2560x1440.png&w=1200&op=resize",
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "ANT",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN",
+        "PLTR",
+        "SPCX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8329
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "2f2d3861968ed349fdaac1888fabcba47fe15b81ead7ce05b90ef414c813872f",
+      "published_at": "2026-12-08T08:13:01Z",
+      "source": "The Motley Fool",
+      "title": "The Best 3 Subscription Stocks to Buy and Hold Through 2030",
+      "summary": "Netflix, Spotify, and Microsoft all earn recurring subscription revenue and are growing it at double-digit rates, but their valuations differ sharply. Netflix (down about 37% in 2026) is growing via members and a slowing but still expanding ad business, with operating margin expected to rise to 31.5%. Spotify's premium subscriber growth and price increases lifted gross margin to a record, yet its operating margin is flat and its stock trades near 39x expected 2027 earnings. Microsoft's commercial backlog reached $677 billion, but much of its growth now depends on AI demand and heavy OpenAI exposure, and it trades near 23x expected earnings. The author sees Netflix as the cheapest and most comfortable hold through 2030.",
+      "url": "https://www.fool.com/investing/2026/12/08/the-best-3-subscription-stocks-to-buy-and-hold-through-2030/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe22e3e0522e4df1f2b5cfe65f531e75eca68458e-2560x1708.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT",
+        "NFLX",
+        "SPOT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6199
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "74655249ac24a6304a95986a62a9e3c320e71cccc3efb668d096e4af77744b70",
+      "published_at": "2026-12-08T08:02:02Z",
+      "source": "The Motley Fool",
+      "title": "Anthropic Is Public Now. Here's the 1 Stock With a Big Stake in It Worth Buying Before 2027.",
+      "summary": "Anthropic has gone public and is highly volatile: it rose 17% on its first day, dipped below its $83 IPO price, then rebounded more than 50%. Amazon owns roughly 1.9 billion non-voting Class N shares plus convertible notes that could bring its stake to about 24%, worth nearly $405 billion. The author argues Amazon offers indirect exposure to Anthropic without the same volatility, plus strong growth: e-commerce sales up 12%, advertising up 20% to $56.7 billion, and AWS up 39% to $46 billion in Q3 2026 with a $578 billion backlog. Amazon trades at under 21 times earnings, near an all-time low, which the author sees as a buying opportunity.",
+      "url": "https://www.fool.com/investing/2026/12/08/anthropic-is-public-now-heres-the-1-stock-with-a-big-stake-in-it-worth-buying-before-2027/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F704a433b15a6c8b0f36bf1b59e85fb698bbfb77a-3653x2033.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN",
+        "ANT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8464
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "9787cfed0c0bd4eb172fb96cc67c0dada06cf3e7c321198d6f6fbac958a499c4",
+      "published_at": "2026-12-08T03:45:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Space42 et Amazon Leo mettent en place des services haut débit par satellite en orbite terrestre basse aux Émirats arabes unis",
+      "summary": "Space42 and Amazon Leo have agreed to provide high-capacity low Earth orbit (LEO) satellite broadband across the UAE, with services expected by Q4 2027. Space42 will offer the service under its own license as Space42 Connect, targeting government agencies, businesses in remote areas such as energy and industry, and households in underserved regions. The deal complements Space42's geostationary satellites and supports the UAE Space Strategy 2031. Both companies will work with the UAE telecom regulator (TDRA) to meet pre-launch requirements.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3416907/0/fr/space42-et-amazon-leo-mettent-en-place-des-services-haut-d%C3%A9bit-par-satellite-en-orbite-terrestre-basse-aux-%C3%A9mirats-arabes-unis.html",
+      "image_url": "https://ml-eu.globenewswire.com/Resource/Download/77902940-2979-4c82-b2ff-57ce79679e62",
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7978
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "0977259f43f7e35dd1f9e5d1ea704c4dfee7f059dfcb8605bd144180952746e7",
+      "published_at": "2026-12-08T03:39:02Z",
+      "source": "The Motley Fool",
+      "title": "Archer and Joby Both Bought Their Way Into Defense. The Pentagon Could Decide Which eVTOL Stock Survives.",
+      "summary": "Archer Aviation and Joby Aviation, two loss-making eVTOL air taxi startups, are both pursuing defense businesses to bridge the slow path to commercial air taxi service. Archer is working with Anduril on the military Halo aircraft and completed its acquisition of Boeing's Wisk, Insitu, and SkyGrid units, paid in shares and warrants. Joby is partnering with L3Harris and bought Resonant Sciences for $500 million. A large Pentagon contract could help one company pull ahead, while the loser could face a harder path, though defense spending is not the only factor to watch.",
+      "url": "https://www.fool.com/investing/2026/12/07/archer-and-joby-both-bought-their-way-into-defense-the-pentagon-could-decide-which-evtol-stock-survives/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F99ad570f009db04633b208a4c293fe0da8bf36d4-6000x4000.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "ACHR",
+        "BA",
+        "BApA",
+        "JOBY",
+        "LHX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5318
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "e1a570b0e7f06f3d9d593f29e1b577bf3907aa54656960090b8151f7280395a4",
       "published_at": "2026-12-08T00:28:00Z",
@@ -35,98 +475,6 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "de4d1a04cef152e321a24d8a64c2e9e3aea7359128fbf6571bb4b4008c895417",
-      "published_at": "2026-12-08T00:18:02Z",
-      "source": "The Motley Fool",
-      "title": "Nvidia Stock Has Lost About 45% Since Its October Record. Here's Why I'm Staying on the Sidelines.",
-      "summary": "Nvidia shares have fallen about 45% from their October 6 record of $239.24 to around $131, trading at roughly 8 times expected fiscal 2028 earnings. Demand for Nvidia's AI chips remains strong, with fiscal Q3 revenue more than doubling to $115.8 billion, but the author has turned cautious because management expects gross margins to dip to 71%-72% and rising competition, including Alphabet's TPU systems and Meta's reported chip-rental deal with Crux AI, could pressure Nvidia's pricing. The author, who called the stock a buy in November, now stays on the sidelines until it's clearer how much Nvidia can keep charging.",
-      "url": "https://www.fool.com/investing/2026/12/07/nvidia-stock-has-lost-about-45-since-its-october-record-here-s-why-i-m-staying-on-the-sidelines/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F15d1f9b6a9a6cd791f0055d6182d05b568647cb3-2560x1440.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "META",
-        "METAM",
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9677
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "711fbb856b9405790a465163b0250a80ded3484c2f1f3c15d75eabedd5a55abc",
-      "published_at": "2026-12-08T00:13:13Z",
-      "source": "The Motley Fool",
-      "title": "'Big Short' Investor Michael Burry Was Right to Doubt Nvidia's Filing Weeks Ago. Should You Sell?",
-      "summary": "Nvidia fell about 5.7% after disclosing it would delay its quarterly 10-Q filing and reporting material weaknesses in internal controls tied to a board probe into CEO Jensen Huang's personal ties to a Singapore company, Megaspeed, including possible export-control issues. Michael Burry had endorsed a post questioning the delay weeks earlier. Nvidia says none of its previously reported results were misstated and expects to file by about Dec. 9. Burry still views the stock as expensive, ranking it 44th of 60 stocks he follows, but is not currently betting against it. The author says the business remains strong, with Q3 revenue up 103% to $115.8 billion, and advises not panic-selling long-term holders, avoiding adding before the 10-Q, and considering trimming if Nvidia is an outsized holding.",
-      "url": "https://www.fool.com/investing/2026/12/07/big-short-investor-michael-burry-was-right-to-doubt-nvidia-s-filing-weeks-ago-should-you-sell/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23f73c7cd36b471b5ce00ee24df5aee209511faa-1280x871.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "MSFT",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "DECK",
-        "MSFT",
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8384
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "5804fa69e52b60399b6077115d00f02beb033efc3cdb016192382dd473daeeba",
-      "published_at": "2026-12-08T00:01:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "ROSEN, A LEADING NATIONAL FIRM, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action – GOOGL, GOOG, GOOGM, GOOGN",
-      "summary": "The Rosen Law Firm announced securities class action lawsuits tied to three companies. Alphabet Inc. faces a suit alleging that its June 2026 offering documents misleadingly described risks that had already materialized. Millrose Properties, Inc. investors who bought shares during a specified period were urged to act before a December 8 deadline. The Boeing Company faces a securities class action on behalf of stock purchasers. No class has been certified in any of these cases, and the allegations have not been proven.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3416897/673/en/rosen-a-leading-national-firm-encourages-alphabet-inc-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/745335af-3a3a-4fb5-84c0-fdedc9adf092",
-      "raw_tickers": [
-        "BA",
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "BA",
-        "BApA",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "MRP"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA",
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.6229
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
       "id": "16c437206caabecd496bc56e6e539928e8e7f01b0ff6e39b89772c163b111d50",
       "published_at": "2026-12-07T23:07:08Z",
       "source": "The Motley Fool",
@@ -156,6 +504,62 @@
       "sentiment": {
         "label": "negative",
         "score": 0.9556
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "196a59cde377cb5284b3ef72b15396952da994a5b5a23fc82c5eaecd39038d0a",
+      "published_at": "2026-12-07T22:50:00Z",
+      "source": "Zacks Investment Research",
+      "title": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
+      "summary": "A pullback in AI stocks sent the Nasdaq down nearly 4% over two sessions, led by Nvidia's selloff after it delayed its quarterly Form 10-Q filing. The article highlights Marvell Technology and NetApp as attractive revisits after both beat quarterly earnings expectations and issued stronger-than-expected guidance. Marvell's fiscal Q3 revenue hit a record $3.15 billion with data center revenue up 75%, and its Q4 outlook topped estimates, while NetApp's fiscal Q2 revenue rose 35% to a record $2.3 billion on strong all-flash storage sales and it raised its FY27 outlook. The article suggests NetApp trades at a more attractive valuation (about 17X forward earnings versus Marvell's 23X), and gives NetApp a Zacks Rank #1 (Strong Buy) and Marvell a Zacks Rank #2 (Buy).",
+      "url": "https://www.zacks.com/commentary/3041326/2-ai-stocks-to-buy-after-earnings-mrvl-ntap?cid=CS-ZC-FT-investment_ideas-3041326",
+      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default217.jpg",
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "MRVL",
+        "NTAP",
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6769
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "2ae461c98790537c70f37e7dc0bf3b7f8f7d855337fe9ce51bca1e0f022974fa",
+      "published_at": "2026-12-07T22:43:00Z",
+      "source": "Zacks Investment Research",
+      "title": "How to Invest Like Warren Buffett: 5 Timeless Lessons",
+      "summary": "This ETF Spotlight podcast episode, hosted with Zacks Senior Equity Strategist Tracey Ryniec, draws investing lessons from Warren Buffett, who stepped down as Berkshire Hathaway CEO at the end of 2025. Key takeaways include the value of long-term holding, the evolution from deep-value 'cigar butt' investing to buying wonderful companies at fair prices, the idea that it's never too late to buy value stocks (citing Berkshire's Apple and Japanese trading house stakes), and the importance of adapting to change. Buffett favored low-cost S&P 500 index funds for most investors, and the article highlights SPYM, VOO, and IVV as low-fee options, plus OPPJ, a Japan-focused fund with a Buffett basket allocation.",
+      "url": "https://www.zacks.com/stock/news/3041317/how-to-invest-like-warren-buffett-5-timeless-lessons?cid=CS-ZC-FT-etf_spotlight-3041317",
+      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/ec/1250.jpg",
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL",
+        "BRK.A",
+        "BRK.B",
+        "IVV",
+        "OPPJ",
+        "SPYM",
+        "VOO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9132
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -371,37 +775,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.9714
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7e246dc2140b1aeaf5b4264e1ba1ef81b1e01bd63b36bd9ab7d2f4ebb85ed811",
-      "published_at": "2026-12-07T20:33:02Z",
-      "source": "The Motley Fool",
-      "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy?",
-      "summary": "Intel shares are up about 48% year to date as of Dec. 7, 2026, but have fallen 62% from a June peak above $142 to near $54. The October sell-off followed weak fourth-quarter revenue guidance of $15.0-$16.0 billion, driven by sluggish PC demand and high memory prices, even though third-quarter results were strong: revenue rose 21% to $16.5 billion and data center and AI revenue grew 78%. Intel holds about $54 billion in cash and short-term investments, Intel Foundry revenue grew 58%, and the stock trades below 5 times sales. The author argues it is not too late to buy for investors who can look past near-term PC weakness and heavy 2027 capital spending toward a 2028 manufacturing payoff.",
-      "url": "https://www.fool.com/investing/2026/12/07/intel-stock-is-up-48-this-year-is-it-too-late-to-buy/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffe354df9de84a1f2553f007a59930246a1412df5-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "MSFT",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AMD",
-        "INTC",
-        "MSFT",
-        "NVDA",
-        "ORCL",
-        "ORCLpD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8352
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -685,6 +1058,30 @@
       "sentiment": {
         "label": "negative",
         "score": 0.9666
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "707ae8839222a88ffa052aa8c89496c7444bb982d88a9a01a23454bcc4d4bf93",
+      "published_at": "2026-12-07T15:00:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Circana Appoints Lindsey Allen as Chief Product Officer and Mike Ng as Chief Revenue Officer to Accelerate AI-Powered Growth",
+      "summary": "Circana, LLC named Lindsey Allen, a former Microsoft data and AI product executive and most recently Chief Product Officer at Boson AI, as Chief Product Officer, and Mike Ng, previously Chief Revenue Officer at Epsilon, as Chief Revenue Officer, both effective immediately and reporting to CEO Stuart Aitken. The appointments support Circana's strategy to become the intelligence layer of consumer commerce by turning its consumer data and expertise into AI-powered products for clients.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416493/0/en/circana-appoints-lindsey-allen-as-chief-product-officer-and-mike-ng-as-chief-revenue-officer-to-accelerate-ai-powered-growth.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/b9476f6d-c2e7-4498-9e7b-d9cc61aaf0fb",
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.6578
       },
       "sentiment_model": "ProsusAI/finbert"
     },
