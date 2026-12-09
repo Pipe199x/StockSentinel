@@ -47,6 +47,14 @@ function WinRing({ p, size = 56 }: { p: number | null; size?: number }) {
   );
 }
 
+/** A pick the ledger did not book as a new trade (decision 0009 design): say so instead of inviting a repeat buy. */
+function repeatLabel(s: Signal): string {
+  if (!s.held_since) return "Not booked by the model portfolio. Not a new trade.";
+  if (s.held_side === s.side) return `Already holding since ${shortDate(s.held_since)}. Not a new trade.`;
+  const side = (x: number | null | undefined) => (x === 1 ? "long" : "short");
+  return `The model now leans ${side(s.side)}, but the ${side(s.held_side)} position from ${shortDate(s.held_since)} stays open until its exit. Not a new trade.`;
+}
+
 function TradeCard({ s, id, onOpen, fresh }: { s: Signal; id: string; onOpen: () => void; fresh: boolean }) {
   const long = s.side === 1;
   const { locked } = usePaywall();
@@ -58,7 +66,7 @@ function TradeCard({ s, id, onOpen, fresh }: { s: Signal; id: string; onOpen: ()
       whileHover={{ y: -4 }}
       className="group relative flex w-full flex-col gap-4 rounded-2xl border border-neutral-200 bg-white p-5 text-left backdrop-blur-sm transition-colors hover:border-cyan-500/50 focus-visible:ring-2 focus-visible:ring-cyan-500 focus-visible:outline-none dark:border-white/[0.1] dark:bg-[#1c1c1a]"
     >
-      {fresh && <span className="absolute -top-2 right-4 rounded-full bg-cyan-500 px-2 py-0.5 text-[10px] font-bold tracking-wider text-white uppercase">New</span>}
+      {fresh && s.booked !== false && <span className="absolute -top-2 right-4 rounded-full bg-cyan-500 px-2 py-0.5 text-[10px] font-bold tracking-wider text-white uppercase">New</span>}
       <div className="flex items-start justify-between gap-3">
         <div>
           <motion.h3 layoutId={`title-${s.ticker}-${id}`} className="text-2xl font-bold tracking-tight">
@@ -95,6 +103,9 @@ function TradeCard({ s, id, onOpen, fresh }: { s: Signal; id: string; onOpen: ()
           </div>
         ))}
       </dl>
+      {!locked && s.booked === false && (
+        <p className="rounded-lg bg-amber-500/10 px-2.5 py-1.5 text-xs text-amber-800 dark:text-amber-200">{repeatLabel(s)}</p>
+      )}
       <span className="text-xs font-medium text-cyan-700 group-hover:underline dark:text-cyan-300">{locked ? "Unlock to see this pick →" : "Open details →"}</span>
     </motion.button>
   );

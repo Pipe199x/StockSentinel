@@ -1,7 +1,7 @@
 # Copier record
 
 *   **Author:** Pipe199x
-*   **Status:** Proposed
+*   **Status:** Proposed; Step 1 split out to [commit-reveal-and-repeat-labels](commit-reveal-and-repeat-labels.md). Steps 2-3 wait on the offline fill measurement and designs A and B
 *   **Date:** 2026-12-09
 
 --------------------------------------------------------------------------------

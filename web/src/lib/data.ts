@@ -26,6 +26,10 @@ export type Signal = {
   sl: number | null;
   t_max_days: number | null;
   t_max_date: string | null;
+  /** Premium only: false when the ledger did not book a new trade for this pick (a repeat signal). */
+  booked?: boolean;
+  held_since?: string | null;
+  held_side?: -1 | 1 | null;
   sigma_garch?: number | null;
   garch_persistence?: number | null;
   garch_nu?: number | null;
@@ -244,7 +248,7 @@ export type PaperSummary = {
 };
 
 export type Universe = { sectors: Record<string, string[]>; benchmark: string };
-export type Manifest = { stocks?: { last_updated_utc: string; as_of: string }; news?: { last_updated_utc: string } };
+export type Manifest = { stocks?: { last_updated_utc: string; as_of: string }; news?: { last_updated_utc: string }; commitments?: { health: "ok" | "degraded" | "off"; commits?: number } };
 
 export type Dashboard = {
   /** true when the premium files were refused: tickers, levels and odds below are placeholders. */

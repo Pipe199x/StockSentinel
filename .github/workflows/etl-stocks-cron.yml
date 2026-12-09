@@ -126,3 +126,29 @@ jobs:
           # Without this the loop would end with sleep's status and hide a failed push
           echo "Push failed after 3 attempts"
           exit 1
+
+      # Commit-reveal witness (decision 0009): wait until the deploy serves today's commitment,
+      # then ask the Internet Archive for a dated copy. Best effort: a warning, never a failure.
+      - name: Archive commitments (outside witness)
+        if: steps.guard.outputs.skip != 'true' && hashFiles('docs/data/commitments.json') != ''
+        continue-on-error: true
+        run: |
+          set -uo pipefail
+          fp=$(python -c "import json; print(json.load(open('docs/data/commitments.json'))['commits'][-1]['fingerprint'])")
+          url="https://trading.oceandatagroup.ai/data/commitments.json"
+          for i in $(seq 1 30); do
+            if curl -fsS -m 20 "$url" 2>/dev/null | grep -q "$fp"; then
+              code=$(curl -s -m 120 -o /dev/null -w '%{http_code}' "https://web.archive.org/save/$url")
+              echo "Live after ~$((i * 20))s; Wayback save HTTP $code"
+              [ "$code" = "200" ] || [ "$code" = "302" ] || echo "::warning::Wayback save returned HTTP $code"
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "::warning::commitments.json was not live within 10 minutes; no outside copy today"
+
+      - name: Commitments health
+        if: steps.guard.outputs.skip != 'true'
+        run: >
+          python -c "import json,sys; c=json.load(open('docs/data/manifest.json')).get('commitments') or {};
+          print('commitments:', c); sys.exit(c.get('health') == 'degraded')"

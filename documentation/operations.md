@@ -4,7 +4,7 @@
 
 | Workflow | Trigger | What it does | Commits |
 |---|---|---|---|
-| `etl-stocks-cron.yml` | 01:30 UTC, backups 04:00 and 08:00, manual | Freshness guard → tests → news update (best effort) → ETL (3 attempts, 60 s apart) → strict JSON check | `docs/data` |
+| `etl-stocks-cron.yml` | 01:30 UTC, backups 04:00 and 08:00, manual | Freshness guard → tests → news update (best effort) → ETL (3 attempts, 60 s apart) → strict JSON check → commit → archive `commitments.json` to the Internet Archive (best effort) → commitments health | `docs/data` |
 | `etl-news-cron.yml` | 12:15 UTC, backup 20:00, manual | Guard → `update-news` action → strict JSON check | `docs/data` |
 | `deep-weekly.yml` | Saturday 09:00 UTC | Tests → risk-free refresh → deep models → strict JSON check | `docs/data` |
 | `web.yml` | Push to `main` touching `web/**`, manual | `npm ci` → `npm run publish:docs` | `docs/` except `docs/data` |
@@ -56,5 +56,9 @@ Since 2026-12-07 Massive publishes the previous session's daily bar only around 
 **A partial or wrong bar was published.** Paper positions are re-walked from entry on every run, so the next run with complete bars corrects them, and revisions are reported. Check `paper_summary.json`.
 
 **Numbers differ between local and CI.** This is expected (Windows vs Linux; see [validation.md](validation.md#platform-note)). CI numbers are the record.
+
+**Commitments health failed.** The commit-reveal step raised (see `manifest.commitments.error`); the picks were still published. Fix on a branch; never edit `commitments.json` or `history/commit_salts.csv` by hand. A salt saved without its log entry is republished automatically on the next run.
+
+**Archive commitments warning.** The deploy was not live within 10 minutes or the Internet Archive refused the save. That day has no outside copy; nothing else is affected.
 
 **Concurrent push conflict.** The pull-rebase-push loop retries 3 times; after that the job fails and should be re-run.
