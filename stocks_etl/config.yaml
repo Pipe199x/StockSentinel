@@ -87,7 +87,7 @@ report:
   mc_horizon_days: 252
   stability_seeds: [7, 11, 13]   # cuánto se mueven SR/DSR solo por la semilla (no son intentos)
   commitments:
-    enabled: false         # commit-reveal log (decision 0009); reporting only, not a trial
+    enabled: true          # commit-reveal log (decision 0009); reporting only, not a trial
   gates:
     gate1_alpha: 0.05      # Gate 1 (capital): significancia y potencia del test binomial
     gate1_power: 0.80
