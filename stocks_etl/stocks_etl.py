@@ -83,7 +83,12 @@ def massive_frame(rows, ticker):
     if not rows:
         return pd.DataFrame()
     d = pd.DataFrame(rows)
-    day = pd.to_datetime(d["t"], unit="ms", utc=True).dt.tz_convert("America/New_York").dt.tz_localize(None)
+    # Massive stamped daily bars at midnight New York until 2026-12-04, then at 02:00 UTC (21:00 New
+    # York the evening before). Taking the New York date shifted every new bar one session early:
+    # the real bar landed on a non-session day and was dropped, and today's partial bar took
+    # yesterday's slot. Any stamp from noon the day before to noon of the session maps to the session.
+    day = (pd.to_datetime(d["t"], unit="ms", utc=True).dt.tz_convert("America/New_York").dt.tz_localize(None)
+           + pd.Timedelta(hours=12))
     return pd.DataFrame({"date": day.dt.normalize().dt.tz_localize("UTC"), "ticker": ticker,
                          "open": d["o"].astype(float), "high": d["h"].astype(float), "low": d["l"].astype(float),
                          "close": d["c"].astype(float), "adj_close": pd.NA, "volume": d["v"].astype(float),
