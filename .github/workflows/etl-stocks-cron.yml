@@ -4,10 +4,13 @@ on:
   schedule:
     # 01:30 UTC: after the post-market session, so the day's volume bar is final.
     - cron: "30 1 * * *"
-    # Backup: GitHub starts scheduled runs hours late (up to ~8 h observed). 04:00 + 8 h is
-    # still before the 13:30 UTC summer open. The old 07:00 backup started at 14:59 UTC on
-    # 2026-11-13, mid-session, and published from a partial bar.
+    # Backup: GitHub starts scheduled runs hours late (~9-11 h observed in Dec 2026).
     - cron: "0 4 * * *"
+    # Late backup: since 2026-12-07 Massive publishes the previous session's daily bar only
+    # around 13:30-15:15 UTC, so earlier runs fail the quality gate (#188, #190). With
+    # GitHub's delay this lands ~17-19 UTC, before the 21:00 close. Mid-session runs are
+    # safe: _complete_sessions_only drops partial bars. The guard skips it if data is current.
+    - cron: "0 8 * * *"
   workflow_dispatch: {}
 
 permissions:
