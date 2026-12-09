@@ -8,8 +8,9 @@ What it simulates, day by day, using only what was knowable on that day:
   - the meta-model: retrained at the start of every month on events whose triple-barrier
     label had already resolved (end < month start - embargo);
   - signals: the same sizing, take-profit, stop and exit date the live pipeline publishes;
-  - execution: stocks_etl.paper.update_ledger, fed prices truncated to each day, so fills
-    (next open, gaps, double touch = stop, time exit) follow the live rules exactly.
+  - execution: stocks_etl.paper.run_day (the live bot's session: walk, portfolio admission when
+    `portfolio` is on, append), fed prices truncated to each day, so fills (next open, gaps,
+    double touch = stop, time exit) and admission follow the live rules exactly.
 
 It also runs the backtest execution (sequential_trades: entry at the signal close, barriers
 on closes) on the SAME probabilities, so any gap between the two is execution, not model.
@@ -26,9 +27,9 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from stocks_etl.meta_model import (_model, feature_cols, _nth_trading_day, build_events, make_signals,
-                                   position_size, sequential_trades)
-from stocks_etl.paper import COLUMNS, summarize, update_ledger
+from stocks_etl.meta_model import (_nth_trading_day, build_events, make_signals, position_size,
+                                   sequential_trades, train_meta)
+from stocks_etl.paper import COLUMNS, run_day, summarize
 from stocks_etl.primary import primary_side
 from stocks_etl.validation import sharpe
 
@@ -87,10 +88,12 @@ def candidates(feats: pd.DataFrame, cfg: dict, start: pd.Timestamp) -> pd.DataFr
     return pd.concat(out, ignore_index=True).sort_values(["day", "ticker"]).reset_index(drop=True)
 
 
-def walk_forward_probs(ev: pd.DataFrame, cand: pd.DataFrame, cfg: dict, embargo_days: int) -> np.ndarray:
-    """Monthly retrain on resolved labels only. Returns P(success) for every candidate."""
+def walk_forward_probs(ev: pd.DataFrame, cand: pd.DataFrame, cfg: dict, embargo_days: int):
+    """Monthly retrain on resolved labels only (train_meta: the live model, with any calibration,
+    sample weights or empirical payoff the config asks for). Returns (P(success), Kelly b)."""
     seed = int(cfg.get("seed", 42))
     prob = np.full(len(cand), np.nan)
+    pay = np.full(len(cand), float(cfg.get("k_tp", 1.5)) / float(cfg.get("k_sl", 1.5)))
     months = cand["day"].dt.to_period("M")
     for m in months.unique():
         m_start = m.start_time
@@ -98,13 +101,12 @@ def walk_forward_probs(ev: pd.DataFrame, cand: pd.DataFrame, cfg: dict, embargo_
         train = ev[ev["end"] < cutoff]
         if len(train) < 200 or train["label"].nunique() < 2:
             continue
-        model = _model(seed).fit(train[feature_cols(cfg)], train["label"])
         idx = np.flatnonzero((months == m).to_numpy())
-        prob[idx] = model.predict_proba(cand.iloc[idx][feature_cols(cfg)])[:, 1]
-    return prob
+        prob[idx], pay[idx] = train_meta(train, cfg, seed).predict(cand.iloc[idx], cand["strategy"].iloc[idx])
+    return prob, pay
 
 
-def build_signals(cand: pd.DataFrame, prob: np.ndarray, cfg: dict, cal: str) -> pd.DataFrame:
+def build_signals(cand: pd.DataFrame, prob: np.ndarray, cfg: dict, cal: str, payoff=None) -> pd.DataFrame:
     """Signal rows in the shape make_signals publishes (meta_model.py: tp/sl/t_max_date)."""
     k_tp, k_sl = float(cfg.get("k_tp", 1.5)), float(cfg.get("k_sl", 1.5))
 
@@ -112,17 +114,22 @@ def build_signals(cand: pd.DataFrame, prob: np.ndarray, cfg: dict, cal: str) -> 
     def exit_date(day: pd.Timestamp, n: int) -> str:
         return _nth_trading_day(day, n, cal)
 
+    if payoff is None:
+        payoff = np.full(len(cand), k_tp / k_sl)
     rows = []
-    for r, p in zip(cand.itertuples(), prob):
+    for r, p, b in zip(cand.itertuples(), prob, payoff):
         if not np.isfinite(p):
             continue
         nu = r.garch_nu if np.isfinite(r.garch_nu) else 5.0
-        size, limit = position_size(p, r.sigma_garch, nu, r.t_max, cfg)
+        size, limit = position_size(p, r.sigma_garch, nu, r.t_max, cfg, payoff=float(b))
         if size <= 0:
             continue
         close = float(r.close)
         rows.append({"ticker": r.ticker, "as_of": str(r.day.date()), "side": int(r.side), "p_success": float(p),
+                     "payoff_b": float(b), "kelly_size_raw": float(size),
                      "kelly_size": round(size, 4), "size_limit": limit, "strategy": int(r.strategy),
+                     "sigma_garch": float(r.sigma_garch), "garch_nu": float(nu), "t_max_days": int(r.t_max),
+                     "market_p_stress_10": float(getattr(r, "mkt_p_stress_10", np.nan)),
                      "mkt_regime": r.mkt_regime,
                      "tp": close * (1 + r.side * k_tp * r.sigma_event),
                      "sl": close * (1 - r.side * k_sl * r.sigma_event),
@@ -130,8 +137,11 @@ def build_signals(cand: pd.DataFrame, prob: np.ndarray, cfg: dict, cal: str) -> 
     return pd.DataFrame(rows)
 
 
-def replay_ledger(prices: pd.DataFrame, signals: pd.DataFrame, start: pd.Timestamp, cost_bps: float) -> pd.DataFrame:
-    """Run the live ledger once per session, each time seeing only prices up to that day."""
+def replay_ledger(prices: pd.DataFrame, signals: pd.DataFrame, start: pd.Timestamp, cost_bps: float,
+                  cfg: dict = None, ctx=None, config_hash: str = None) -> pd.DataFrame:
+    """Run the live bot's session (stocks_etl.paper.run_day) once per day, each time seeing only
+    prices up to that day. Rows carry the config hash so Gate 0 scores them."""
+    cfg = dict(cfg or {}, cost_bps=cost_bps)
     p = prices.copy()
     p["day"] = pd.to_datetime(p["date"]).dt.tz_localize(None).dt.normalize()
     p = p[p["day"] >= start - pd.Timedelta(days=7)]
@@ -140,7 +150,7 @@ def replay_ledger(prices: pd.DataFrame, signals: pd.DataFrame, start: pd.Timesta
     days = sorted(p.loc[p["day"] >= start, "day"].unique())
     for i, d in enumerate(days):
         sig = by_day.get(str(pd.Timestamp(d).date()), signals.iloc[0:0])
-        ledger = update_ledger(ledger, p[p["day"] <= d].drop(columns="day"), sig, cost_bps)
+        ledger, _ = run_day(ledger, p[p["day"] <= d].drop(columns="day"), sig, cfg, ctx, (), config_hash)
         if i % 60 == 0:
             print(f"[replay] {pd.Timestamp(d).date()}  rows={len(ledger)}")
     return ledger
@@ -182,7 +192,8 @@ def compare(ledger: pd.DataFrame, signals: pd.DataFrame, ev: pd.DataFrame, cand:
     }
 
 
-def run_replay(feats, meta, prices, qcfg, cal, months=24, embargo=5, trials_path=None, tag="replay"):
+def run_replay(feats, meta, prices, qcfg, cal, months=24, embargo=5, trials_path=None, tag="replay", sectors=None,
+               report=None):
     """Validation (CPCV range, DSR) + day-by-day replay for one configuration."""
     last = pd.to_datetime(feats["date"]).dt.tz_localize(None).max().normalize()
     start = (last - pd.DateOffset(months=months)).normalize()
@@ -191,15 +202,20 @@ def run_replay(feats, meta, prices, qcfg, cal, months=24, embargo=5, trials_path
     # the comparison range: the same validation the daily run publishes. trials_path=None
     # means it is not logged (and the DSR is not deflated for other attempts).
     print(f"[{tag}] purged K-fold + CPCV on the full history")
-    _, report = make_signals(feats, meta, qcfg, cal_name=cal, trials_path=trials_path)
+    if report is None:   # callers that already validated this config pass their report
+        _, report = make_signals(feats, meta, qcfg, cal_name=cal, trials_path=trials_path, sectors=sectors)
 
     ev, _ = build_events(feats, qcfg)
     cand = candidates(feats, qcfg, start)
-    prob = walk_forward_probs(ev, cand, qcfg, embargo)
-    signals = build_signals(cand, prob, qcfg, cal)
+    prob, pay = walk_forward_probs(ev, cand, qcfg, embargo)
+    signals = build_signals(cand, prob, qcfg, cal, pay)
     print(f"[{tag}] {len(cand)} primary candidates, {len(signals)} sized signals")
 
-    ledger = replay_ledger(prices, signals, start, qcfg.get("cost_bps", 5))
+    ctx = None
+    if qcfg.get("portfolio"):
+        from stocks_etl.portfolio import Ctx
+        ctx = Ctx.from_feats(feats, qcfg.get("benchmark", "SPY"), sectors)
+    ledger = replay_ledger(prices, signals, start, qcfg.get("cost_bps", 5), qcfg, ctx, report.get("config_hash"))
     summary = summarize(ledger, prices, report, str(last.date()))
     summary["window"] = {"from": str(start.date()), "to": str(last.date()), "months": months,
                          "retrain": "monthly", "embargo_bdays": embargo}
@@ -210,6 +226,7 @@ def run_replay(feats, meta, prices, qcfg, cal, months=24, embargo=5, trials_path
                                 "stress_windows": report.get("stress_windows")})
     summary["diagnostics"] = compare(ledger, signals, ev, cand, prob, qcfg)
 
+    OUT.mkdir(parents=True, exist_ok=True)       # gitignored: absent on a fresh checkout (CI)
     ledger.to_csv(OUT / f"{tag}_trades.csv", index=False)
     signals.to_csv(OUT / f"{tag}_signals.csv", index=False)
     (OUT / f"{tag}_summary.json").write_text(json.dumps(summary, indent=2, default=str), encoding="utf-8")

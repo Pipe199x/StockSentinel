@@ -1,0 +1,71 @@
+name: Advisor packages (one-off evaluation)
+
+# Manual only. Evaluates the pre-declared packages C1-C3 (research/advisor/packages.py) once on
+# the published snapshot, in the same Linux environment as the daily job (the same config gave a
+# different DSR on Windows): CPCV / Deflated Sharpe, 24-month replay and the pre-declared guard.
+# The results are an artifact (aggregates only). The only thing committed is the trial log, so the
+# Deflated Sharpe pays for the three packages.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      PYTHON_VERSION: "3.11"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: stocks_etl/requirements.txt
+
+      - name: Install deps
+        run: |
+          set -euo pipefail
+          python -m pip install --upgrade pip
+          pip install -r stocks_etl/requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest tests -q
+
+      - name: Evaluate V4, C1, C2, C3 (logs C1-C3 as trials)
+        run: python -m research.advisor.run_packages --snapshot docs/data --trials docs/data/history/trials_log.csv --out research/advisor/out
+
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: advisor-packages
+          path: research/advisor/out/
+
+      - name: Commit the trial log only
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/history/trials_log.csv
+          if git diff --cached --quiet; then
+            echo "No new trials."
+            exit 0
+          fi
+          git commit -m "data: log advisor package trials C1-C3 [skip ci]"
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin main; then
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "Push failed after 3 attempts"
+          exit 1

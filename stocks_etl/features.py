@@ -63,27 +63,96 @@ def min_ffd_d(x: pd.Series, p_value: float = 0.05, head_n: int = None) -> float:
     return 1.0
 
 
+def min_ffd_d_aic(x: pd.Series, p_value: float = 0.05) -> float:
+    """Smallest d on the 0.1 grid whose FFD passes ADF with AIC-selected lags (binary search:
+    stationarity rises with d). Used per point-in-time segment by `ffd_pit`."""
+    from statsmodels.tsa.stattools import adfuller
+
+    grid = np.round(np.arange(0.1, 1.01, 0.1), 2)
+
+    def ok(d: float) -> bool:
+        y = ffd(x, d).dropna()
+        return len(y) >= 50 and adfuller(y, regression="c", autolag="AIC")[1] < p_value
+
+    lo, hi = 0, len(grid) - 1
+    if not ok(grid[hi]):
+        return 1.0
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if ok(grid[mid]):
+            hi = mid
+        else:
+            lo = mid + 1
+    return float(grid[lo])
+
+
+def _ffd_pit(logp: pd.Series, dates, min_train: int, every: int) -> Tuple[pd.Series, list]:
+    """FFD with d re-selected at every yearly refit using only earlier data (advisor: test
+    stationarity first; the burn-in d failed ADF out of sample for most tickers)."""
+    from stocks_etl.regime import refit_boundaries
+    bounds = refit_boundaries(pd.DatetimeIndex(dates), min_train, every)
+    out = pd.Series(np.nan, index=logp.index)
+    ds = []
+    for k, b in enumerate(bounds):
+        end = bounds[k + 1] if k + 1 < len(bounds) else len(logp)
+        d_k = min_ffd_d_aic(logp.iloc[:b])
+        ds.append({"start_pos": int(b), "d": d_k})
+        out.iloc[b:end] = ffd(logp.iloc[:end], d_k).iloc[b:end].to_numpy()
+    if ds:  # burn-in rows (never traded) use the first segment's d
+        out.iloc[: bounds[0]] = ffd(logp.iloc[: bounds[0]], ds[0]["d"]).to_numpy()
+    return out, ds
+
+
+def _rolling_adf_p(spread: pd.Series, mask: np.ndarray, window: int) -> pd.Series:
+    """ADF p-value of the OU spread over the last `window` sessions, only where `mask` (mean-
+    reversion candidates): is the fair value still there? (9 / 12 Oct videos)."""
+    from statsmodels.tsa.stattools import adfuller
+    out = pd.Series(np.nan, index=spread.index)
+    v = spread.to_numpy(float)
+    for i in np.flatnonzero(mask):
+        if i + 1 < window:
+            continue
+        w = v[i + 1 - window:i + 1]
+        if np.isfinite(w).all() and np.std(w) > 0:
+            out.iat[i] = float(adfuller(w, maxlag=1, regression="c", autolag=None)[1])
+    return out
+
+
 def _ticker_features(dfg: pd.DataFrame, cfg: dict) -> Tuple[pd.DataFrame, Dict]:
     dfg = dfg[dfg["close"].notna()].copy()
     logp = np.log(dfg["close"])
     dfg["log_ret_1"] = logp.diff()
     dfg["log_ret_5"] = logp.diff(5)
     dfg["log_ret_20"] = logp.diff(20)
+    # Longer horizons for multi-timeframe alignment (advisor: H4 / H1 / M30 must agree; the daily
+    # analog is 20 / 60 / 120 sessions). Not model inputs: only `mtf_horizons` reads them.
+    dfg["log_ret_60"] = logp.diff(60)
+    dfg["log_ret_120"] = logp.diff(120)
     dfg["rv_10"] = dfg["log_ret_1"].rolling(10, min_periods=5).std()
     dfg["rv_20"] = dfg["log_ret_1"].rolling(20, min_periods=10).std()
 
     pit = bool(cfg.get("pit_refit", True))
     min_train = int(cfg.get("pit_min_train", 500))
     every = int(cfg.get("pit_refit_years", 1))
-    # point-in-time: d se elige solo con el periodo de entrenamiento inicial (no se opera ahí)
-    d = min_ffd_d(logp, head_n=min_train if pit else None)
-    dfg["ffd_close"] = ffd(logp, d)
+    ffd_segments = None
+    if cfg.get("ffd_pit") and pit:
+        dfg["ffd_close"], ffd_segments = _ffd_pit(logp, dfg["date"], min_train, every)
+        d = ffd_segments[-1]["d"] if ffd_segments else min_ffd_d(logp, head_n=min_train)
+    else:
+        # point-in-time: d se elige solo con el periodo de entrenamiento inicial (no se opera ahí)
+        d = min_ffd_d(logp, head_n=min_train if pit else None)
+        dfg["ffd_close"] = ffd(logp, d)
 
     dfg["hurst"] = hurst_rolling(logp, window=int(cfg.get("hurst_window", 100)))
     ou = ou_features(logp, span=int(cfg.get("ou_span", 20)), window=int(cfg.get("ou_window", 100)))
     dfg["zscore"] = ou["zscore"]
     # vida media infinita = no hay reversión; se recorta para que el modelo la entienda
     dfg["half_life"] = ou["half_life"].clip(upper=60)
+    dfg["ou_spread"] = ou["ou_spread"]
+    if cfg.get("mr_adf_pvalue") is not None:
+        cand = ((dfg["hurst"] < 0.5) & (dfg["zscore"].abs() >= float(cfg.get("z_entry", 1.5)))
+                & (dfg["half_life"] <= float(cfg.get("max_half_life", 20)))).to_numpy()
+        dfg["adf_p_ou"] = _rolling_adf_p(dfg["ou_spread"], cand, int(cfg.get("ou_window", 100)))
 
     logv = np.log(dfg["volume"].where(dfg["volume"] > 0))
     dfg["vol_z"] = (logv - logv.rolling(60, min_periods=20).mean()) / logv.rolling(60, min_periods=20).std()
@@ -91,13 +160,14 @@ def _ticker_features(dfg: pd.DataFrame, cfg: dict) -> Tuple[pd.DataFrame, Dict]:
     obs = dfg[["log_ret_1", "rv_20"]].to_numpy()
     seed = int(cfg.get("seed", 42))
     hmm_models = []
+    o = 1 if cfg.get("garch_model") == "gjr" else 0     # GJR: the leverage effect (14 Oct video)
     if pit:
-        sigma, nu, garch = fit_garch_pit(dfg["log_ret_1"], dfg["date"], min_train, every)
+        sigma, nu, garch = fit_garch_pit(dfg["log_ret_1"], dfg["date"], min_train, every, o=o)
         probs, hmm_models = hmm_filtered_regimes_pit(obs, dfg["date"], min_train, seed=seed,
                                                      restarts=int(cfg.get("pit_hmm_restarts", 3)),
                                                      every_years=every, return_models=True)
     else:
-        sigma, garch = fit_garch(dfg["log_ret_1"])
+        sigma, garch = fit_garch(dfg["log_ret_1"], o=o)
         nu = pd.Series(garch["nu"], index=dfg.index)
         probs = hmm_filtered_regimes(obs, seed=seed, restarts=int(cfg.get("hmm_restarts", 1)))
     dfg["sigma_garch"] = sigma
@@ -116,7 +186,7 @@ def _ticker_features(dfg: pd.DataFrame, cfg: dict) -> Tuple[pd.DataFrame, Dict]:
             dfg.loc[dfg.index[rows], f"p_stress_{h}"] = prob_reach_state(probs[rows], m["transmat"], h)
 
     last = hmm_models[-1] if hmm_models else None
-    return dfg, {"ffd_d": d, "garch": garch,
+    return dfg, {"ffd_d": d, "ffd_segments": ffd_segments, "garch": garch,
                  "hmm": {"transmat": last["transmat"].tolist(), "start_pos": last["start"]} if last else None}
 
 

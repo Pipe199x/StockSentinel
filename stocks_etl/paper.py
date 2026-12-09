@@ -195,10 +195,9 @@ def _verify_closed(row: dict, bars: pd.DataFrame, cost: float, revisions: Option
     return new
 
 
-def update_ledger(ledger: pd.DataFrame, prices: pd.DataFrame, signals: pd.DataFrame, cost_bps: float,
-                  revisions: Optional[List[dict]] = None, published_utc: Optional[str] = None,
-                  config_hash: Optional[str] = None, strategy_label: Optional[str] = None,
-                  cal: str = "NYSE") -> pd.DataFrame:
+def walk_ledger(ledger: pd.DataFrame, prices: pd.DataFrame, cost_bps: float,
+                revisions: Optional[List[dict]] = None, cal: str = "NYSE") -> pd.DataFrame:
+    """Fill pending rows, walk open ones from their entry and re-verify closed ones."""
     bars = _bars(prices)
     cost = 2 * float(cost_bps) / 1e4
     rows = []
@@ -211,10 +210,27 @@ def update_ledger(ledger: pd.DataFrame, prices: pd.DataFrame, signals: pd.DataFr
             elif row["status"] == "closed":
                 row = _verify_closed(row, bars[row["ticker"]], cost, revisions)
         rows.append(row)
+    return pd.DataFrame(rows, columns=COLUMNS)
+
+
+def update_ledger(ledger: pd.DataFrame, prices: pd.DataFrame, signals: pd.DataFrame, cost_bps: float,
+                  revisions: Optional[List[dict]] = None, published_utc: Optional[str] = None,
+                  config_hash: Optional[str] = None, strategy_label: Optional[str] = None,
+                  cal: str = "NYSE") -> pd.DataFrame:
+    led = walk_ledger(ledger, prices, cost_bps, revisions, cal)
+    return append_signals(led, signals, published_utc, config_hash, strategy_label, cal)
+
+
+def append_signals(ledger: pd.DataFrame, signals: pd.DataFrame, published_utc: Optional[str] = None,
+                   config_hash: Optional[str] = None, strategy_label: Optional[str] = None,
+                   cal: str = "NYSE") -> pd.DataFrame:
+    """Today's signals with a size become 'pending' rows (one position per ticker at a time)."""
+    rows = ledger.to_dict("records")
     seen = {(r["ticker"], str(r["signal_date"])) for r in rows}
     busy = {r["ticker"] for r in rows if r["status"] in ("pending", "open")}
     for sig in signals.to_dict("records"):
-        size = sig.get("kelly_size") or 0.0
+        exact = sig.get("kelly_size_admitted")                  # portfolio admission: book the exact size
+        size = (exact if exact is not None and np.isfinite(exact) else sig.get("kelly_size")) or 0.0
         if not size or size <= 0 or not sig.get("side") or sig.get("tp") is None:
             continue
         key = (sig["ticker"], str(sig["as_of"]))
@@ -348,17 +364,31 @@ def summarize(ledger: pd.DataFrame, prices: pd.DataFrame, report: Dict, as_of: s
     }
 
 
+def run_day(ledger: pd.DataFrame, prices: pd.DataFrame, signals: pd.DataFrame, cfg: dict, ctx=None,
+            prior_wins=(), config_hash: Optional[str] = None, strategy_label: Optional[str] = None,
+            published_utc: Optional[str] = None, cal: str = "NYSE",
+            revisions: Optional[List[dict]] = None) -> Tuple[pd.DataFrame, pd.DataFrame]:
+    """One session of the paper bot, shared by the live run and the research replay: walk the
+    ledger with the complete bars, admit today's signals with the portfolio rules (when
+    `portfolio` is on: the same core as the backtest), then append them as pending rows."""
+    led = walk_ledger(ledger, prices, cfg.get("cost_bps", 5), revisions, cal)
+    if cfg.get("portfolio") and signals is not None and len(signals):
+        from stocks_etl.portfolio import admit_live
+        signals = admit_live(signals, led, ctx, cfg, prior_wins, config_hash)
+    return append_signals(led, signals, published_utc, config_hash, strategy_label, cal), signals
+
+
 def run_paper(prices: pd.DataFrame, signals: pd.DataFrame, report: Dict, cfg: dict,
               ledger_path: str, now=None, strategy_label: Optional[str] = None,
-              cal: str = "NYSE") -> Tuple[pd.DataFrame, Dict]:
+              cal: str = "NYSE", ctx=None, prior_wins=()) -> Tuple[pd.DataFrame, Dict, pd.DataFrame]:
+    """Returns (ledger, summary, signals after admission)."""
     revisions: List[dict] = []
     published = (pd.Timestamp(now) if now is not None else pd.Timestamp.now(tz="UTC")).isoformat()
     led, rebased = rebase_for_splits(load_ledger(ledger_path), prices)
     for r in rebased:
         print(f"[PAPER] split rebase {r['ticker']} {r['signal_date']}: prices x {r['factor']:.6f}")
-    led = update_ledger(led, prices, signals, cfg.get("cost_bps", 5), revisions=revisions,
-                        published_utc=published, config_hash=report.get("config_hash"),
-                        strategy_label=strategy_label, cal=cal)
+    led, signals = run_day(led, prices, signals, cfg, ctx, prior_wins, report.get("config_hash"),
+                           strategy_label, published, cal, revisions)
     Path(ledger_path).parent.mkdir(parents=True, exist_ok=True)
     led.to_csv(ledger_path, index=False)
     for r in revisions:
@@ -366,4 +396,4 @@ def run_paper(prices: pd.DataFrame, signals: pd.DataFrame, report: Dict, cfg: di
     as_of = str(pd.to_datetime(prices["date"]).max().date())
     summary = summarize(led, prices, report, as_of)
     summary["ledger_integrity"] = {"revised_rows": revisions, "rebased_for_splits": rebased}
-    return led, summary
+    return led, summary, signals

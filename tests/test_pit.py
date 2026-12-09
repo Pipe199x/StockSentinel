@@ -55,3 +55,19 @@ def test_es_cap_binds_in_fat_tailed_high_vol_and_not_in_calm():
     assert limit == "es"
     assert wild == pytest.approx(es_cap(0.04, 3.0, 20, 0.01))
     assert es_cap(float("nan"), 5, 5, 0.01) == 0.0
+
+
+@pytest.mark.parametrize("opts", [{"ffd_pit": True}, {"garch_model": "gjr"},
+                                  {"mr_adf_pvalue": 0.05, "z_entry": 1.0}])
+def test_advisor_feature_options_stay_point_in_time(opts):
+    # C2 / C3 options: FFD d re-selected per yearly segment, GJR-GARCH and the rolling ADF on the
+    # OU spread must not change for date t when data after t is removed either
+    cfg = {**CFG, **opts}
+    full = _prices()
+    cut = full["date"].sort_values().unique()[700]
+    f_full, _ = make_features(full, cfg)
+    f_cut, _ = make_features(full[full["date"] <= cut], cfg)
+    cols = ["sigma_garch", "garch_nu", "ffd_close", "log_ret_60", "log_ret_120"] + (["adf_p_ou"] if "mr_adf_pvalue" in opts else [])
+    a = f_full[f_full["date"] <= cut].set_index(["ticker", "date"])[cols].sort_index()
+    b = f_cut.set_index(["ticker", "date"])[cols].sort_index()
+    pd.testing.assert_frame_equal(a, b, check_exact=False, rtol=1e-6, atol=1e-9)

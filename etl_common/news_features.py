@@ -131,16 +131,23 @@ def append_sentiment(items, path: str | Path, universe) -> int:
     return len(rows)
 
 
-def news_features(feats: pd.DataFrame, scored: pd.DataFrame) -> pd.DataFrame:
+def news_features(feats: pd.DataFrame, scored: pd.DataFrame, missing: str = "zero",
+                  fresh_through=None) -> pd.DataFrame:
     """Add news_sent_5d and news_count_5d to feats using only articles known before each close.
 
     feats needs 'date' (tz-aware or naive UTC) and 'ticker'. scored needs 'ticker',
     'published_utc' (tz-aware UTC) and 'sent'. The window is strictly before the close,
     so there is no look-ahead.
+
+    missing="nan" (advisor package C2): unknown is not zero. A ticker without news coverage, a day
+    before its first article, a day whose news was not fetched up to the cutoff (fresh_through)
+    and the sentiment of a window without articles are NaN, which XGBoost treats as missing,
+    instead of 0 (an "era" proxy: news coverage only starts around 2021).
     """
     out = feats.copy()
-    out["news_sent_5d"] = 0.0
-    out["news_count_5d"] = 0.0
+    nan_mode = missing == "nan"
+    out["news_sent_5d"] = np.nan if nan_mode else 0.0
+    out["news_count_5d"] = np.nan if nan_mode else 0.0
     if scored is None or scored.empty:
         return out
     day = pd.to_datetime(out["date"], utc=True).dt.normalize()
@@ -156,6 +163,15 @@ def news_features(feats: pd.DataFrame, scored: pd.DataFrame) -> pd.DataFrame:
         hi = np.searchsorted(tsv, close[m].to_numpy(), side="left")                    # strictly before the close
         lo = np.searchsorted(tsv, (close[m] - pd.Timedelta(days=WINDOW_DAYS)).to_numpy(), side="left")
         n = hi - lo
-        out.loc[m, "news_count_5d"] = n.astype(float)
-        out.loc[m, "news_sent_5d"] = np.where(n > 0, (csum[hi] - csum[lo]) / np.maximum(n, 1), 0.0)
+        sent = np.where(n > 0, (csum[hi] - csum[lo]) / np.maximum(n, 1), np.nan if nan_mode else 0.0)
+        count = n.astype(float)
+        if nan_mode:
+            covered = (close[m] > g["published_utc"].iloc[0]).to_numpy()
+            count = np.where(covered, count, np.nan)
+            sent = np.where(covered, sent, np.nan)
+        out.loc[m, "news_count_5d"] = count
+        out.loc[m, "news_sent_5d"] = sent
+    if nan_mode and fresh_through is not None:
+        stale = (close > pd.Timestamp(fresh_through)).to_numpy()
+        out.loc[stale, ["news_sent_5d", "news_count_5d"]] = np.nan
     return out
