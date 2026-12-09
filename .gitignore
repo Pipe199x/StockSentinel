@@ -23,6 +23,14 @@ research/replay/out/
 /reports/
 /.cache/
 .pytest_cache/
+research/advisor/out/
+
+# EGM working files (briefs, drafts, review reports); approved specs go to documentation/designs/
+/.dev/
 
 # Cloudflare Pages Functions local secrets (paywall): never commit
 .dev.vars
+
+# Local tool caches
+.wrangler/
+/node_modules/
