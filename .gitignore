@@ -34,3 +34,4 @@ research/advisor/out/
 # Local tool caches
 .wrangler/
 /node_modules/
+research/alpaca/out/
