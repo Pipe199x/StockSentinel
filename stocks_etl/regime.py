@@ -47,7 +47,7 @@ def ou_features(log_price: pd.Series, span: int = 20, window: int = 100, z_windo
     return pd.DataFrame({"ou_spread": s, "half_life": half_life, "zscore": z})
 
 
-def fit_garch(log_ret: pd.Series) -> Tuple[pd.Series, Dict[str, float]]:
+def fit_garch(log_ret: pd.Series, o: int = 0) -> Tuple[pd.Series, Dict[str, float]]:
     """GARCH(1,1) con innovaciones t-Student. Devuelve σ condicional diaria y parámetros.
 
     alpha + beta < 1 garantiza que la volatilidad revierte a su media; cerca de 1 los
@@ -56,7 +56,7 @@ def fit_garch(log_ret: pd.Series) -> Tuple[pd.Series, Dict[str, float]]:
     from arch import arch_model
 
     r = log_ret.dropna() * 100.0
-    res = arch_model(r, mean="Constant", vol="GARCH", p=1, q=1, dist="t").fit(disp="off", show_warning=False)
+    res = arch_model(r, mean="Constant", vol="GARCH", p=1, o=o, q=1, dist="t").fit(disp="off", show_warning=False)
     sigma = (res.conditional_volatility / 100.0).reindex(log_ret.index)
     fc = float(np.sqrt(res.forecast(horizon=1, reindex=False).variance.iloc[-1, 0]) / 100.0)
     return sigma, garch_param_dict(res.params, fc)
@@ -145,7 +145,7 @@ def refit_boundaries(dates: pd.Index, min_train: int, every_years: int = 1) -> l
     return out
 
 
-def fit_garch_pit(log_ret: pd.Series, dates, min_train: int = 500, every_years: int = 1):
+def fit_garch_pit(log_ret: pd.Series, dates, min_train: int = 500, every_years: int = 1, o: int = 0):
     """σ condicional y ν (grados de libertad) sin mirar el futuro.
 
     Para cada segmento [b_k, b_{k+1}) los parámetros se estiman con los datos < b_k y el
@@ -169,10 +169,10 @@ def fit_garch_pit(log_ret: pd.Series, dates, min_train: int = 500, every_years: 
             continue
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")
-            res = arch_model(train, mean="Constant", vol="GARCH", p=1, q=1, dist="t").fit(disp="off",
-                                                                                         show_warning=False)
+            res = arch_model(train, mean="Constant", vol="GARCH", p=1, o=o, q=1, dist="t").fit(disp="off",
+                                                                                              show_warning=False)
             seg = r_all.iloc[:end].dropna()
-            fixed = arch_model(seg, mean="Constant", vol="GARCH", p=1, q=1, dist="t").fix(res.params)
+            fixed = arch_model(seg, mean="Constant", vol="GARCH", p=1, o=o, q=1, dist="t").fix(res.params)
             if end == len(log_ret):  # last segment: one-step forecast with the point-in-time parameters
                 fc = float(np.sqrt(fixed.forecast(horizon=1, reindex=False).variance.iloc[-1, 0]) / 100.0)
                 today = garch_param_dict(res.params, fc)
@@ -181,7 +181,7 @@ def fit_garch_pit(log_ret: pd.Series, dates, min_train: int = 500, every_years: 
         sigma.iloc[sl] = cv.iloc[sl].to_numpy()
         nu.iloc[sl] = float(res.params["nu"])
     if today is None:  # history too short for a point-in-time fit: fall back to the full sample
-        _, today = fit_garch(log_ret)
+        _, today = fit_garch(log_ret, o=o)
     return sigma, nu, today
 
 

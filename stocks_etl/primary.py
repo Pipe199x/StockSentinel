@@ -29,6 +29,18 @@ def primary_side(f: pd.DataFrame, cfg: dict) -> pd.DataFrame:
     trend = ok & ~stress & (f["hurst"] >= 0.5) & (np.sign(f["log_ret_20"]) == np.sign(f["zscore"]))
     revert = ok & ~stress & (f["hurst"] < 0.5) & (f["half_life"] <= max_hl) & (f["zscore"].abs() >= z_entry)
 
+    # Advisor C2: the trend must agree on every horizon (daily analog of H4 / H1 / M30, 9 Jan and
+    # 14 May videos: a single timeframe loses more often).
+    for h in (cfg.get("mtf_horizons") or []):
+        col = f"log_ret_{int(h)}"
+        trend &= f[col].notna() & (np.sign(f[col]) == np.sign(f["log_ret_20"]))
+    # Advisor C3: mean reversion only in the allowed asset regimes and while the OU spread is still
+    # stationary (the fair value still exists: 9 / 12 Oct videos).
+    if cfg.get("mr_regimes") is not None:
+        revert &= f["regime"].isin([int(x) for x in cfg["mr_regimes"]])
+    if cfg.get("mr_adf_pvalue") is not None:
+        revert &= f["adf_p_ou"].notna() & (f["adf_p_ou"] < float(cfg["mr_adf_pvalue"]))
+
     allowed = cfg.get("strategies") or ["momentum", "mean_reversion"]
     if "momentum" not in allowed:
         trend &= False

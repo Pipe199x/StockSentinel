@@ -147,7 +147,7 @@ def build(prices: pd.DataFrame, feats: pd.DataFrame, fmeta: Dict, internals: Dic
     validation_add = {
         "by_regime": by_regime(trades), "scenario_coverage": scenario_coverage(trades, feats, bench),
         "stability": stability(ev, qcfg, rcfg.get("stability_seeds", [7, 11, 13]), report["n_trials"],
-                               report["var_sr_used"]),
+                               report["var_sr_used"], internals.get("ctx")),
         "ffd": ffd_report(feats, fmeta),
     }
     validation_add["red_flags"] = red_flags(m, cstats, report, {t: {"persistence": v.get("persistence"), "nu": v.get("nu")}

@@ -212,15 +212,17 @@ def main(cfg, now_utc=None, offline_prices=None, docs_dir=None):
         print(f"[SUMMARY] {tkr}: rows={len(dfg)} last={dfg['date'].max()}")
 
     # === Features (+ noticias point-in-time), régimen, meta-labeling y validación honesta ===
-    feats, meta = build_feature_frame(df, qcfg, docs_dir)
+    sectors = {t: sec for sec, tickers in (cfg.get("universe") or {}).items() for t in tickers}
+    fresh = _data_freshness(docs_dir, str(df["date"].max().date()), quality.last_session)
+    feats, meta = build_feature_frame(df, qcfg, docs_dir, news_fetched_utc=fresh["news_fetched_utc"])
     signals, report, internals = make_signals(
         feats, meta, qcfg, cal_name=cfg.get("calendar"),
-        trials_path=os.path.join(docs_dir, "history", "trials_log.csv"), return_internals=True,
+        trials_path=os.path.join(docs_dir, "history", "trials_log.csv"), return_internals=True, sectors=sectors,
     )
     as_of = str(df["date"].max().date())
     report.update({"strategy_label": cfg.get("strategy_label"), "data_quality": quality.as_dict(),
                    "dividends": div_status,
-                   "data_freshness": _data_freshness(docs_dir, as_of, quality.last_session),
+                   "data_freshness": fresh,
                    "environment": _environment()})
     # Un ticker sin la última sesión publica su señal, pero nunca abre posición ese día.
     signals["data_stale"] = signals["ticker"].isin(quality.stale)
@@ -246,15 +248,15 @@ def main(cfg, now_utc=None, offline_prices=None, docs_dir=None):
     # === Publish to docs/data (private dashboard behind Cloudflare Access) ===
     now = run_now.isoformat()
     window_days = int(pub.get("price_window_days", 60))
-    sectors = {t: sec for sec, tickers in (cfg.get("universe") or {}).items() for t in tickers}
     prices_json = write_prices_latest_json(df, os.path.join(docs_dir, "prices_latest.json"), window_days,
                                            now=run_now)
     universe_json = write_json({"sectors": cfg.get("universe") or {"Todos": symbols}, "benchmark": qcfg.get("benchmark")},
                                os.path.join(docs_dir, "universe.json"))
     prices_hist = write_prices_history_csv(df, os.path.join(docs_dir, "history", "prices_history.csv"))
     # === Paper trading (Gate 0): the published signals, executed with next-open fills ===
-    ledger, paper = run_paper(df, signals, report, qcfg, os.path.join(docs_dir, "history", "paper_trades.csv"),
-                              now=run_now, strategy_label=cfg.get("strategy_label"), cal=cal)
+    ledger, paper, signals = run_paper(df, signals, report, qcfg, os.path.join(docs_dir, "history", "paper_trades.csv"),
+                                       now=run_now, strategy_label=cfg.get("strategy_label"), cal=cal,
+                                       ctx=internals.get("ctx"), prior_wins=internals.get("oof_wins", ()))
     # === Capa de medición del asesor (informativa: no cambia ninguna operación) ===
     adv = advisor_report.build(df, feats, meta, internals, report, signals, ledger, paper, cfg, docs_dir)
     report["meta"].update(adv["meta"])
