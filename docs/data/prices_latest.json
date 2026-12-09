@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T15:57:01.113615+00:00",
+  "as_of": "2026-12-09T23:14:01.963505+00:00",
   "window_days": 60,
   "series": {
     "AAPL": [
@@ -239,15 +239,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 349.46,
+        "adj_close": null,
+        "volume": 30017582
+      },
+      {
+        "date": "2026-12-08",
         "close": 354.05,
         "adj_close": null,
         "volume": 38083617
       },
       {
-        "date": "2026-12-08",
-        "close": 352.68,
+        "date": "2026-12-09",
+        "close": 352.27,
         "adj_close": null,
-        "volume": 6224071
+        "volume": 32326928
       }
     ],
     "AMZN": [
@@ -487,15 +493,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 255.26,
+        "adj_close": null,
+        "volume": 30145909
+      },
+      {
+        "date": "2026-12-08",
         "close": 259.43,
         "adj_close": null,
         "volume": 30989046
       },
       {
-        "date": "2026-12-08",
-        "close": 258.64,
+        "date": "2026-12-09",
+        "close": 257.55,
         "adj_close": null,
-        "volume": 5938488
+        "volume": 29088349
       }
     ],
     "BA": [
@@ -735,15 +747,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 164.99,
+        "adj_close": null,
+        "volume": 6056465
+      },
+      {
+        "date": "2026-12-08",
         "close": 163.92,
         "adj_close": null,
         "volume": 5260426
       },
       {
-        "date": "2026-12-08",
-        "close": 163.5642,
+        "date": "2026-12-09",
+        "close": 162.4,
         "adj_close": null,
-        "volume": 1207455
+        "volume": 8482339
       }
     ],
     "BAC": [
@@ -985,13 +1003,19 @@
         "date": "2026-12-07",
         "close": 46.54,
         "adj_close": null,
-        "volume": 54705505
+        "volume": 35317859
       },
       {
         "date": "2026-12-08",
-        "close": 46.7899,
+        "close": 46.54,
         "adj_close": null,
-        "volume": 7943731
+        "volume": 54705505
+      },
+      {
+        "date": "2026-12-09",
+        "close": 46.44,
+        "adj_close": null,
+        "volume": 61801443
       }
     ],
     "CAT": [
@@ -1231,15 +1255,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 563.69,
+        "adj_close": null,
+        "volume": 2825004
+      },
+      {
+        "date": "2026-12-08",
         "close": 563.4,
         "adj_close": null,
         "volume": 2552544
       },
       {
-        "date": "2026-12-08",
-        "close": 569.89,
+        "date": "2026-12-09",
+        "close": 574.87,
         "adj_close": null,
-        "volume": 335971
+        "volume": 2201453
       }
     ],
     "CVX": [
@@ -1479,15 +1509,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 212.02,
+        "adj_close": null,
+        "volume": 6274057
+      },
+      {
+        "date": "2026-12-08",
         "close": 212.45,
         "adj_close": null,
         "volume": 5704738
       },
       {
-        "date": "2026-12-08",
-        "close": 212.5,
+        "date": "2026-12-09",
+        "close": 212.37,
         "adj_close": null,
-        "volume": 1107989
+        "volume": 6290093
       }
     ],
     "GLD": [
@@ -1727,15 +1763,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 346.38,
+        "adj_close": null,
+        "volume": 8523322
+      },
+      {
+        "date": "2026-12-08",
         "close": 344.61,
         "adj_close": null,
         "volume": 6164525
       },
       {
-        "date": "2026-12-08",
-        "close": 347.04,
+        "date": "2026-12-09",
+        "close": 352.71,
         "adj_close": null,
-        "volume": 1994836
+        "volume": 13617677
       }
     ],
     "GOOGL": [
@@ -1975,15 +2017,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 287.75,
+        "adj_close": null,
+        "volume": 25618877
+      },
+      {
+        "date": "2026-12-08",
         "close": 284.55,
         "adj_close": null,
         "volume": 32779281
       },
       {
-        "date": "2026-12-08",
-        "close": 282.61,
+        "date": "2026-12-09",
+        "close": 282.54,
         "adj_close": null,
-        "volume": 8796633
+        "volume": 31186459
       }
     ],
     "GS": [
@@ -2223,15 +2271,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 801.5,
+        "adj_close": null,
+        "volume": 2030966
+      },
+      {
+        "date": "2026-12-08",
         "close": 806.23,
         "adj_close": null,
         "volume": 2831141
       },
       {
-        "date": "2026-12-08",
-        "close": 817.83,
+        "date": "2026-12-09",
+        "close": 816.21,
         "adj_close": null,
-        "volume": 385146
+        "volume": 1943635
       }
     ],
     "HD": [
@@ -2471,15 +2525,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 352.2,
+        "adj_close": null,
+        "volume": 4676976
+      },
+      {
+        "date": "2026-12-08",
         "close": 348.43,
         "adj_close": null,
         "volume": 3060932
       },
       {
-        "date": "2026-12-08",
-        "close": 349.32,
+        "date": "2026-12-09",
+        "close": 350.62,
         "adj_close": null,
-        "volume": 466583
+        "volume": 4142829
       }
     ],
     "JNJ": [
@@ -2719,15 +2779,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 267.91,
+        "adj_close": null,
+        "volume": 5758654
+      },
+      {
+        "date": "2026-12-08",
         "close": 267.84,
         "adj_close": null,
         "volume": 5845741
       },
       {
-        "date": "2026-12-08",
-        "close": 264.61,
+        "date": "2026-12-09",
+        "close": 266.58,
         "adj_close": null,
-        "volume": 1385645
+        "volume": 8249311
       }
     ],
     "JPM": [
@@ -2967,15 +3033,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 314.78,
+        "adj_close": null,
+        "volume": 5382908
+      },
+      {
+        "date": "2026-12-08",
         "close": 311.53,
         "adj_close": null,
         "volume": 9984263
       },
       {
-        "date": "2026-12-08",
-        "close": 314.23,
+        "date": "2026-12-09",
+        "close": 312.69,
         "adj_close": null,
-        "volume": 1848888
+        "volume": 8095330
       }
     ],
     "KO": [
@@ -3215,15 +3287,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 96.34,
+        "adj_close": null,
+        "volume": 19588029
+      },
+      {
+        "date": "2026-12-08",
         "close": 97.05,
         "adj_close": null,
         "volume": 15505866
       },
       {
-        "date": "2026-12-08",
-        "close": 96.345,
+        "date": "2026-12-09",
+        "close": 96.08,
         "adj_close": null,
-        "volume": 2413050
+        "volume": 17033167
       }
     ],
     "MCD": [
@@ -3463,15 +3541,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 284.07,
+        "adj_close": null,
+        "volume": 4062903
+      },
+      {
+        "date": "2026-12-08",
         "close": 283.35,
         "adj_close": null,
         "volume": 2691724
       },
       {
-        "date": "2026-12-08",
-        "close": 282.595,
+        "date": "2026-12-09",
+        "close": 282.3,
         "adj_close": null,
-        "volume": 366222
+        "volume": 2863002
       }
     ],
     "MSFT": [
@@ -3711,15 +3795,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 458.57,
+        "adj_close": null,
+        "volume": 22047251
+      },
+      {
+        "date": "2026-12-08",
         "close": 476.88,
         "adj_close": null,
         "volume": 27322700
       },
       {
-        "date": "2026-12-08",
-        "close": 460.54,
+        "date": "2026-12-09",
+        "close": 457.89,
         "adj_close": null,
-        "volume": 6103035
+        "volume": 26817024
       }
     ],
     "NEE": [
@@ -3959,15 +4049,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 87.03,
+        "adj_close": null,
+        "volume": 9379041
+      },
+      {
+        "date": "2026-12-08",
         "close": 85.39,
         "adj_close": null,
         "volume": 9610971
       },
       {
-        "date": "2026-12-08",
-        "close": 84.96,
+        "date": "2026-12-09",
+        "close": 84.91,
         "adj_close": null,
-        "volume": 1397197
+        "volume": 10474915
       }
     ],
     "NVDA": [
@@ -4207,15 +4303,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 130.87,
+        "adj_close": null,
+        "volume": 330566287
+      },
+      {
+        "date": "2026-12-08",
         "close": 129.86,
         "adj_close": null,
         "volume": 232395484
       },
       {
-        "date": "2026-12-08",
-        "close": 132.94,
+        "date": "2026-12-09",
+        "close": 132.82,
         "adj_close": null,
-        "volume": 90599113
+        "volume": 269953163
       }
     ],
     "PFE": [
@@ -4455,15 +4557,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 28.92,
+        "adj_close": null,
+        "volume": 31706134
+      },
+      {
+        "date": "2026-12-08",
         "close": 28.73,
         "adj_close": null,
         "volume": 26434834
       },
       {
-        "date": "2026-12-08",
-        "close": 28.51,
+        "date": "2026-12-09",
+        "close": 28.37,
         "adj_close": null,
-        "volume": 4525667
+        "volume": 23834414
       }
     ],
     "PG": [
@@ -4703,15 +4811,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 176.77,
+        "adj_close": null,
+        "volume": 6632356
+      },
+      {
+        "date": "2026-12-08",
         "close": 177.08,
         "adj_close": null,
         "volume": 6617626
       },
       {
-        "date": "2026-12-08",
-        "close": 176.905,
+        "date": "2026-12-09",
+        "close": 176.53,
         "adj_close": null,
-        "volume": 922880
+        "volume": 6933542
       }
     ],
     "QQQ": [
@@ -4951,15 +5065,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 644.16,
+        "adj_close": null,
+        "volume": 39523934
+      },
+      {
+        "date": "2026-12-08",
         "close": 649.73,
         "adj_close": null,
         "volume": 33118179
       },
       {
-        "date": "2026-12-08",
-        "close": 653.2,
+        "date": "2026-12-09",
+        "close": 653.69,
         "adj_close": null,
-        "volume": 11002320
+        "volume": 44305835
       }
     ],
     "SPY": [
@@ -5199,15 +5319,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 721.14,
+        "adj_close": null,
+        "volume": 40041227
+      },
+      {
+        "date": "2026-12-08",
         "close": 724.36,
         "adj_close": null,
         "volume": 33817904
       },
       {
-        "date": "2026-12-08",
-        "close": 725.44,
+        "date": "2026-12-09",
+        "close": 724.75,
         "adj_close": null,
-        "volume": 8268893
+        "volume": 46251478
       }
     ],
     "TLT": [
@@ -5447,15 +5573,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 80.63,
+        "adj_close": null,
+        "volume": 20863285
+      },
+      {
+        "date": "2026-12-08",
         "close": 80.38,
         "adj_close": null,
         "volume": 23983243
       },
       {
-        "date": "2026-12-08",
-        "close": 80.845,
+        "date": "2026-12-09",
+        "close": 81.07,
         "adj_close": null,
-        "volume": 5888486
+        "volume": 36741449
       }
     ],
     "UNH": [
@@ -5695,15 +5827,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 358.6,
+        "adj_close": null,
+        "volume": 5027033
+      },
+      {
+        "date": "2026-12-08",
         "close": 361.58,
         "adj_close": null,
         "volume": 5817806
       },
       {
-        "date": "2026-12-08",
-        "close": 358.96,
+        "date": "2026-12-09",
+        "close": 359.68,
         "adj_close": null,
-        "volume": 1456774
+        "volume": 6032404
       }
     ],
     "WMT": [
@@ -5943,15 +6081,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 125.72,
+        "adj_close": null,
+        "volume": 21903185
+      },
+      {
+        "date": "2026-12-08",
         "close": 126.31,
         "adj_close": null,
         "volume": 17919929
       },
       {
-        "date": "2026-12-08",
-        "close": 124.77,
+        "date": "2026-12-09",
+        "close": 126.22,
         "adj_close": null,
-        "volume": 2832864
+        "volume": 14910473
       }
     ],
     "XOM": [
@@ -6191,15 +6335,21 @@
       },
       {
         "date": "2026-12-07",
+        "close": 162.15,
+        "adj_close": null,
+        "volume": 9703314
+      },
+      {
+        "date": "2026-12-08",
         "close": 162.74,
         "adj_close": null,
         "volume": 9478625
       },
       {
-        "date": "2026-12-08",
-        "close": 163.37,
+        "date": "2026-12-09",
+        "close": 163.31,
         "adj_close": null,
-        "volume": 2834332
+        "volume": 12204853
       }
     ]
   }
