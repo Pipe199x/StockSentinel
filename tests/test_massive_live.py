@@ -22,6 +22,16 @@ def test_massive_frame_matches_pipeline_schema_and_dates():
     assert df["close"].tolist() == [100.0, 101.0]
 
 
+def test_massive_frame_dates_new_0200_utc_stamps_to_their_session():
+    """Since 2026-12-07 Massive stamps daily bars at 02:00 UTC (21:00 New York the day before).
+    Each must still map to its own session, never the previous calendar day (runs #188-#191)."""
+    rows = [{"t": int(pd.Timestamp(f"{d}T02:00:00Z").timestamp() * 1000), "o": 1.0, "h": 1.0, "l": 1.0,
+             "c": c, "v": 1.0} for d, c in [("2026-12-07", 349.46), ("2026-12-08", 354.05), ("2026-07-14", 1.0)]]
+    df = massive_frame(rows, "AAPL")
+    assert [str(d.date()) for d in df["date"]] == ["2026-12-07", "2026-12-08", "2026-07-14"]
+    assert df["close"].tolist()[:2] == [349.46, 354.05]
+
+
 def test_massive_news_maps_to_raw_schema_and_flags_deal_spam():
     """Raw rows keep what the historical backfill kept (Massive id, every tag, spam not
     dropped) so the live sentiment table is built like the one the model was trained on."""
