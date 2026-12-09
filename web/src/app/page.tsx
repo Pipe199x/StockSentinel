@@ -139,6 +139,13 @@ export default function Home() {
         ? `On ${num(r.meta.years, 1)} years of market history it had never seen while it was built: ${r.meta.n_trades.toLocaleString()} trades in total. The chance that the results come from skill rather than luck is ${Math.round((r.meta.dsr ?? 0) * 100)}%; researchers use ${Math.round(r.dsr_threshold * 100)}% as the line. Since ${data?.paper?.started ? longDate(data.paper.started) : "launch"} the model portfolio also follows the picks as they happen.`
         : "On years of market history it had never seen while it was built, and from launch on in a model portfolio that follows the picks as they happen.",
     },
+    ...(data?.manifest?.commitments?.health === "ok"
+      ? [{
+          question: "How can I check the picks weren't changed?",
+          answer:
+            "Every market day the site publishes a fingerprint (a SHA-256 hash) of that day's new picks in a public log, /data/commitments.json, and asks the Internet Archive (web.archive.org) to keep a dated copy. About a month later, once every pick of that day has passed its exit date, the log adds the picks and a secret code (the salt). Take the revealed text, add a new line and the salt, compute its SHA-256 and compare it with the fingerprint published that day: if they match, the picks were not edited after they were published.",
+        }]
+      : []),
     { question: "Is this advice?", answer: "No. The picks and the model portfolio show what StockSentinel's rules do. They are not a recommendation to buy or sell anything." },
   ];
 

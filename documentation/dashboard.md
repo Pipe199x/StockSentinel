@@ -38,5 +38,7 @@ In CI, `web.yml` runs `publish:docs` on every push to `main` that touches `web/`
 
 ## Rules
 
+- Trade cards label picks the ledger did not book (`booked === false`): "already holding since <date>", a side reversal, or "not booked". The FAQ entry on checking picks appears only when `manifest.commitments.health` is `ok`.
+
 - Edit `web/`, never the built files in `docs/`.
 - No Massive data may be embedded in the build; the data is fetched from `docs/data` behind Access.

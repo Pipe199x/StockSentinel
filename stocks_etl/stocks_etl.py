@@ -11,7 +11,8 @@ import pandas_market_calendars as mcal
 
 from stocks_etl import advisor_report
 from stocks_etl.meta_model import make_signals
-from stocks_etl.paper import run_paper
+from stocks_etl.paper import booking_status, run_paper
+from stocks_etl.commitments import run_commitments
 from stocks_etl.pipeline import build_feature_frame
 from stocks_etl.publish_json import (
     write_prices_latest_json,
@@ -257,6 +258,19 @@ def main(cfg, now_utc=None, offline_prices=None, docs_dir=None):
     ledger, paper, signals = run_paper(df, signals, report, qcfg, os.path.join(docs_dir, "history", "paper_trades.csv"),
                                        now=run_now, strategy_label=cfg.get("strategy_label"), cal=cal,
                                        ctx=internals.get("ctx"), prior_wins=internals.get("oof_wins", ()))
+    # === Commit-reveal log (reporting only; decision 0009). Off unless report.commitments.enabled ===
+    ccfg = (cfg.get("report") or {}).get("commitments") or {}
+    if ccfg.get("enabled", False):
+        try:
+            horizon = max(int(qcfg.get("momentum_horizon", 20)), int(qcfg.get("max_half_life", 20)))
+            cstat = {"health": "ok", **run_commitments(ledger, as_of, docs_dir, horizon, cal, run_now.isoformat())}
+        except Exception as exc:  # noqa: BLE001 - never blocks the picks; the workflow health step alerts
+            print(f"[COMMITMENTS] failed: {type(exc).__name__}: {exc}")
+            cstat = {"health": "degraded", "error": f"{type(exc).__name__}: {str(exc)[:200]}"}
+    else:
+        cstat = {"health": "off"}
+    update_manifest(os.path.join(docs_dir, "manifest.json"), "commitments",
+                    {"last_updated_utc": run_now.isoformat(), **cstat})
     # === Capa de medición del asesor (informativa: no cambia ninguna operación) ===
     adv = advisor_report.build(df, feats, meta, internals, report, signals, ledger, paper, cfg, docs_dir)
     report["meta"].update(adv["meta"])
@@ -267,7 +281,7 @@ def main(cfg, now_utc=None, offline_prices=None, docs_dir=None):
           f"n_eff={adv['meta']['effective_n']:.0f} DSR_eff={adv['meta']['dsr_effective']} "
           f"flags={[f['code'] for f in report['red_flags']]} gate1={paper['gate1']['status']}")
     # Paywall: full signals → premium/, the public file names no pick (publish_json.redact_signals).
-    signals_json = write_public_and_premium(signals.assign(sector=signals["ticker"].map(sectors)).to_dict(orient="records"),
+    signals_json = write_public_and_premium(booking_status(ledger, signals.assign(sector=signals["ticker"].map(sectors)).to_dict(orient="records")),
                                             docs_dir, "signals_latest.json", redact_signals)
     report_json = write_json({"as_of": as_of, "generated_utc": now, **report},
                              os.path.join(docs_dir, "validation_report.json"))

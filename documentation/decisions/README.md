@@ -14,3 +14,4 @@ Copy [0000-template.md](0000-template.md) to start a new one.
 | [0006](0006-advisor-packages-direct-to-live.md) | Advisor rules as nested pre-declared packages, straight to live | Accepted |
 | [0007](0007-calibrated-circuit-breaker.md) | Statistically calibrated losing-streak circuit breaker | Accepted (opt-in, part of C1) |
 | [0008](0008-paid-dashboard-server-side-paywall.md) | Sell dashboard access behind a server-side paywall | Accepted (supersedes the distribution part of 0001) |
+| [0009](0009-commit-reveal.md) | Publish a fingerprint of each day's picks, reveal it after the holding period | Accepted (off until enabled) |

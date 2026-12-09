@@ -248,6 +248,27 @@ def append_signals(ledger: pd.DataFrame, signals: pd.DataFrame, published_utc: O
     return out.sort_values(["signal_date", "ticker"]).reset_index(drop=True)
 
 
+def booking_status(ledger: pd.DataFrame, records: list) -> list:
+    """Premium labels for today's picks, keyed like append_signals: `booked` when the ledger has a
+    row for (ticker, as_of); `held_since` / `held_side` for another open or pending position in
+    that ticker (a repeat signal, not a new trade). Reporting only."""
+    rows = ledger.to_dict("records") if len(ledger) else []
+    keys = {(r["ticker"], str(r["signal_date"])) for r in rows}
+    out = []
+    for rec in records:
+        key = (rec.get("ticker"), str(rec.get("as_of")))
+        held = [r for r in rows if r["ticker"] == key[0] and r["status"] in ("open", "pending")
+                and str(r["signal_date"]) != key[1]]
+        h = held[-1] if held else None
+        since = None
+        if h is not None:
+            since = str(h["entry_date"])[:10] if h["status"] == "open" and isinstance(h.get("entry_date"), str) \
+                else str(h["signal_date"])[:10]
+        out.append({**rec, "booked": key in keys, "held_since": since,
+                    "held_side": int(h["side"]) if h is not None else None})
+    return out
+
+
 def equity_curve(ledger: pd.DataFrame, prices: pd.DataFrame) -> pd.DataFrame:
     """Compounding equity (start = 1): realized P&L at each exit, open positions marked to the close."""
     trades = ledger[ledger["status"].isin(["open", "closed"])]

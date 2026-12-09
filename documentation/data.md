@@ -33,12 +33,13 @@ The owner states that commercial use of the Massive-derived data is cleared (dec
 | `manifest.json` | all jobs (`etl_common/manifest.py`) | Last update, `as_of`, config hash and DSR per pipeline (`stocks`, `paper`, `news`, `deep`). The freshness guard reads it. |
 | `universe.json` | stocks | Tickers by sector, plus the benchmark. Single source: `stocks_etl/config.yaml → universe` |
 | `prices_latest.json` | stocks | Last `price_window_days` (60) of prices per ticker |
-| `signals_latest.json` | stocks | Per ticker: regime, strategy, side, P(success), Kelly size, barriers, VaR/ES, thesis, `admission`, `data_stale` |
+| `signals_latest.json` | stocks | Per ticker: regime, strategy, side, P(success), Kelly size, barriers, VaR/ES, thesis, `admission`, `data_stale`. Premium copy only: `booked`, `held_since`, `held_side` (repeat labels, `paper.booking_status`) |
 | `validation_report.json` | stocks | Out-of-sample stats, CPCV paths, DSR, trials, stability, stress windows, calendar metrics, red flags, `limitations`, `data_quality`, `environment` |
 | `risk_report.json` | stocks (advisor layer) | Regime durations and switch odds, GARCH diagnostics, post-shock window, strategy Monte Carlo, live book ES |
 | `paper_summary.json` | stocks | Ledger counts, returns, Gate 0, Gate 1, open-trade re-scoring |
 | `news_latest.json` | news | Recent articles with FinBERT sentiment (dashboard feed) |
 | `deep_report.json` | deep (weekly) | LSTM and fusion vs XGBoost, promotion status |
+| `commitments.json` | stocks (`stocks_etl/commitments.py`, when `report.commitments.enabled`) | Public append-only commit-reveal log: one SHA-256 per signal date, revealed after `reveal_after` (decision 0009). Never edit by hand |
 
 `history/`:
 
@@ -53,6 +54,7 @@ The owner states that commercial use of the Massive-derived data is cleared (dec
 | `dividends.csv` | Split-adjusted cash dividends | No |
 | `risk_free.csv` | DTB3 series (weekly refresh) | No |
 | `predictions_history.csv` | Legacy, read-only | No |
+| `commit_salts.csv` | Committed text and salt per signal date (decision 0009); written before `commitments.json` | **Never** |
 
 `risk_report.json`, `history/dividends.csv` and `history/risk_free.csv` come from the work on `feat/advisor-engine`. They appear in `docs/data` after that branch merges and CI runs.
 
