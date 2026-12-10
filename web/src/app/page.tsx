@@ -21,6 +21,7 @@ import { heroCopy, HeroEyebrow, HeroFacts } from "@/components/dashboard/verdict
 import { HeadlineStrip } from "@/components/dashboard/headlines";
 import { TradeCards } from "@/components/dashboard/trade-cards";
 import { TrackRecord } from "@/components/dashboard/track-record";
+import { LivePaper } from "@/components/dashboard/live-paper";
 import { TechnicalDetails } from "@/components/dashboard/trust";
 import { ACCOUNT, money, Story } from "@/components/dashboard/story";
 import { useDashboard } from "@/lib/data";
@@ -224,6 +225,11 @@ export default function Home() {
               <div className="mt-10">
                 <TrackRecord paper={data.paper} visit={visit} report={data.report} />
               </div>
+              {data.broker && (
+                <div className="mt-10">
+                  <LivePaper broker={data.broker} />
+                </div>
+              )}
             </Reveal>
           </Section>
 

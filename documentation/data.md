@@ -40,6 +40,7 @@ The owner states that commercial use of the Massive-derived data is cleared (dec
 | `paper_summary.json` | stocks | Ledger counts, returns, Gate 0, Gate 1, open-trade re-scoring |
 | `news_latest.json` | news | Recent articles with FinBERT sentiment (dashboard feed) |
 | `deep_report.json` | deep (weekly) | LSTM and fusion vs XGBoost, promotion status |
+| `broker_summary.json` | stocks (`stocks_etl/broker.py`, when `report.broker.enabled`) | Alpaca paper account mirroring the ledger: equity, return, curve, position count. Premium copy adds positions and orders (decision 0011) |
 | `commitments.json` | stocks (`stocks_etl/commitments.py`, when `report.commitments.enabled`) | Public append-only commit-reveal log: one SHA-256 per signal date, revealed after `reveal_after` (decision 0009). Never edit by hand |
 
 `history/`:
@@ -55,6 +56,7 @@ The owner states that commercial use of the Massive-derived data is cleared (dec
 | `dividends.csv` | Split-adjusted cash dividends | No |
 | `risk_free.csv` | DTB3 series (weekly refresh) | No |
 | `predictions_history.csv` | Legacy, read-only | No |
+| `broker_equity.csv`, `broker_fills.csv` | Alpaca paper account: daily equity and the last 45 days of fills (decision 0011) | No |
 | `commit_salts.csv` | Committed text and salt per signal date (decision 0009); written before `commitments.json` | **Never** |
 
 `risk_report.json`, `history/dividends.csv` and `history/risk_free.csv` come from the work on `feat/advisor-engine`. They appear in `docs/data` after that branch merges and CI runs.

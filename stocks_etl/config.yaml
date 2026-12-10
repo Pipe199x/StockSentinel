@@ -86,6 +86,8 @@ report:
   mc_block: 20             # bootstrap estacionario: bloques de ~20 sesiones (agrupamiento de volatilidad)
   mc_horizon_days: 252
   stability_seeds: [7, 11, 13]   # cuánto se mueven SR/DSR solo por la semilla (no son intentos)
+  broker:
+    enabled: true          # cuenta paper de Alpaca que replica el ledger (decisión 0011); no es un intento
   commitments:
     enabled: true          # commit-reveal log (decision 0009); reporting only, not a trial
   gates:

@@ -13,6 +13,7 @@ from stocks_etl import advisor_report
 from stocks_etl.meta_model import make_signals
 from stocks_etl.paper import booking_status, run_paper
 from stocks_etl.commitments import run_commitments
+from stocks_etl import broker as paper_broker
 from stocks_etl.pipeline import build_feature_frame
 from stocks_etl.publish_json import (
     write_prices_latest_json,
@@ -303,6 +304,23 @@ def main(cfg, now_utc=None, offline_prices=None, docs_dir=None):
         cstat = {"health": "off"}
     update_manifest(os.path.join(docs_dir, "manifest.json"), "commitments",
                     {"last_updated_utc": run_now.isoformat(), **cstat})
+    # === Alpaca paper account mirroring the ledger (decision 0011). Off unless report.broker.enabled ===
+    bcfg = (cfg.get("report") or {}).get("broker") or {}
+    if bcfg.get("enabled", False) and not offline_prices:
+        try:
+            bsum = paper_broker.run_broker(ledger, df, as_of, docs_dir, run_now, cal)
+            write_public_and_premium(bsum, docs_dir, "broker_summary.json", paper_broker.redact)
+            bstat = {"health": "ok", "mode": bsum["mode"], "equity": bsum["equity"],
+                     "orders_today": bsum["n_orders_today"],
+                     "rejected": sum(1 for a in bsum["actions"] if a.get("result") == "rejected")}
+            print(f"[BROKER] {bstat} actions={[(a['kind'], a['symbol'], a.get('result')) for a in bsum['actions']]}")
+        except Exception as exc:  # noqa: BLE001 - never blocks the picks; the workflow health step alerts
+            print(f"[BROKER] failed: {type(exc).__name__}: {exc}")
+            bstat = {"health": "degraded", "error": f"{type(exc).__name__}: {str(exc)[:200]}"}
+    else:
+        bstat = {"health": "off"}
+    update_manifest(os.path.join(docs_dir, "manifest.json"), "broker",
+                    {"last_updated_utc": run_now.isoformat(), **bstat})
     # === Capa de medición del asesor (informativa: no cambia ninguna operación) ===
     adv = advisor_report.build(df, feats, meta, internals, report, signals, ledger, paper, cfg, docs_dir)
     report["meta"].update(adv["meta"])

@@ -148,8 +148,9 @@ jobs:
           done
           echo "::warning::commitments.json was not live within 10 minutes; no outside copy today"
 
-      - name: Commitments health
+      - name: Commitments and paper-broker health
         if: steps.guard.outputs.skip != 'true'
         run: >
-          python -c "import json,sys; c=json.load(open('docs/data/manifest.json')).get('commitments') or {};
-          print('commitments:', c); sys.exit(c.get('health') == 'degraded')"
+          python -c "import json,sys; m=json.load(open('docs/data/manifest.json'));
+          c=m.get('commitments') or {}; b=m.get('broker') or {}; print('commitments:', c); print('broker:', b);
+          sys.exit(c.get('health') == 'degraded' or b.get('health') == 'degraded')"

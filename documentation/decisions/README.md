@@ -16,3 +16,4 @@ Copy [0000-template.md](0000-template.md) to start a new one.
 | [0008](0008-paid-dashboard-server-side-paywall.md) | Sell dashboard access behind a server-side paywall | Accepted (supersedes the distribution part of 0001) |
 | [0009](0009-commit-reveal.md) | Publish a fingerprint of each day's picks, reveal it after the holding period | Accepted (off until enabled) |
 | [0010](0010-alpaca-data-source.md) | Alpaca is the live data source; Massive is research only | Accepted (forced trial) |
+| [0011](0011-alpaca-paper-account.md) | Mirror the paper ledger into an Alpaca paper account | Accepted |

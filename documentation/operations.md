@@ -59,6 +59,8 @@ The 08:00 backup is one more chance on days GitHub drops or badly delays the fir
 
 **Commitments health failed.** The commit-reveal step raised (see `manifest.commitments.error`); the picks were still published. Fix on a branch; never edit `commitments.json` or `history/commit_salts.csv` by hand. A salt saved without its log entry is republished automatically on the next run.
 
+**Paper broker degraded.** `manifest.broker.error` says why (keys, Alpaca outage, a rejected order). Picks still published. Orders are only sent from GitHub Actions; a re-run never duplicates them.
+
 **Archive commitments warning.** The deploy was not live within 10 minutes or the Internet Archive refused the save. That day has no outside copy; nothing else is affected.
 
 **Concurrent push conflict.** The pull-rebase-push loop retries 3 times; after that the job fails and should be re-run.
