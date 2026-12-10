@@ -112,6 +112,59 @@ def fetch_massive(tickers: List[str], since: datetime, per_day_target: int = 0) 
     return out
 
 
+# -----------------------------
+# Alpaca (/v1beta1/news): the live source since 2026-12-10 (decision 0010)
+# -----------------------------
+# Alpaca tags some companies under another share class than the universe uses.
+ALPACA_ALIASES = {"GOOGL": "GOOG"}
+
+
+def alpaca_rows(articles: Iterable[Dict], ticker: str, universe: set) -> List[dict]:
+    """Alpaca news items -> the same RAW row schema as massive_rows. Ids are prefixed so they
+    never collide with stored Massive ids (or look like legacy url hashes) in news_sentiment.csv."""
+    rows = []
+    for a in articles:
+        title = a.get("headline") or ""
+        summary = a.get("summary") or ""
+        source = a.get("source") or "unknown"
+        back = {v: k for k, v in ALPACA_ALIASES.items() if k in universe}
+        all_tags = sorted({back.get(s, s) for s in (a.get("symbols") or [])})
+        tagged = [t for t in all_tags if t in universe] or [ticker]
+        images = a.get("images") or []
+        rows.append({
+            "id": f"alpaca-{a.get('id')}",
+            "published_at": a.get("created_at"),
+            "source": source,
+            "title": title,
+            "summary": summary,
+            "url": a.get("url") or "",
+            "image_url": images[0].get("url") if images else None,
+            "raw_tickers": sorted(set(tagged)),
+            "all_tickers": all_tags,
+            "is_spam": is_deal_spam(title, summary, source),
+        })
+    return rows
+
+
+def fetch_alpaca(tickers: List[str], since: datetime, per_day_target: int = 0) -> List[dict]:
+    """Same contract as fetch_massive, from Alpaca."""
+    from etl_common.alpaca import AlpacaClient
+    client = AlpacaClient()
+    universe = set(tickers)
+    out: List[dict] = []
+    for t in tickers:
+        rows = alpaca_rows(client.news(ALPACA_ALIASES.get(t, t), since.strftime("%Y-%m-%dT%H:%M:%SZ")), t, universe)
+        per_day: Dict[str, int] = {}
+        for r in rows:
+            day = (r["published_at"] or "")[:10]
+            if per_day_target and per_day.get(day, 0) >= per_day_target:
+                continue
+            per_day[day] = per_day.get(day, 0) + 1
+            out.append(r)
+        logging.info("[alpaca] %s: %d articles", t, len(rows))
+    return out
+
+
 def tickers_from_universe(path: str) -> List[str]:
     """Stock tickers from the published universe.json (ETFs excluded: they have no company news)."""
     with open(path, encoding="utf-8") as fh:
@@ -123,7 +176,8 @@ def tickers_from_universe(path: str) -> List[str]:
 # CLI para generar NDJSON RAW
 # -----------------------------
 def run_cli():
-    ap = argparse.ArgumentParser(description="Descarga noticias de Massive y genera NDJSON RAW.")
+    ap = argparse.ArgumentParser(description="Descarga noticias (Alpaca por defecto) y genera NDJSON RAW.")
+    ap.add_argument("--source", choices=["alpaca", "massive"], default="alpaca")
     ap.add_argument("--out", required=True, help="Ruta del NDJSON de salida")
     ap.add_argument("--tickers", default=None, help="Lista separada por coma, ej.: AMZN,MSFT,GOOGL")
     ap.add_argument("--tickers-from", default=None,
@@ -146,14 +200,15 @@ def run_cli():
         ap.error("pass --tickers or --tickers-from")
     logging.info("Tickers: %s | Ventana: %s → %s", tickers, start_window.date(), today_utc.date())
 
-    all_rows = _dedupe_by_url(fetch_massive(tickers, start_window, args.per_day_target))
+    fetch = fetch_alpaca if args.source == "alpaca" else fetch_massive
+    all_rows = _dedupe_by_url(fetch(tickers, start_window, args.per_day_target))
     _ensure_parent(args.out)
     with open(args.out, "w", encoding="utf-8") as f:
         for r in all_rows:
             f.write(json.dumps(r, ensure_ascii=False, allow_nan=False) + "\n")
     if not all_rows:
         logging.warning("No se obtuvieron artículos; el archivo queda vacío.")
-    print(f"[news_client] Escrito: {args.out} ({len(all_rows)} líneas, Massive)")
+    print(f"[news_client] Escrito: {args.out} ({len(all_rows)} líneas, {args.source})")
 
 
 if __name__ == "__main__":

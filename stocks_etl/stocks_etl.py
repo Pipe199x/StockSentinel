@@ -96,7 +96,7 @@ def massive_frame(rows, ticker):
 
 
 def _history_start(cfg, end: str) -> pd.Timestamp:
-    years = int(cfg.get("massive_history_years", 10))
+    years = int(cfg.get("history_years", cfg.get("massive_history_years", 10)))
     start = pd.Timestamp(end) - pd.DateOffset(years=years) + pd.Timedelta(days=7)
     if cfg.get("start"):
         start = max(start, pd.Timestamp(cfg["start"]))
@@ -113,26 +113,53 @@ def _complete_sessions_only(df, cfg, now_utc):
     return df
 
 
+def alpaca_frame(bars, ticker):
+    """Alpaca daily bars -> the pipeline schema (date = session day at 00:00 UTC). Alpaca stamps a
+    session at midnight New York; the noon shift maps any stamp near midnight to its session."""
+    if not bars:
+        return pd.DataFrame()
+    d = pd.DataFrame(bars)
+    day = (pd.to_datetime(d["t"], utc=True).dt.tz_convert("America/New_York").dt.tz_localize(None)
+           + pd.Timedelta(hours=12))
+    return pd.DataFrame({"date": day.dt.normalize().dt.tz_localize("UTC"), "ticker": ticker,
+                         "open": d["o"].astype(float), "high": d["h"].astype(float), "low": d["l"].astype(float),
+                         "close": d["c"].astype(float), "adj_close": pd.NA, "volume": d["v"].astype(float),
+                         "dividends": 0.0, "stock_splits": 0.0})
+
+
 def load_prices(cfg, symbols, client=None, now_utc=None):
-    """Daily bars from Massive only (split-adjusted, adjusted=true). History is the plan's
-    rolling window (massive_history_years), never earlier than cfg['start']. Only complete
-    sessions are kept."""
-    if client is None:
-        from etl_common.massive import MassiveClient, load_api_key
-        client = MassiveClient(load_api_key())
+    """Daily split-adjusted bars from the configured source (quant.data_source: alpaca since
+    2026-12-10, decision 0010; massive before). History is a rolling `history_years` window,
+    never earlier than cfg['start']. Only complete sessions are kept."""
+    source = ((cfg.get("quant") or {}).get("data_source") or "alpaca").lower()
     now = _utc_now(now_utc)
     end = cfg.get("end") or now.strftime("%Y-%m-%d")
     start = _history_start(cfg, end)
     parts = []
-    for s in symbols:
-        rows = client.daily_aggs(s, start.strftime("%Y-%m-%d"), end)
-        if not rows:
-            raise SystemExit(f"Massive returned no daily bars for {s}")
-        parts.append(massive_frame(rows, s))
+    if source == "alpaca":
+        if client is None:
+            from etl_common.alpaca import AlpacaClient
+            client = AlpacaClient()
+        # The free plan withholds the last 15 minutes: ask up to 16 minutes ago, never the future.
+        stop = cfg.get("end") or (now - pd.Timedelta(minutes=16)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        bars = client.daily_bars(symbols, start.strftime("%Y-%m-%d"), stop)
+        for s in symbols:
+            if not bars.get(s):
+                raise SystemExit(f"Alpaca returned no daily bars for {s}")
+            parts.append(alpaca_frame(bars[s], s))
+    else:
+        if client is None:
+            from etl_common.massive import MassiveClient, load_api_key
+            client = MassiveClient(load_api_key())
+        for s in symbols:
+            rows = client.daily_aggs(s, start.strftime("%Y-%m-%d"), end)
+            if not rows:
+                raise SystemExit(f"Massive returned no daily bars for {s}")
+            parts.append(massive_frame(rows, s))
     df = _trading_days(pd.concat(parts, ignore_index=True), cfg.get("calendar"))
     df = _complete_sessions_only(df, cfg, now)
     df = df.sort_values(["ticker", "date"]).reset_index(drop=True)
-    print(f"[MASSIVE] {len(df)} rows {df['date'].min().date()}..{df['date'].max().date()}")
+    print(f"[{source.upper()}] {len(df)} rows {df['date'].min().date()}..{df['date'].max().date()}")
     return df
 
 
@@ -190,12 +217,12 @@ def main(cfg, now_utc=None, offline_prices=None, docs_dir=None):
 
     # Fail loudly instead of publishing empty JSON.
     if df.empty:
-        raise SystemExit("Massive returned no data for any symbol")
+        raise SystemExit("The price source returned no data for any symbol")
 
     # A ticker with zero valid closes must fail the run, never publish a null series.
     no_prices = [s for s in symbols if df.loc[df["ticker"] == s, "close"].notna().sum() == 0]
     if no_prices:
-        raise SystemExit(f"Massive returned no valid prices for {no_prices}")
+        raise SystemExit(f"The price source returned no valid prices for {no_prices}")
 
     # === Calidad de datos: lo fatal detiene la corrida; lo demás se marca y se publica ===
     df, quality = validate_prices(df, cal, run_now, qcfg.get("benchmark", "SPY"))
@@ -206,7 +233,7 @@ def main(cfg, now_utc=None, offline_prices=None, docs_dir=None):
 
     # === Dividendos (escala de precios ajustada por splits): largos cobran, cortos pagan ===
     df, div_status = refresh_dividends(df, symbols, os.path.join(docs_dir, "history", "dividends.csv"),
-                                       offline=bool(offline_prices))
+                                       offline=bool(offline_prices), source=qcfg.get("data_source") or "alpaca")
     print(f"[DIVIDENDS] source={div_status['source']} rows={div_status['rows']} "
           f"ex-dates in prices={int((df['dividends'] > 0).sum())}" +
           (f" error={div_status['error']}" if div_status["error"] else ""))

@@ -1,14 +1,14 @@
 # stocks_etl/config.yaml
-# Precios: solo Massive (barras diarias ajustadas por splits, adjusted=true)
-start: "2016-11-14"   # primera sesión de la ventana de 10 años del plan; sin 2008 (se opera desde ~2018)
+# Precios, dividendos/splits y noticias: Alpaca (plan gratuito) desde 2026-12-10 (decisión 0010)
+start: "2016-11-14"   # primera sesión de la ventana de 10 años; sin 2008 (se opera desde ~2018)
 end: null
-massive_history_years: 10  # historia del plan Stocks Developer
+history_years: 10     # ventana móvil de historia de precios
 
 calendar: "NYSE"
 
 # Etiqueta legible de la configuración en vivo. Está FUERA de `quant:` a propósito: solo las
 # claves de `quant:` forman el hash de configuración (trials_log.csv / Deflated Sharpe).
-strategy_label: "V4+news"
+strategy_label: "V4+news (Alpaca)"
 
 # Salida local
 output_dir: "data"
@@ -46,8 +46,8 @@ quant:
   max_half_life: 20     # vida media máxima operable (sesiones)
   momentum_horizon: 20  # barrera de tiempo de momentum (sesiones). V4, promovido 2026-11-11
   strategies: [momentum]  # V2/V4: la reversión a la media perdía dinero; se apaga
-  data_source: massive  # cambiar la fuente de datos es un intento más (queda en trials_log)
-  # Noticias (Massive + FinBERT) como features del meta-modelo. Validado en M3: mejora el
+  data_source: alpaca   # intento forzado 2026-12-10: Massive dejó de usarse (decisión 0010)
+  # Noticias + FinBERT como features del meta-modelo (histórico Massive 2021-2026-12-09, en vivo Alpaca). Validado en M3: mejora el
   # replay (Gate 0 pasa) aunque el DSR sigue < 0.95. Cada feature nuevo es un intento más.
   extra_features: [news_sent_5d, news_count_5d]
   barrier_mode: live    # backtest con la ejecución real: entrada a la apertura siguiente, barreras intradía

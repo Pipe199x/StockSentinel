@@ -6,7 +6,7 @@ StockSentinel is a batch system with no server. Scheduled GitHub Actions jobs ru
 
 ```mermaid
 flowchart LR
-    subgraph Massive API
+    subgraph Alpaca API
         P[daily bars<br/>dividends, splits]
         N[news]
     end
@@ -33,8 +33,8 @@ flowchart LR
 | Folder | Role | Status |
 |---|---|---|
 | `stocks_etl/` | Prices → features → regime → signals → validation → paper ledger → publish | **Live**: produces the published signals |
-| `news_etl/` | Massive news → FinBERT sentiment → history and dashboard feed | **Live**: feeds the `news_*` model features |
-| `etl_common/` | Shared helpers: Massive client, sessions, data-quality gate, dividends, manifest, freshness guard, JSON check | Live |
+| `news_etl/` | Alpaca news → FinBERT sentiment → history and dashboard feed | **Live**: feeds the `news_*` model features |
+| `etl_common/` | Shared helpers: Alpaca client (Massive client kept for research), sessions, data-quality gate, dividends, manifest, freshness guard, JSON check | Live |
 | `stocks_etl/deep/` | Weekly LSTM and price + news fusion models with a promotion gate | Informational, nothing trades on it |
 | `stocks_etl/advisor_report.py` and friends | The advisor's measurement layer (risk desk, scorecard, gates) | Informational; a test proves it changes no trade |
 | `stocks_etl/portfolio.py` | Portfolio admission rules (advisor package C1) | Opt-in, **off** in the live config |

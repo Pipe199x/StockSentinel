@@ -6,10 +6,8 @@ on:
     - cron: "30 1 * * *"
     # Backup: GitHub starts scheduled runs hours late (~9-11 h observed in Dec 2026).
     - cron: "0 4 * * *"
-    # Late backup: since 2026-12-07 Massive publishes the previous session's daily bar only
-    # around 13:30-15:15 UTC, so earlier runs fail the quality gate (#188, #190). With
-    # GitHub's delay this lands ~17-19 UTC, before the 21:00 close. Mid-session runs are
-    # safe: _complete_sessions_only drops partial bars. The guard skips it if data is current.
+    # Late backup: one more chance on days GitHub drops or badly delays the first two. Mid-session
+    # runs are safe (_complete_sessions_only drops partial bars); the guard skips it if data is current.
     - cron: "0 8 * * *"
   workflow_dispatch: {}
 
@@ -75,17 +73,20 @@ jobs:
         continue-on-error: true
         uses: ./.github/actions/update-news
         with:
-          massive_api_key: ${{ secrets.MASSIVE_API_KEY }}
+          alpaca_key_id: ${{ secrets.ALPACA_KEY_ID }}
+          alpaca_secret: ${{ secrets.ALPACA_SECRET }}
           days: "2"
 
       - name: Run ETL (prices + regime + meta-labeled signals + validation + publish to docs/)
         if: steps.guard.outputs.skip != 'true'
         env:
-          # Prices come from Massive only. Sent only as an Authorization header, never logged.
-          MASSIVE_API_KEY: ${{ secrets.MASSIVE_API_KEY }}
+          # Prices, dividends and splits come from Alpaca (decision 0010). Keys are sent only as
+          # request headers, never logged.
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
         run: |
           set -euo pipefail
-          # Second layer of retries for Massive outages lasting longer than the
+          # Second layer of retries for data-source outages lasting longer than the
           # in-process request retries.
           for i in 1 2 3; do
             if python -m stocks_etl.stocks_etl --config stocks_etl/config.yaml; then

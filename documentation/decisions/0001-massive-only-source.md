@@ -1,6 +1,6 @@
 # 0001 — Massive is the only data source
 
-- **Status:** Accepted; the distribution consequence (private dashboard, no redistribution) is superseded by [0008](0008-paid-dashboard-server-side-paywall.md)
+- **Status:** Superseded by [0010](0010-alpaca-data-source.md)
 - **Date:** 2026-11 (recorded 2026-11-14)
 
 ## Context

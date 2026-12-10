@@ -21,7 +21,7 @@ Common traits:
 
 GitHub delays scheduled runs, by ~9-11 h in December 2026. 01:30 UTC is after the post-market session, so the volume bar is final. The old 07:00 backup once started mid-session (2026-11-13) and published from a partial bar. That incident led to [decisions/0004](decisions/0004-complete-sessions-only.md), and partial bars are now dropped, so a mid-session run is safe.
 
-Since 2026-12-07 Massive publishes the previous session's daily bar only around 13:30-15:15 UTC, so delayed runs that start earlier fail the quality gate (#188, #190). The 08:00 backup lands around 17-19 UTC, after Massive publishes and before the 21:00 close. The freshness guard skips it when an earlier run already succeeded.
+The 08:00 backup is one more chance on days GitHub drops or badly delays the first two runs; the freshness guard skips it when an earlier run already succeeded. (It was added for runs #188-#191, whose real cause was a Massive timestamp change, fixed in #25.)
 
 ### Freshness guard
 
@@ -31,7 +31,7 @@ Since 2026-12-07 Massive publishes the previous session's daily bar only around 
 
 | Item | Where |
 |---|---|
-| `MASSIVE_API_KEY` | GitHub Actions secret; locally in `.env` (gitignored) |
+| `ALPACA_KEY_ID`, `ALPACA_SECRET` | GitHub Actions secrets; locally in `.env` (gitignored) |
 | `API_KEY` | Optional, for the local FastAPI only |
 | Hosting | Cloudflare Pages serves `docs/` publicly; Pages Functions (`functions/`) gate `/data/premium/*` and `/data/history/*` behind a Gumroad license key (env `SESSION_SECRET`, `GUMROAD_PRODUCT_ID`). Domain in `docs/CNAME`. See decision 0008 |
 
@@ -39,13 +39,13 @@ Since 2026-12-07 Massive publishes the previous session's daily bar only around 
 
 | Service | Cost |
 |---|---|
-| Massive Stocks Developer (only data source) | $79 / month |
+| Alpaca market data, free plan (prices, dividends, news) | $0 |
 | GitHub Actions (private-repo minutes), Cloudflare Pages + Access, Hugging Face | Free tiers |
 
 ## Runbook
 
 **A scheduled stocks run failed.**
-1. Open the run log. `[DATA] fatal ...` comes from the quality gate (`etl_common/validation.py`); `Massive returned no data` means an API outage.
+1. Open the run log. `[DATA] fatal ...` comes from the quality gate (`etl_common/validation.py`); `The price source returned no data` or `Alpaca refused the request` means an API outage or a key problem. Dividends that are missing for a few weeks are normal on Alpaca: the next runs credit them and the ledger re-walk reports any revised trade.
 2. The 04:00 and 08:00 backups retry automatically. Otherwise use "Run workflow" (manual runs bypass the guard) before 21:00 UTC; after the close the run also needs today's bar, which Massive won't have until the next afternoon.
 3. Don't run the ETL locally and commit `docs/data` to fill the gap.
 

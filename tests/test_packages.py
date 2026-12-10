@@ -4,9 +4,10 @@ import yaml
 from research.advisor.packages import C1, C2, C3, PACKAGES, config_for
 from stocks_etl.validation import config_hash
 
-# Pinned on 2026-11-14 with the live quant config c3f2b4fc9bfd. If one moves, a package (or the
+# Re-pinned on 2026-12-10 with the live quant config 96cc134804aa (data_source: alpaca, decision 0010;
+# before: 25023599a276 / 590014512e0f / a0ce95d70157 on c3f2b4fc9bfd). If one moves, a package (or the
 # live config it builds on) changed: that is a new trial, so update deliberately.
-PINNED = {"C1": "25023599a276", "C2": "590014512e0f", "C3": "a0ce95d70157"}
+PINNED = {"C1": "1fe53d270dd3", "C2": "4a40aaab6eb6", "C3": "12ffdbbf244a"}
 
 
 def _quant():

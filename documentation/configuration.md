@@ -17,7 +17,7 @@ So:
 
 | Key | Meaning |
 |---|---|
-| `start`, `end`, `massive_history_years` | Price window (10-year plan history, floor 2016-11-14) |
+| `start`, `end`, `history_years` | Price window (rolling 10 years, floor 2016-11-14) |
 | `calendar` | Exchange calendar (`NYSE`) |
 | `strategy_label` | Readable name of the live config (`V4+news`) |
 | `output_dir`, `csv_compression` | Local outputs in `data/` |
@@ -37,7 +37,7 @@ So:
 | Sizing | `kelly_fraction: 0.5`, `target_vol: 0.20`, `max_es_loss: 0.01` |
 | Validation | `n_splits: 5`, `embargo_pct: 0.01`, `cpcv_groups: 6`, `cpcv_k: 2` |
 | Risk / MC | `mc_horizon`, `mc_paths`, `seed` |
-| Source | `data_source: massive` |
+| Source | `data_source: alpaca` (Massive until 2026-12-09; decision 0010) |
 
 ## Opt-in options (all off in the live config)
 

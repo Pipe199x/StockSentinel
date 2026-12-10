@@ -2,7 +2,7 @@ name: ETL News (cron + manual)
 
 on:
   schedule:
-    - cron: "15 12 * * *"   # 12:15 UTC daily (Massive news, no quota limit)
+    - cron: "15 12 * * *"   # 12:15 UTC daily (Alpaca news)
     # Backup run: only does work if the primary run did not publish (see guard step).
     - cron: "0 20 * * *"
   workflow_dispatch: {}
@@ -50,7 +50,8 @@ jobs:
         if: steps.guard.outputs.skip != 'true'
         uses: ./.github/actions/update-news
         with:
-          massive_api_key: ${{ secrets.MASSIVE_API_KEY }}
+          alpaca_key_id: ${{ secrets.ALPACA_KEY_ID }}
+          alpaca_secret: ${{ secrets.ALPACA_SECRET }}
           days: "2"
 
       - name: Verify published JSON is strict JSON (no NaN)
