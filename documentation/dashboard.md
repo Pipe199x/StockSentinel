@@ -38,7 +38,7 @@ In CI, `web.yml` runs `publish:docs` on every push to `main` that touches `web/`
 
 ## Rules
 
-- The "Live paper account" panel (`live-paper.tsx`) shows the Alpaca paper account from `broker_summary.json`; positions are paid (premium copy only).
+- Page order (2026-12-10, "less is more"): hero with the live account (`live-paper.tsx`, from `broker_summary.json`; the broker is not named on the page) → Today's picks → How it works (3 steps) → short FAQ → unlock CTA (Gumroad) → footer. Headlines, the backtest story, the model portfolio and technical details are no longer on the page; their components remain. Positions in the live account are paid (premium copy only).
 
 - Trade cards label picks the ledger did not book (`booked === false`): "already holding since <date>", a side reversal, or "not booked". The FAQ entry on checking picks appears only when `manifest.commitments.health` is `ok`.
 

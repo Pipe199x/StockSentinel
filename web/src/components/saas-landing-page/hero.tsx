@@ -427,12 +427,13 @@ export function Hero({
   title: ReactNode;
   lead: ReactNode;
   primary: { href: string; label: string };
-  secondary: { href: string; label: string };
+  secondary?: { href: string; label: string };
   extra?: ReactNode;
-  inputs: HeroNode[];
-  outputs: HeroNode[];
-  labels: HeroLabels;
-  caption: string;
+  /** The beam diagram is optional: omit inputs to render a text-only hero. */
+  inputs?: HeroNode[];
+  outputs?: HeroNode[];
+  labels?: HeroLabels;
+  caption?: string;
 }) {
   return (
     <div id="top" className="relative isolate w-full overflow-x-clip bg-(--folio-paper) text-(--folio-ink) antialiased">
@@ -449,21 +450,27 @@ export function Hero({
             <Button href={primary.href} variant="solid">
               {primary.label}
             </Button>
-            <Button href={secondary.href} variant="outline">
-              {secondary.label}
-            </Button>
+            {secondary && (
+              <Button href={secondary.href} variant="outline">
+                {secondary.label}
+              </Button>
+            )}
           </div>
           {extra}
         </div>
       </section>
 
-      <section aria-label={caption} className="pb-12 md:pb-20">
-        <figure className="relative mx-auto mt-10 w-full max-w-6xl px-2 sm:px-4">
-          <DiagramCanvas layout={narrowLayout(inputs, outputs, labels)} className="mx-auto max-w-sm md:hidden" />
-          <DiagramCanvas layout={wideLayout(inputs, outputs, labels)} className="max-md:hidden" />
-          <figcaption className="sr-only">{caption}</figcaption>
-        </figure>
-      </section>
+      {inputs && outputs && labels ? (
+        <section aria-label={caption} className="pb-12 md:pb-20">
+          <figure className="relative mx-auto mt-10 w-full max-w-6xl px-2 sm:px-4">
+            <DiagramCanvas layout={narrowLayout(inputs, outputs, labels)} className="mx-auto max-w-sm md:hidden" />
+            <DiagramCanvas layout={wideLayout(inputs, outputs, labels)} className="max-md:hidden" />
+            <figcaption className="sr-only">{caption}</figcaption>
+          </figure>
+        </section>
+      ) : (
+        <div className="pb-12 md:pb-20" />
+      )}
     </div>
   );
 }
