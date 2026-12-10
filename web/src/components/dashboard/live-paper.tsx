@@ -1,29 +1,28 @@
 "use client";
 
 /**
- * The live account that follows every pick (decision 0011), in the hero. Google Finance quote
- * layout (value + change pill, range tabs, chart with a dotted start line, stats grid) on the
- * Aceternity CardSpotlight. The broker is not named. Until the live account has a few days of
- * history, the chart shows the model portfolio followed live since Nov 11.
+ * The live account that follows every pick (decision 0011), in the hero. Google Finance layout in
+ * plain words (readable without any stock knowledge), on the site's Aceternity GlowingEffect card,
+ * so it follows the light/dark toggle. The broker is not named. Until the live account has a week
+ * of history, the chart shows the practice portfolio followed since Nov 11.
  */
 import { useState } from "react";
-import { IconArrowDownRight, IconArrowUpRight } from "@tabler/icons-react";
-import { CardSpotlight } from "@/components/ui/card-spotlight";
+import { GlowingEffect } from "@/components/ui/glowing-effect";
 import { QuoteChart, type Point } from "@/components/charts/line-chart";
 import { cn } from "@/lib/utils";
-import { longDate, num, pct, shortDate } from "@/lib/format";
+import { num, pct, shortDate } from "@/lib/format";
 import type { BrokerSummary, PaperSummary } from "@/lib/data";
 import { compactMoney, money } from "./story";
 
 const LIVE_CURVE_MIN = 5;
 const RANGES = [
-  { key: "5D", days: 7 },
-  { key: "1M", days: 31 },
-  { key: "Max", days: Infinity },
+  { key: "Last week", days: 7 },
+  { key: "Last month", days: 31 },
+  { key: "Since the start", days: Infinity },
 ] as const;
 
 export function LivePaper({ broker, paper }: { broker: BrokerSummary; paper?: PaperSummary | null }) {
-  const [range, setRange] = useState<(typeof RANGES)[number]["key"]>("Max");
+  const [range, setRange] = useState<(typeof RANGES)[number]["key"]>("Since the start");
   const [hover, setHover] = useState<Point | null>(null);
   const start = broker.start_equity;
   const live = (broker.equity_curve ?? []).map((p) => ({ date: p.date, value: p.equity }));
@@ -42,40 +41,28 @@ export function LivePaper({ broker, paper }: { broker: BrokerSummary; paper?: Pa
   const change = shown.value - start;
   const up = change >= 0;
   const vals = all.map((p) => p.value);
-  const closed = paper?.counts?.closed ?? 0;
   const stats: [string, string][] = [
-    ["Start", money(start)],
-    ["High", vals.length ? money(Math.max(...vals)) : "—"],
-    ["Low", vals.length ? money(Math.min(...vals)) : "—"],
-    ["Open trades", num(useLive ? (broker.n_positions ?? 0) : (paper?.counts?.open ?? 0), 0)],
-    ["Closed trades", num(closed, 0)],
-    ["Win rate", paper?.win_rate != null ? pct(paper.win_rate) : "—"],
+    ["Started with", money(start)],
+    ["Highest", vals.length ? money(Math.max(...vals)) : "—"],
+    ["Lowest", vals.length ? money(Math.min(...vals)) : "—"],
+    ["Trades open now", num(useLive ? (broker.n_positions ?? 0) : (paper?.counts?.open ?? 0), 0)],
+    ["Trades finished", num(paper?.counts?.closed ?? 0, 0)],
     ["Updated", shortDate(broker.as_of)],
-    ["Since", shortDate(all[0]?.date ?? broker.tracking_since)],
-    ["Source", useLive ? "Live account" : "Model portfolio"],
   ];
 
   return (
-    <CardSpotlight className="dark mt-6 w-full max-w-3xl rounded-3xl p-5 text-left sm:p-7">
-      <div className="relative z-20 text-neutral-100">
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-          <span className="text-4xl tracking-tight tabular-nums sm:text-5xl">
-            {money(shown.value)} <span className="text-base text-neutral-400">USD</span>
-          </span>
-          <span className={cn("inline-flex items-center gap-0.5 rounded-md px-2 py-0.5 text-sm font-medium tabular-nums", up ? "bg-emerald-400/20 text-emerald-300" : "bg-rose-400/20 text-rose-300")}>
-            {up ? <IconArrowUpRight className="size-4" /> : <IconArrowDownRight className="size-4" />}
-            {pct(Math.abs(change / start))}
-          </span>
-          <span className={cn("text-sm tabular-nums", up ? "text-emerald-300" : "text-rose-300")}>
-            {up ? "+" : "−"}
-            {money(Math.abs(change))} since start
-          </span>
-        </div>
-        <p className="mt-1 text-xs text-neutral-400">
-          {hover ? longDate(hover.date) : `${longDate(last.date)}, close`} · {useLive ? "Live account" : "Model portfolio, followed live"} · Simulated money · Not advice
+    <div className="relative mt-6 w-full max-w-3xl rounded-3xl border border-neutral-200 bg-white p-5 text-left sm:p-7 dark:border-white/[0.1] dark:bg-[#1c1c1a]">
+      <GlowingEffect spread={40} glow disabled={false} proximity={64} inactiveZone={0.01} borderWidth={2} />
+      <div className="relative">
+        <p className="text-5xl font-semibold tracking-tight tabular-nums sm:text-6xl">{money(shown.value)}</p>
+        <p className={cn("mt-2 text-lg font-medium", up ? "text-emerald-600 dark:text-emerald-400" : "text-rose-600 dark:text-rose-400")}>
+          {hover ? `On ${shortDate(hover.date)}: ` : ""}
+          {up ? "Up" : "Down"} {money(Math.abs(change))} ({pct(Math.abs(change / start))})
+          <span className="font-normal text-neutral-500"> since it started with {money(start)}</span>
         </p>
+        <p className="mt-1 text-sm text-neutral-500">This is what {money(start)} became by following every pick. Practice money, real prices.</p>
 
-        <div role="tablist" aria-label="Chart range" className="mt-5 flex gap-6 border-b border-white/10 text-sm">
+        <div role="tablist" aria-label="Chart period" className="mt-6 flex flex-wrap gap-x-6 border-b border-neutral-200 text-sm dark:border-white/10">
           {RANGES.map((r) => {
             const enabled = inRange(r.days).length > 1;
             const active = r.key === range;
@@ -87,7 +74,11 @@ export function LivePaper({ broker, paper }: { broker: BrokerSummary; paper?: Pa
                 aria-selected={active}
                 disabled={!enabled}
                 onClick={() => setRange(r.key)}
-                className={cn("-mb-px border-b-2 pb-2 transition", active ? "border-cyan-400 text-cyan-300" : "border-transparent text-neutral-400 hover:text-neutral-200", !enabled && "cursor-not-allowed opacity-40")}
+                className={cn(
+                  "-mb-px border-b-2 pb-2 transition",
+                  active ? "border-cyan-500 text-cyan-700 dark:text-cyan-300" : "border-transparent text-neutral-500 hover:text-neutral-800 dark:hover:text-neutral-200",
+                  !enabled && "cursor-not-allowed opacity-40",
+                )}
               >
                 {r.key}
               </button>
@@ -95,24 +86,18 @@ export function LivePaper({ broker, paper }: { broker: BrokerSummary; paper?: Pa
           })}
         </div>
 
-        <QuoteChart
-          points={points}
-          baseline={{ value: start, label: "Start" }}
-          format={compactMoney}
-          onHover={setHover}
-          label={useLive ? "Live account value" : "Model portfolio value"}
-          className="mt-4"
-        />
+        <QuoteChart points={points} baseline={{ value: start, label: "Started with" }} format={compactMoney} onHover={setHover} label="What the account was worth each day" className="mt-4" />
 
-        <dl className="mt-5 grid grid-cols-1 gap-x-8 gap-y-2 text-sm sm:grid-cols-3">
+        <dl className="mt-5 grid grid-cols-2 gap-x-8 gap-y-2 text-sm sm:grid-cols-3">
           {stats.map(([k, v]) => (
             <div key={k} className="flex items-center justify-between gap-4">
-              <dt className="text-neutral-400">{k}</dt>
-              <dd className="tabular-nums">{v}</dd>
+              <dt className="text-neutral-500">{k}</dt>
+              <dd className="font-medium tabular-nums">{v}</dd>
             </div>
           ))}
         </dl>
+        {!useLive && <p className="mt-4 text-xs text-neutral-500">Showing the practice portfolio until the live account has a week of history.</p>}
       </div>
-    </CardSpotlight>
+    </div>
   );
 }

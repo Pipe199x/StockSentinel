@@ -236,7 +236,7 @@ export function QuoteChart({
 
   const last = points[points.length - 1];
   const up = last.value >= baseline.value;
-  const color = up ? "#34d399" : "#fb7185";
+  const color = up ? "#10b981" : "#f43f5e";
   const n = points.length;
   const xTicks = [...new Set(Array.from({ length: Math.min(5, n) }, (_, k) => Math.round((k * (n - 1)) / Math.max(Math.min(5, n) - 1, 1))))];
   const onMove = (e: React.PointerEvent) => {
@@ -269,22 +269,22 @@ export function QuoteChart({
       </defs>
       {ticks(geo.lo, geo.hi).map((t, i) => (
         <g key={`${i}-${t}`}>
-          <line x1={QP.l} x2={QW - QP.r} y1={geo.y(t)} y2={geo.y(t)} className="stroke-white/[0.08]" />
-          <text x={QP.l - 10} y={geo.y(t)} textAnchor="end" dominantBaseline="middle" className="fill-neutral-400 text-[12px]">
+          <line x1={QP.l} x2={QW - QP.r} y1={geo.y(t)} y2={geo.y(t)} className="stroke-neutral-200 dark:stroke-white/[0.08]" />
+          <text x={QP.l - 10} y={geo.y(t)} textAnchor="end" dominantBaseline="middle" className="fill-neutral-500 text-[12px]">
             {format(t)}
           </text>
         </g>
       ))}
       {xTicks.map((i) => (
-        <text key={i} x={geo.x(i)} y={QH - 6} textAnchor={i === 0 ? "start" : i === n - 1 ? "end" : "middle"} className="fill-neutral-400 text-[12px]">
+        <text key={i} x={geo.x(i)} y={QH - 6} textAnchor={i === 0 ? "start" : i === n - 1 ? "end" : "middle"} className="fill-neutral-500 text-[12px]">
           {shortDate(points[i].date)}
         </text>
       ))}
-      <line x1={QP.l} x2={QW - QP.r} y1={by} y2={by} strokeDasharray="1 5" strokeLinecap="round" strokeWidth={2} className="stroke-neutral-400" />
-      <text x={QW - QP.r + 10} y={by - 8} className="fill-neutral-300 text-[12px]">
+      <line x1={QP.l} x2={QW - QP.r} y1={by} y2={by} strokeDasharray="1 5" strokeLinecap="round" strokeWidth={2} className="stroke-neutral-400 dark:stroke-neutral-500" />
+      <text x={QW - QP.r + 10} y={by - 8} className="fill-neutral-600 text-[12px] dark:fill-neutral-300">
         {baseline.label}
       </text>
-      <text x={QW - QP.r + 10} y={by + 10} className="fill-neutral-300 text-[12px]">
+      <text x={QW - QP.r + 10} y={by + 10} className="fill-neutral-600 text-[12px] dark:fill-neutral-300">
         {format(baseline.value)}
       </text>
       <path d={geo.a} fill="url(#qc-fill)" />
