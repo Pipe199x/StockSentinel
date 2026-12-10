@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-09",
   "started": "2026-11-11",
-  "config_hash": "c3f2b4fc9bfd",
+  "config_hash": "96cc134804aa",
   "counts": {
     "pending": 0,
     "open": 7,
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.005845115853501892,
+  "total_return": -0.005906749601388928,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -56,39 +56,39 @@
     },
     {
       "date": "2026-11-27",
-      "equity": 0.9940508920024216
+      "equity": 0.993958812479498
     },
     {
       "date": "2026-11-30",
-      "equity": 0.9937143485360297
+      "equity": 0.9936222690131061
     },
     {
       "date": "2026-12-01",
-      "equity": 0.9938949130086129
+      "equity": 0.9937667593054985
     },
     {
       "date": "2026-12-02",
-      "equity": 0.9945907733271284
+      "equity": 0.994462619624014
     },
     {
       "date": "2026-12-03",
-      "equity": 0.995081162461353
+      "equity": 0.9947746394345477
     },
     {
       "date": "2026-12-04",
-      "equity": 0.9952480089762928
+      "equity": 0.9951863752284059
     },
     {
       "date": "2026-12-07",
-      "equity": 0.9947237799664147
+      "equity": 0.9946621462185277
     },
     {
       "date": "2026-12-08",
-      "equity": 0.9938792170406785
+      "equity": 0.9938175832927916
     },
     {
       "date": "2026-12-09",
-      "equity": 0.9941548841464981
+      "equity": 0.9940932503986111
     }
   ],
   "recent_closed": [
@@ -154,13 +154,13 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.06093901841216936,
-    "backtest_expected_value": 0.0020268502852562043,
+    "backtest_sr_per_trade": 0.024117107575105035,
+    "backtest_expected_value": 0.00425658961653862,
     "backtest_cpcv_range": [
-      0.015678246569979137,
-      0.10760458593935651
+      0.0042469640670335,
+      0.07735744656109109
     ],
-    "backtest_cpcv_median": 0.06485859100424843,
+    "backtest_cpcv_median": 0.03861410880729728,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
@@ -172,17 +172,17 @@
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.5139794243390755,
-    "p_backtest": 0.5322283609576427,
-    "trades_required": 5882,
+    "p_breakeven": 0.5012351283844229,
+    "p_backtest": 0.540796963946869,
+    "trades_required": 1252,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 84.92611418047882,
+    "years_to_go": 18.554307400379503,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.0020268502852562043,
+    "backtest_ev": 0.00425658961653862,
     "points": [],
     "status": "collecting"
   },

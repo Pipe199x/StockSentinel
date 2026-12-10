@@ -1,7 +1,559 @@
 {
-  "as_of": "2026-12-10T02:59:27.326674+00:00",
+  "as_of": "2026-12-10T15:09:41.073068+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-141298953",
+      "published_at": "2026-12-10T14:33:10Z",
+      "source": "fiscal.ai",
+      "title": "Seaport Global Adjusts Price Target on NextEra Energy to $57 From $56",
+      "summary": "Seaport Global has revised its price target for NextEra Energy, increasing it to $57 from the previous $56.",
+      "url": "https://www.marketscreener.com/news/seaport-global-adjusts-price-target-on-nextera-energy-to-57-from-56-ce7850d8d98df222",
+      "image_url": null,
+      "raw_tickers": [
+        "NEE"
+      ],
+      "all_tickers": [
+        "NEE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NEE"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9476
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141297964",
+      "published_at": "2026-12-10T14:32:48Z",
+      "source": "fiscal.ai",
+      "title": "Russian President Putin Agrees to Trump's Request Regarding Coca-Cola Assets",
+      "summary": "Russian President Vladimir Putin stated that he has agreed to a request from U.S. President Donald Trump to refrain from placing the assets of Coca-Cola's bottling operations in Russia under state administration.",
+      "url": "https://www.marketscreener.com/news/putin-says-he-will-not-seize-coca-cola-s-assets-in-russia-ce7850d8d98df725",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5737
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141297933",
+      "published_at": "2026-12-10T14:32:24Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Upgrades Clorox to Neutral",
+      "summary": "Goldman Sachs has upgraded its rating for The Clorox Company from Sell to Neutral, setting a price target of $102.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-clorox-to-neutral-from-sell-price-target-is-102-ce7850dbd08fff24",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9458
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141296983",
+      "published_at": "2026-12-10T14:31:35Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase & Co. Increases Stake in GB Group PLC",
+      "summary": "JPMorgan Chase & Co. reported an increase in its total voting rights in GB Group PLC to approximately 6.96%.",
+      "url": "https://www.investegate.co.uk/announcement/rns/gb-group--gbg/holding-s-in-company/9919098",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.94
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141296981",
+      "published_at": "2026-12-10T14:31:32Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement",
+      "summary": "NVIDIA has disclosed that CEO Jensen Huang is prohibited from participating in cash incentive plans through fiscal 2028 and forfeited unvested equity awards upon his resignation in November.",
+      "url": "https://www.morningstar.com/news/marketwatch/20261210159/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7769
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141296978",
+      "published_at": "2026-12-10T14:31:29Z",
+      "source": "fiscal.ai",
+      "title": "Displai Integrates POS-Powered Menu Boards with Amazon Signage Devices",
+      "summary": "Displai has launched a solution that enables restaurants to display and update menus and prices on Amazon signage devices.",
+      "url": "https://www.prnewswire.com/news-releases/displai-brings-pos-powered-menu-boards-to-amazon-signage-devices-making-it-simple-for-restaurants-to-keep-menus-and-prices-up-to-date-on-every-screen-with-a-free-amazon-signage-stick-to-get-started-302963370.html",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5661
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141241888",
+      "published_at": "2026-12-10T13:02:49Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA Reviews Taiwanese Deliveries Amid Regulatory and Litigation Risks",
+      "summary": "NVIDIA is conducting an internal review of certain product shipments to a customer in Taiwan due to potential export control violations.",
+      "url": "https://www.marketscreener.com/news/nvidia-faces-increased-regulatory-litigation-risks-as-chip-giant-reviews-certain-taiwanese-deliveri-ce7850dbd08afe26",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9623
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141241388",
+      "published_at": "2026-12-10T13:01:58Z",
+      "source": "fiscal.ai",
+      "title": "N-able Launches Cove Data Protection for Google Workspace",
+      "summary": "N-able has made its Cove Data Protection solution generally available for Google Workspace users.",
+      "url": "https://www.marketscreener.com/news/n-able-makes-cove-data-protection-for-google-workspace-generally-available-ce7850dbd088ff27",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5073
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141241346",
+      "published_at": "2026-12-10T13:01:31Z",
+      "source": "fiscal.ai",
+      "title": "Cerenome Expands CSF Diagnostic Testing Coverage with UnitedHealthcare",
+      "summary": "Cerenome has reached an agreement to expand insurance coverage for its cerebrospinal fluid (CSF) diagnostic testing through UnitedHealthcare.",
+      "url": "https://www.morningstar.com/news/globe-newswire",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9479
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141230764",
+      "published_at": "2026-12-10T12:35:40Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA-Backed Nscale Pauses Data Center Construction in West Virginia",
+      "summary": "Nscale, an AI infrastructure provider backed by NVIDIA, has paused construction on its Monarch Compute Campus due to financing challenges.",
+      "url": "https://www.morningstar.com/news/marketwatch/20261210133/a-446-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9603
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141229542",
+      "published_at": "2026-12-10T12:32:40Z",
+      "source": "fiscal.ai",
+      "title": "Bernstein Adjusts Price Target on Home Depot to $345 From $360",
+      "summary": "Bernstein has revised its price target for The Home Depot, Inc. shares, lowering it from $360 to $345.",
+      "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-home-depot-to-345-from-360-ce7850dbd08cf524",
+      "image_url": null,
+      "raw_tickers": [
+        "HD"
+      ],
+      "all_tickers": [
+        "HD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "HD"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.899
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141229152",
+      "published_at": "2026-12-10T12:31:37Z",
+      "source": "fiscal.ai",
+      "title": "The Goldman Sachs Group, Inc. Discloses Change in Voting Rights in Gerresheimer AG",
+      "summary": "The Goldman Sachs Group, Inc. reported a change in its voting rights position in German company Gerresheimer AG, reaching a total of 12.79%.",
+      "url": "https://www.placera.se/pressmeddelanden/gerresheimer-gerresheimer-ag-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-20261210",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5016
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141229151",
+      "published_at": "2026-12-10T12:31:34Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft President Brad Smith Calls for Stricter AI Safety Regulations",
+      "summary": "Microsoft President Brad Smith has urged U.S. lawmakers to implement more stringent safety regulations for artificial intelligence, citing risks related to autonomous AI agents.",
+      "url": "https://www.sycb.gr/169127-neuralese-%CE%BC%CE%BF%CE%BD%CF%84%CE%AD%CE%BB%CE%B1-ai-%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%BF%CF%8D%CE%BD-%CF%83%CE%B5-%CE%BC%CF%85%CF%83%CF%84%CE%B9%CE%BA",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.6043
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141211733",
+      "published_at": "2026-12-10T11:32:49Z",
+      "source": "fiscal.ai",
+      "title": "Teamsters Union Urges New York City Council to Pass Delivery Protection Act",
+      "summary": "The International Brotherhood of Teamsters is mobilizing support for the Delivery Protection Act, a bill scheduled for a vote by the New York City Council on December 17, 2026, which aims to regulate Amazon's delivery subcontracting model.",
+      "url": "https://www.prnewswire.com/news-releases/obrien-to-new-york-city-council-make-history-by-passing-the-delivery-protection-act-302962928.html",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7417
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141211732",
+      "published_at": "2026-12-10T11:32:49Z",
+      "source": "fiscal.ai",
+      "title": "Amazon Reportedly Scaling Back Kindle Ebook Business in India",
+      "summary": "Reports indicate that Amazon is withdrawing or reducing its Kindle ebook business operations within the Indian market.",
+      "url": "https://www.varindia.com/news/amazon-pulling-back-its-kindle-ebook-business-in-india",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9602
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141211730",
+      "published_at": "2026-12-10T11:32:43Z",
+      "source": "fiscal.ai",
+      "title": "Boeing Reassures 737 Max Production Targets Amid Layoffs",
+      "summary": "Boeing has issued assurances that recent workforce reductions will not impact its production targets for the 737 Max aircraft.",
+      "url": "https://www.marketscreener.com/news/boeing-reassures-layoffs-won-t-disrupt-737-max-production-targets-ce7850dbde80f024",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.95
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141211729",
+      "published_at": "2026-12-10T11:32:40Z",
+      "source": "fiscal.ai",
+      "title": "HSBC Upgrades Pfizer to Buy",
+      "summary": "HSBC has upgraded its rating for Pfizer from \"Hold\" to \"Buy,\" setting a price target of $35.",
+      "url": "https://www.marketscreener.com/news/hsbc-upgrades-pfizer-to-buy-from-hold-price-target-is-35-ce7850dbd180f725",
+      "image_url": null,
+      "raw_tickers": [
+        "PFE"
+      ],
+      "all_tickers": [
+        "PFE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PFE"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.947
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141211727",
+      "published_at": "2026-12-10T11:32:24Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Forecasts 2027 Expenses",
+      "summary": "JPMorgan Chase has projected its total expenses for 2027 to be in the range of $116 billion to $117 billion.",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_d4fa3b0f-d368-40b1-bef3-63600f4e61a9",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7961
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141211726",
+      "published_at": "2026-12-10T11:32:24Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Reaches 400,000 Clients in Germany",
+      "summary": "JPMorgan Chase has surpassed 400,000 customers and $21 billion in deposits in Germany following the launch of its digital banking operations.",
+      "url": "https://www.marketscreener.com/news/jpmorgan-chase-hits-400-000-chase-clients-over-21-billion-in-deposits-in-germany-ce7850dbd18af025",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8468
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141211433",
+      "published_at": "2026-12-10T11:31:19Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Participates in Acquisition of GM3 High-Yield Bond",
+      "summary": "Bank of America is reported to be among several financial institutions that acquired portions of a $619 million high-yield bond issued by Australian miner GM3.",
+      "url": "https://www.moomoo.com/news/post/1007235156/market-chatter-blackrock-other-banks-acquire-portions-of-gm3-s",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8717
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141211431",
+      "published_at": "2026-12-10T11:31:12Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Joins Net Zero Innovation Hub for Data Centers",
+      "summary": "Microsoft is among the founding members of the Net Zero Innovation Hub for Data Centers, a collaborative initiative focused on de-risking and deploying sustainable technologies for the data center industry.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418865/0/en/airjoule-technologies-data4-and-the-net-zero-innovation-hub-deploy-first-of-a-kind-waste-heat-to-water-system-at-an-operating-commercial-data-center-in-france.html",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.748
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141146025",
+      "published_at": "2026-12-10T03:02:07Z",
+      "source": "fiscal.ai",
+      "title": "Google Partners with Sumitomo and Tepco for Hydroelectric Power in Japan",
+      "summary": "Google has entered into a virtual power purchase agreement with Sumitomo and Tokyo Electric Power (Tepco) to supply hydroelectric power to its Japanese data centers.",
+      "url": "https://www.moomoo.com/stock/GOOGL-US?chain_id=Name1K9-3FXPhg.1le7ng0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A59%2C%22f%22%3A%22www.moomoo.com%2Foptions%2FTER261023P392500-US%2Fcommunity%22%7D",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8886
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141145962",
+      "published_at": "2026-12-10T03:01:40Z",
+      "source": "fiscal.ai",
+      "title": "Johnson & Johnson to Participate in 45th Annual J.P. Morgan Healthcare Conference",
+      "summary": "Johnson & Johnson announced that management will participate in a fireside chat at the 45th Annual J.P. Morgan Healthcare Conference on January 11, 2027.",
+      "url": "https://natlawreview.com/press-releases/johnson-johnson-participate-45th-annual-jp-morgan-healthcare-conference",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9302
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "182bf4f408055652e16ce03b807f0ad587d8dd187396176aab4291ca7ac19c87",
       "published_at": "2026-12-10T01:07:00Z",
@@ -26,6 +578,30 @@
       "sentiment": {
         "label": "negative",
         "score": 0.8516
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141142098",
+      "published_at": "2026-12-10T01:01:10Z",
+      "source": "fiscal.ai",
+      "title": "Base Power Announces $500 Million Tax Equity Investment With Walmart",
+      "summary": "Base Power has entered into a $500 million tax equity agreement with Walmart to support the deployment of residential energy storage batteries.",
+      "url": "https://www.businesswire.com/newsroom/industry/energy",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9116
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -56,58 +632,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.5465
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "9be6e549ce49d4532beb221d1596fcc1f113b6c0e2aee7ba7c9e3cedcf7b1c35",
-      "published_at": "2026-12-10T00:42:02Z",
-      "source": "The Motley Fool",
-      "title": "Is Amazon Stock a Buy After AWS re:Invent?",
-      "summary": "Amazon showed off its next AI chip, Trainium4, which is on track for 10 times the compute of the current generation and arrives in the second half of 2027, plus a cheaper AI model called Ergo. Despite the news, the stock ended the week roughly flat and trades about 10% below its August record. Amazon's free cash flow swung to a $42.4 billion outflow over the last four quarters as it spends heavily on AI infrastructure, and it has borrowed heavily, including $13 billion of convertible notes. With the stock trading near 24 times expected 2027 earnings and free cash flow worsening, the author rates Amazon a hold while AWS growth near 40% remains a strength.",
-      "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7c90e8c55228f3b6bad7b4cd91d5320747d510bc-2560x1647.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8731
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "e5284e1c81fc83d7aab940217118cde23efa2bca3e48036acedb07e41108e687",
-      "published_at": "2026-12-10T00:42:02Z",
-      "source": "The Motley Fool",
-      "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
-      "summary": "Keithen Drury argues that AI stocks are currently out of favor and trade at deep discounts, making now a good time to buy before sentiment flips in 2027. He highlights Taiwan Semiconductor and Micron as essential chip manufacturers whose revenues are expected to grow strongly in 2027 (about 38% and 106%, respectively) despite low valuations, and Nvidia as a stock weighed down by bad news (CEO issues and China export concerns) that trades at just 16 times trailing earnings while management guides to 75% revenue growth next year.",
-      "url": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c85a8dbc9e3397b3ab915335f30858c15e4ecb6-2120x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AMD",
-        "AVGO",
-        "MU",
-        "NVDA",
-        "TSM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.563
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -280,13 +804,61 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "e4af8e62bfffd50b92648150658acc19a3806b410ff45b51fd32abcd2dcca59a",
-      "published_at": "2026-12-09T22:23:01Z",
-      "source": "The Motley Fool",
-      "title": "Prediction: Nvidia Stock Could Be Worth as Much as $475 in 2030. Here's What Has to Happen.",
-      "summary": "Motley Fool analyst Matt DiLallo sees Nvidia's stock reaching about $475 by 2030 in a bull case, which requires earnings per share to grow roughly 21% annually to about $20.67 in fiscal 2031 and the P/E multiple to expand from about 16x to 23x. Nvidia trades near $130 at roughly 15-16 times earnings after a sell-off, despite earnings more than doubling last quarter. Three conditions must hold: continued growth in AI data center spending (about 93% of revenue), stable profitability as gross margin guides down to 71%-72% from 74.9%, and investor confidence in growth beyond 2030. If these falter, the bear case puts the stock near $119 in 2030. The author treats the bull case as upside rather than a plan and is waiting for a lower price before buying more.",
-      "url": "https://www.fool.com/investing/2026/12/09/prediction-nvidia-stock-could-be-worth-as-much-as-usd475-in-2030-here-s-what-has-to-happen/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F41f145f6a5030a7e8cd38a9106334457911011c9-1580x888.jpg&w=1200&op=resize",
+      "id": "alpaca-140977253",
+      "published_at": "2026-12-09T22:33:05Z",
+      "source": "fiscal.ai",
+      "title": "The Coca-Cola Company Elects Rob Gehring as Executive Vice President",
+      "summary": "The Coca-Cola Company has elected Rob Gehring as an executive vice president of the company.",
+      "url": "https://www.barchart.com/press-releases/9213044/board-of-directors-of-the-coca-cola-company-elects-new-officer",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.856
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140973636",
+      "published_at": "2026-12-09T22:31:38Z",
+      "source": "fiscal.ai",
+      "title": "UnitedHealthcare Grants Prior Authorization for ReWalk 7 Robotic Exoskeleton",
+      "summary": "UnitedHealthcare has issued a prior authorization for a patient to receive the ReWalk 7 personal robotic exoskeleton, marking a significant reimbursement milestone for the medical device.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418269/32993/en/lifeward-secures-expedited-unitedhealthcare-medicare-advantage-approval-for-rewalk-7-robotic-exoskeleton-advancing-reimbursement-momentum.html",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9195
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140973633",
+      "published_at": "2026-12-09T22:31:37Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA Files Quarterly Report with New Disclosures on Governance and Controls",
+      "summary": "NVIDIA has filed its Form 10-Q for the quarter ended October 25, 2026, following a previously requested extension, disclosing material weaknesses in financial reporting and information regarding CEO Jensen Huang's personal relationships.",
+      "url": "https://www.morningstar.com/news/marketwatch/20261209350/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q",
+      "image_url": null,
       "raw_tickers": [
         "NVDA"
       ],
@@ -299,7 +871,31 @@
       ],
       "sentiment": {
         "label": "negative",
-        "score": 0.556
+        "score": 0.953
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140973630",
+      "published_at": "2026-12-09T22:31:34Z",
+      "source": "fiscal.ai",
+      "title": "Google Begins Global Rollout of Gemini Agent for Businesses",
+      "summary": "Google has initiated a phased global launch of its Gemini agent, an AI-powered assistant designed to automate complex business tasks.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/google-launches-gemini-agent-with-expanded-ai-1036835463",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8242
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -379,6 +975,78 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
+      "id": "alpaca-140871643",
+      "published_at": "2026-12-09T21:31:43Z",
+      "source": "fiscal.ai",
+      "title": "Howard Buffett Rejoins The Coca-Cola Company Board of Directors",
+      "summary": "Howard G. Buffett, Chairman of Berkshire Hathaway, has been appointed to rejoin the board of directors for The Coca-Cola Company.",
+      "url": "https://www.morningstar.com/news/dow-jones/202612097280/coca-cola-names-berkshire-hathaway-chairman-howard-buffett-to-rejoin-board",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9375
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140871639",
+      "published_at": "2026-12-09T21:31:36Z",
+      "source": "fiscal.ai",
+      "title": "FINTECH.TV Launches Programming on Amazon Fire TV",
+      "summary": "Fintech Media Group has launched its FINTECH.TV programming on Amazon's Fire TV Free Streaming service, expanding its distribution reach.",
+      "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/fintech.tv-expands-global-financial-news-distribution-with-launc-1551127",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.914
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140871638",
+      "published_at": "2026-12-09T21:31:36Z",
+      "source": "fiscal.ai",
+      "title": "University of Arizona Signs Multiyear Broadcasting Agreement with Amazon",
+      "summary": "The University of Arizona has entered into a multiyear agreement with Amazon to broadcast select basketball games on Prime Video starting in the 2027-28 season.",
+      "url": "https://www.barchart.com/story/news/9211824/no-12-arizona-signs-multiyear-deal-with-amazon-to-broadcast-basketball-games",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8916
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
       "id": "5f767d36a7cb9cb7dfabf6884b7b57d1aa62891d9fb107829a42358bc74d3f11",
       "published_at": "2026-12-09T21:30:02Z",
       "source": "The Motley Fool",
@@ -452,34 +1120,26 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "32d3c2814284ab2662ebafaa0f93e21030167f1f9dc2bd24109e8f6a79ee7f83",
-      "published_at": "2026-12-09T20:00:02Z",
-      "source": "The Motley Fool",
-      "title": "CME vs. SoFi Technologies: Which Stock Is a Better Buy for 2027?",
-      "summary": "The article compares CME Group, a high-margin derivatives exchange with about 62% net margin and steady growth, against SoFi Technologies, a fast-growing digital bank and fintech platform with 35% revenue growth but lower net margin and negative free cash flow. CME trades at a higher forward P/E (about 25.7x versus 21.3x for SoFi), and analysts expect it to grow revenue about 6% in 2027. SoFi is projected to grow revenue 26% in 2027 to $6.4 billion. The author concludes SoFi is the better choice for 2027, citing its growth and valuation discount to CME.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/09/cme-vs-sofi-technologies-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F72ecf92f3eaa5052a72cc68434eedf6672c59801-4992x3328.jpg&w=1200&op=resize",
+      "id": "alpaca-140725453",
+      "published_at": "2026-12-09T20:03:02Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Adjusts Price Target on AutoZone",
+      "summary": "Goldman Sachs updated its price target for AutoZone, Inc. to $3,670 from $3,917.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-autozone-to-3-670-from-3-917-ce7850dbd981f326",
+      "image_url": null,
       "raw_tickers": [
-        "GOOGL"
+        "GS"
       ],
       "all_tickers": [
-        "CME",
-        "FLUT",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "MA",
-        "SOFI",
-        "SPGI"
+        "GS"
       ],
       "is_spam": false,
       "tickers": [
-        "GOOGL"
+        "GS"
       ],
       "sentiment": {
         "label": "positive",
-        "score": 0.8361
+        "score": 0.8772
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -531,6 +1191,78 @@
       "sentiment": {
         "label": "negative",
         "score": 0.9665
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140625483",
+      "published_at": "2026-12-09T19:02:29Z",
+      "source": "fiscal.ai",
+      "title": "Baird Adjusts Caterpillar Price Target to $614 From $729",
+      "summary": "Baird has revised its price target for Caterpillar Inc. shares, lowering the target from $729 to $614.",
+      "url": "https://www.marketscreener.com/news/baird-adjusts-caterpillar-price-target-to-614-from-729-ce7850dbdb8ef52c",
+      "image_url": null,
+      "raw_tickers": [
+        "CAT"
+      ],
+      "all_tickers": [
+        "CAT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CAT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.6949
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140623929",
+      "published_at": "2026-12-09T19:01:56Z",
+      "source": "fiscal.ai",
+      "title": "Downy and Meijer Announce Continued Partnership for Winter Coat Donations",
+      "summary": "Downy, a brand of The Procter & Gamble Company, and Meijer have committed an additional $100,000 to the nonprofit Operation Warm to provide winter coats to children in need.",
+      "url": "https://ayondo.com/en/market-news/newswire?isin=KYG722451229",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.838
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140623915",
+      "published_at": "2026-12-09T19:01:14Z",
+      "source": "fiscal.ai",
+      "title": "Optimizely Integrates Microsoft AI Model to Enhance Marketing Workflows",
+      "summary": "Optimizely has announced the optimization of a Microsoft AI (MAI) model within its marketing platform to improve efficiency and reduce costs for enterprise users.",
+      "url": "https://www.prnewswire.com/news-releases/shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-deliver-frontier-quality-at-15x-lower-cost-302962245.html",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9066
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -703,29 +1435,98 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "8192ed44a648e277b0ede1fcd23dc18861b29e4e4c16349c5324c56f03de76a3",
-      "published_at": "2026-12-09T16:07:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Alibaba Stock Sinks 40.7% Year to Date: Is Holding the Right Move Now?",
-      "summary": "Alibaba (BABA) shares are down 40.7% year to date, underperforming the Zacks Internet-Commerce industry, as investors worry about heavy AI spending, negative free cash flow, and weak core e-commerce revenue. Fiscal Q2 2027 showed mixed results: revenue rose 10% and adjusted EBITA jumped 260%. AI Cloud revenue grew 53%, and cloud adjusted EBITA rose 121%, though capex increased 60% and free cash flow turned negative. The stock trades at a forward P/E of 10.87X versus the industry's 19.59X. Alibaba carries a Zacks Rank #3 (Hold), and the article suggests investors may hold or wait for a better entry point. Competition from Amazon, JD.com, and PDD Holdings remains intense.",
-      "url": "https://www.zacks.com/stock/news/3043323/alibaba-stock-sinks-40-7-year-to-date-is-holding-the-right-move-now?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3043323",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/27/42.jpg",
+      "id": "alpaca-140368672",
+      "published_at": "2026-12-09T16:03:16Z",
+      "source": "fiscal.ai",
+      "title": "Boeing to Distribute Layoff Notices Amid 737 Production Challenges",
+      "summary": "Boeing is initiating the distribution of layoff notices as the company continues to navigate ongoing production challenges related to its 737 program.",
+      "url": "https://www.marketscreener.com/news/boeing-to-distribute-layoff-notices-amid-737-production-challenges-ce7850dad181f72d",
+      "image_url": null,
       "raw_tickers": [
-        "AMZN"
+        "BA"
       ],
       "all_tickers": [
-        "AMZN",
-        "BABA",
-        "JD",
-        "PDD"
+        "BA"
       ],
       "is_spam": false,
       "tickers": [
-        "AMZN"
+        "BA"
       ],
       "sentiment": {
         "label": "negative",
-        "score": 0.9722
+        "score": 0.9176
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140365988",
+      "published_at": "2026-12-09T16:01:47Z",
+      "source": "fiscal.ai",
+      "title": "NAD Recommends Church & Dwight Discontinue ' #1 Liquid Detergent Brand' Claims Following P&G Challenge",
+      "summary": "The National Advertising Division (NAD) recommended that Church & Dwight Co., Inc. discontinue certain advertising claims for its Arm & Hammer liquid laundry detergent after a challenge from The Procter & Gamble Company.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418340/0/en/national-advertising-division-recommends-church-dwight-discontinue-1-liquid-detergent-brand-claims.html",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5328
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140365984",
+      "published_at": "2026-12-09T16:01:34Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Reduces Voting Interest in Irish Residential Properties REIT",
+      "summary": "JPMorgan Chase & Co. reported a reduction in its voting interest in Irish Residential Properties REIT to 6.04%.",
+      "url": "https://www.investegate.co.uk/announcement/eqs/irish-residential-properties-reit-p-irish-residential-properties-ord-shs--0qt8/holding-s-in-company/9916595",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.956
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140365981",
+      "published_at": "2026-12-09T16:01:32Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Adjusts Johnson & Johnson Price Target to $300 From $282",
+      "summary": "Goldman Sachs has raised its price target for Johnson & Johnson stock to $300, up from $282.",
+      "url": "https://www.moomoo.com/news/post/1007119883/goldman-sachs-adjusts-johnson-johnson-price-target-to-300-from",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9507
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -866,6 +1667,78 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
+      "id": "alpaca-140251960",
+      "published_at": "2026-12-09T14:33:33Z",
+      "source": "fiscal.ai",
+      "title": "BMO Capital Adjusts NextEra Energy Price Target to $92 From $88",
+      "summary": "BMO Capital has updated its price target for NextEra Energy, raising it from $88 to $92.",
+      "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-nextera-energy-price-target-to-92-from-88-ce7850dbd981f125",
+      "image_url": null,
+      "raw_tickers": [
+        "NEE"
+      ],
+      "all_tickers": [
+        "NEE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NEE"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9065
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140250635",
+      "published_at": "2026-12-09T14:32:18Z",
+      "source": "fiscal.ai",
+      "title": "Bernstein Adjusts Johnson & Johnson Price Target",
+      "summary": "Bernstein has updated its price target for Johnson & Johnson, increasing it from $270 to $275.",
+      "url": "https://www.marketscreener.com/news/bernstein-adjusts-johnson-johnson-price-target-to-275-from-270-ce7850dbd98cfe24",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6743
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140249412",
+      "published_at": "2026-12-09T14:31:20Z",
+      "source": "fiscal.ai",
+      "title": "M&M'S POP'd Brownie Crunch Launch at Walmart",
+      "summary": "Mars, Incorporated announced that its new M&M'S POP'd Brownie Crunch product will debut at Walmart stores and online in December 2026.",
+      "url": "https://www.prnewswire.com/news-releases/mms-brings-two-new-twists-to-the-candy-aisle-with-dark-chocolate-pretzel-and-popd-brownie-crunch-302962098.html",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8108
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
       "id": "37fbac191a7ba28aed0949176c30c79b487d1084f2e48f524fb61c22f97a6bf4",
       "published_at": "2026-12-09T13:57:00Z",
       "source": "Zacks Investment Research",
@@ -889,6 +1762,54 @@
       "sentiment": {
         "label": "positive",
         "score": 0.8615
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140174879",
+      "published_at": "2026-12-09T13:02:32Z",
+      "source": "fiscal.ai",
+      "title": "McDonald's Thailand Launches 'Thai Tea Series' in Collaboration with Cha Tra Mue",
+      "summary": "McDonald's has partnered with the Thai tea brand Cha Tra Mue to introduce a new 'Thai Tea Series' menu, emphasizing a localization strategy.",
+      "url": "https://brickinfotv.com/en/343371",
+      "image_url": null,
+      "raw_tickers": [
+        "MCD"
+      ],
+      "all_tickers": [
+        "MCD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MCD"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8348
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140174173",
+      "published_at": "2026-12-09T13:01:29Z",
+      "source": "fiscal.ai",
+      "title": "Walmart-Backed PhonePe Reports First Consolidated Net Profit",
+      "summary": "PhonePe, a digital payments company backed by Walmart, achieved its first consolidated net profit in the first half of fiscal year 2027.",
+      "url": "https://www.varindia.com/news/PhonePe-posts-first-consolidated-net-profit-of-%E2%82%B9201.2-crore-ahead-of-IPO",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9464
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -941,34 +1862,26 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "204180ea5de138e679764795cd47888c67b41883717c4d986f03c7b8b5fd263f",
-      "published_at": "2026-12-09T12:31:01Z",
-      "source": "The Motley Fool",
-      "title": "Breakfast News: Rocket Lab Is \"Overvalued.\" Good!",
-      "summary": "Rocket Lab, Shopify, and other Motley Fool-recommended stocks have gained strongly despite high valuations, which the article argues is a risk to manage with position sizing rather than a reason to avoid a good business. Shopify reported 24% year-over-year growth in holiday gross merchandise volume and a sharp rise in AI-driven traffic. Among four earnings reports, Synopsys and AeroVironment rose on strong results and outlooks, while Lululemon fell after weaker sales and a cut to its revenue outlook, and Casey's held steady after raising its EBITDA growth outlook. Moderna's stock has risen about tenfold since its first recommendation on the strength of its cancer vaccine trial data, though it still burns cash.",
-      "url": "https://www.fool.com/investing/breakfast-news/2026/12/09/breakfast-news/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fmisc-assets%2Flive-1209-rklb.png&w=1200&op=resize",
+      "id": "alpaca-140156242",
+      "published_at": "2026-12-09T12:31:39Z",
+      "source": "fiscal.ai",
+      "title": "Chevron Commences Second 3D Seismic Campaign Offshore Uruguay",
+      "summary": "As the operator of the AREA OFF-1 block, Chevron has initiated a second phase of 3D seismic data acquisition to evaluate exploration prospects.",
+      "url": "https://www.moomoo.com/news/post/1007087105/sintana-energy-kicks-off-second-seismic-campaign-at-flagship-asset",
+      "image_url": null,
       "raw_tickers": [
-        "AMZN"
+        "CVX"
       ],
       "all_tickers": [
-        "AMZN",
-        "AVAV",
-        "CASY",
-        "LULU",
-        "MRK",
-        "MRNA",
-        "RKLB",
-        "SHOP",
-        "SNPS"
+        "CVX"
       ],
       "is_spam": false,
       "tickers": [
-        "AMZN"
+        "CVX"
       ],
       "sentiment": {
         "label": "positive",
-        "score": 0.8523
+        "score": 0.6476
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -998,60 +1911,6 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.8298
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "3f8cc4808f5e6cfd3702ccd38cbfb48a54303381d87febd127246d0098ffe320",
-      "published_at": "2026-12-09T09:30:02Z",
-      "source": "The Motley Fool",
-      "title": "Boeing's $745 Billion Backlog, Explained",
-      "summary": "Boeing's backlog of future business hit a record $745.4 billion as of September, more than seven times the consensus 2026 revenue forecast of $97 billion. About 93% ($692.8 billion) is contractual, firm, legally binding orders backed by secured funding, and 57% ($425 billion) is expected to convert to revenue through 2030, roughly $100 billion per year. Boeing projects the airline industry will need nearly 44,000 new commercial aircraft over 20 years, versus about 27,400 passenger jets in service today. The author notes the company may still face challenges but sees long-term growth ahead.",
-      "url": "https://www.fool.com/investing/2026/12/09/boeings-745-billion-backlog-explained/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc2b3877e49e52e086fdd162fb71088b41c59bf55-1280x853.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "BA",
-        "BApA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8307
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "d279b78c443945382afe41679a15867f01af3ed64918913695dbd678b5efad57",
-      "published_at": "2026-12-09T05:59:00Z",
-      "source": "Zacks Investment Research",
-      "title": "The Zacks Analyst Blog Highlights Microsoft, McDonald's, Parker-Hannifin and Stratus",
-      "summary": "Zacks Equity Research highlights four stocks from its daily Research Daily: Microsoft benefits from accelerating Azure growth and a large commercial backlog, though heavy capital spending pressures free cash flow. McDonald's gains from franchise margins and international expansion, but weak U.S. guest counts, softer demand in France and China, and falling 2026 earnings estimates temper its outlook. Parker-Hannifin benefits from broadening industrial demand, aerospace strength and a record backlog, though automotive weakness and acquisition risks remain. Microcap Stratus Properties is anchored by a board-approved liquidation plan and strong cash, but faces 2026 debt maturities, Holden Hills regulatory uncertainty and multifamily market weakness.",
-      "url": "https://www.zacks.com/stock/news/3041969/the-zacks-analyst-blog-highlights-microsoft-mcdonald-s-parker-hannifin-and-stratus?cid=CS-ZC-FT-press_releases-3041969",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/e6/86.jpg",
-      "raw_tickers": [
-        "MCD",
-        "MSFT"
-      ],
-      "all_tickers": [
-        "MCD",
-        "MSFT",
-        "PH",
-        "STRS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MCD",
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8895
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -1086,6 +1945,54 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.4574
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140005110",
+      "published_at": "2026-12-09T01:01:55Z",
+      "source": "fiscal.ai",
+      "title": "ExxonMobil Assumes Control of Roraima Block Offshore Guyana",
+      "summary": "ExxonMobil has taken over the Roraima block, an offshore exploration and production asset located in Guyana.",
+      "url": "https://www.marketscreener.com/news/exxon-mobil-takes-over-roraima-block-off-guyana-ce7850dadf88ff23",
+      "image_url": null,
+      "raw_tickers": [
+        "XOM"
+      ],
+      "all_tickers": [
+        "XOM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "XOM"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9426
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-140004192",
+      "published_at": "2026-12-09T00:01:55Z",
+      "source": "fiscal.ai",
+      "title": "McDonald's Invites Consumer Input for 2028 Strategic Planning",
+      "summary": "McDonald's senior marketing director, Guillaume Huin, has publicly invited consumers to share suggestions for the company's 2028 strategy via social media.",
+      "url": "https://www.inc.com/kamya-marwah/mcdonalds-2028-strategy-x-post-customer-feedback-lesson/91448853",
+      "image_url": null,
+      "raw_tickers": [
+        "MCD"
+      ],
+      "all_tickers": [
+        "MCD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MCD"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7888
       },
       "sentiment_model": "ProsusAI/finbert"
     },

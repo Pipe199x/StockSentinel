@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-09",
   "started": "2026-11-11",
-  "config_hash": "c3f2b4fc9bfd",
+  "config_hash": "96cc134804aa",
   "counts": {
     "pending": 0,
     "open": 7,
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.005845115853501892,
+  "total_return": -0.005906749601388928,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -56,39 +56,39 @@
     },
     {
       "date": "2026-11-27",
-      "equity": 0.9940508920024216
+      "equity": 0.993958812479498
     },
     {
       "date": "2026-11-30",
-      "equity": 0.9937143485360297
+      "equity": 0.9936222690131061
     },
     {
       "date": "2026-12-01",
-      "equity": 0.9938949130086129
+      "equity": 0.9937667593054985
     },
     {
       "date": "2026-12-02",
-      "equity": 0.9945907733271284
+      "equity": 0.994462619624014
     },
     {
       "date": "2026-12-03",
-      "equity": 0.995081162461353
+      "equity": 0.9947746394345477
     },
     {
       "date": "2026-12-04",
-      "equity": 0.9952480089762928
+      "equity": 0.9951863752284059
     },
     {
       "date": "2026-12-07",
-      "equity": 0.9947237799664147
+      "equity": 0.9946621462185277
     },
     {
       "date": "2026-12-08",
-      "equity": 0.9938792170406785
+      "equity": 0.9938175832927916
     },
     {
       "date": "2026-12-09",
-      "equity": 0.9941548841464981
+      "equity": 0.9940932503986111
     }
   ],
   "positions": [
@@ -317,13 +317,13 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.06093901841216936,
-    "backtest_expected_value": 0.0020268502852562043,
+    "backtest_sr_per_trade": 0.024117107575105035,
+    "backtest_expected_value": 0.00425658961653862,
     "backtest_cpcv_range": [
-      0.015678246569979137,
-      0.10760458593935651
+      0.0042469640670335,
+      0.07735744656109109
     ],
-    "backtest_cpcv_median": 0.06485859100424843,
+    "backtest_cpcv_median": 0.03861410880729728,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
@@ -335,17 +335,17 @@
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.5139794243390755,
-    "p_backtest": 0.5322283609576427,
-    "trades_required": 5882,
+    "p_breakeven": 0.5012351283844229,
+    "p_backtest": 0.540796963946869,
+    "trades_required": 1252,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 84.92611418047882,
+    "years_to_go": 18.554307400379503,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.0020268502852562043,
+    "backtest_ev": 0.00425658961653862,
     "points": [],
     "status": "collecting"
   },
@@ -357,9 +357,9 @@
       "sessions_elapsed": 19,
       "pnl_sigma": -0.11333497197479021,
       "p_entry": 0.5819945931434631,
-      "n_similar": 265,
+      "n_similar": 245,
       "p_tp_now": 0.0,
-      "p_profit_now": 0.5132075471698113
+      "p_profit_now": 0.563265306122449
     },
     {
       "ticker": "JPM",
@@ -367,7 +367,7 @@
       "sessions_elapsed": 19,
       "pnl_sigma": -1.1054525227885421,
       "p_entry": 0.6171746253967285,
-      "n_similar": 89,
+      "n_similar": 86,
       "p_tp_now": 0.0,
       "p_profit_now": 0.0
     },
@@ -377,9 +377,9 @@
       "sessions_elapsed": 19,
       "pnl_sigma": 0.22855831173829164,
       "p_entry": 0.5076612830162048,
-      "n_similar": 310,
-      "p_tp_now": 0.0,
-      "p_profit_now": 0.864516129032258
+      "n_similar": 313,
+      "p_tp_now": 0.006389776357827476,
+      "p_profit_now": 0.8753993610223643
     },
     {
       "ticker": "NEE",
@@ -387,9 +387,9 @@
       "sessions_elapsed": 19,
       "pnl_sigma": -0.30967141848781776,
       "p_entry": 0.5171687602996826,
-      "n_similar": 258,
+      "n_similar": 268,
       "p_tp_now": 0.0,
-      "p_profit_now": 0.18604651162790697
+      "p_profit_now": 0.19402985074626866
     },
     {
       "ticker": "TLT",
@@ -397,9 +397,9 @@
       "sessions_elapsed": 18,
       "pnl_sigma": -0.6891742983587722,
       "p_entry": 0.5009915828704834,
-      "n_similar": 287,
+      "n_similar": 265,
       "p_tp_now": 0.0,
-      "p_profit_now": 0.020905923344947737
+      "p_profit_now": 0.03773584905660377
     },
     {
       "ticker": "PFE",
@@ -407,9 +407,9 @@
       "sessions_elapsed": 16,
       "pnl_sigma": 0.05423474888870972,
       "p_entry": 0.5018745064735413,
-      "n_similar": 265,
+      "n_similar": 245,
       "p_tp_now": 0.0,
-      "p_profit_now": 0.5132075471698113
+      "p_profit_now": 0.563265306122449
     },
     {
       "ticker": "BAC",
@@ -417,9 +417,9 @@
       "sessions_elapsed": 14,
       "pnl_sigma": 0.7731226840480354,
       "p_entry": 0.6588156819343567,
-      "n_similar": 411,
-      "p_tp_now": 0.1678832116788321,
-      "p_profit_now": 0.8905109489051095
+      "n_similar": 390,
+      "p_tp_now": 0.15897435897435896,
+      "p_profit_now": 0.8641025641025641
     }
   ]
 }

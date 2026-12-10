@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "commits": [
+    {
+      "signal_date": "2026-12-09",
+      "seq": 1,
+      "committed_utc": "2026-12-10T15:09:42.163558+00:00",
+      "n": 0,
+      "fingerprint": "85ffe87eaa538eca217bd322b3f7bcdbaf4621203bd77fa2d2bd646586c92969",
+      "reveal_after": "2027-01-12"
+    }
+  ],
+  "reveals": []
+}
