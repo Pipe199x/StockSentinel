@@ -21,7 +21,7 @@ import { Footer } from "@/components/saas-landing-page/footer";
 import { TradeCards } from "@/components/dashboard/trade-cards";
 import { HeadlineStrip } from "@/components/dashboard/headlines";
 import { LivePaper } from "@/components/dashboard/live-paper";
-import { money } from "@/components/dashboard/story";
+import { ACCOUNT, money, Story } from "@/components/dashboard/story";
 import { useDashboard } from "@/lib/data";
 import { GUMROAD_URL, PaywallContext, UnlockDialog } from "@/components/dashboard/paywall";
 import { diffVisit, readSnapshot, takeSnapshot, writeSnapshot, type VisitDiff } from "@/lib/last-visit";
@@ -165,6 +165,13 @@ export default function Home() {
                 />
               </div>
             </Reveal>
+          </Section>
+
+          <Section id="story">
+            <SectionHeader title={`${money(ACCOUNT)} following StockSentinel`} description="A test on years of past market data the model had never seen. Not live trading." />
+            <div className="mt-6">
+              <Story report={data.report} />
+            </div>
           </Section>
 
           <Section id="news">

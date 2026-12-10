@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * "$486,238,450 following StockSentinel since 2019" — the evidence as a scroll story (Aceternity Timeline).
+ * "$100,000 following StockSentinel since 2019" (the same amount as the live account) — the evidence as a scroll story (Aceternity Timeline).
  * Facts only: every sentence is a published number on a fixed model account (ACCOUNT); no verdicts and no
  * index comparison.
  */
@@ -13,9 +13,9 @@ import { fin, longDate, num } from "@/lib/format";
 import type { ValidationReport } from "@/lib/data";
 
 /** Every figure on the page is for this one account. */
-export const ACCOUNT = 486_238_450;
+export const ACCOUNT = 100_000;
 
-/** "$486,238,450" — whole dollars. */
+/** "$100,000" — whole dollars. */
 export const money = (v: unknown) => (fin(v) ? `$${Math.round(Math.abs(v)).toLocaleString("en-US")}` : "—");
 /** Chart labels: "$540.2M", "$1.3B", "$2,730" — full digits would overflow the axis gutter. */
 export const compactMoney = (v: unknown) =>
