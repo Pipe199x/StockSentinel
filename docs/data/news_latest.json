@@ -1,7 +1,260 @@
 {
-  "as_of": "2026-12-09T23:14:00.919426+00:00",
+  "as_of": "2026-12-10T02:59:27.326674+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "182bf4f408055652e16ce03b807f0ad587d8dd187396176aab4291ca7ac19c87",
+      "published_at": "2026-12-10T01:07:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Singapore Foodservice Industry to Cross $91 Bn by 2032 as Digital Ordering and Social Dining Expand, Reports Mordor Intelligenc",
+      "summary": "Mordor Intelligence projects Singapore's foodservice market to grow from $40.55 billion in 2027 to $91.52 billion by 2032, a 17.68% CAGR over 2027–2032. Growth drivers include specialty coffee expansion (Luckin Coffee added 30 net new stores in 2025), social dining, and digital payment acceptance, with about two-thirds of hawker centre stalls accepting e-payments as of December 31, 2025. Staffing and licensing constraints, plus supply-cost pressure from Strait of Hormuz shipping disruption since February 2026, could limit operating hours and margins.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418799/0/en/singapore-foodservice-industry-to-cross-91-bn-by-2032-as-digital-ordering-and-social-dining-expand-reports-mordor-intelligenc.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/416870ff-5134-4fb2-8605-50f7b688dd33",
+      "raw_tickers": [
+        "MCD"
+      ],
+      "all_tickers": [
+        "GRAB",
+        "LKNCY",
+        "MCD",
+        "SBUX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MCD"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8516
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "78fea72136f4e040eee4e61d7e9926e8893084ff66f1955e4ef28bcef9ba1694",
+      "published_at": "2026-12-10T01:00:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "Clinical Communication and Collaboration Market to Worth USD 5,302.9 Million by 2030, at a CAGR of 13.02% – MarketsandMarkets™",
+      "summary": "The global clinical communication and collaboration market is projected to grow from USD 2,876.1 million in 2025 to USD 5,302.9 million by 2030, a CAGR of 13.02%. Growth is driven by rising patient volumes, demand for real-time information exchange, coordinated care, virtual care, and AI-enabled workflow tools, secure messaging, and interoperable platforms. North America leads the market, collaboration platforms hold the largest platform share, and services is the fastest-growing component. The market is consolidated, with the top five players holding about 55–65% share.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418798/0/en/clinical-communication-and-collaboration-market-to-worth-usd-5-302-9-million-by-2030-at-a-cagr-of-13-02-marketsandmarkets.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/afcc5182-4ae0-43a8-a965-4351d590b7ed",
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "BAX",
+        "CSCO",
+        "MSFT",
+        "ORCL",
+        "ORCLpD",
+        "SPOK",
+        "SYK"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5465
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "9be6e549ce49d4532beb221d1596fcc1f113b6c0e2aee7ba7c9e3cedcf7b1c35",
+      "published_at": "2026-12-10T00:42:02Z",
+      "source": "The Motley Fool",
+      "title": "Is Amazon Stock a Buy After AWS re:Invent?",
+      "summary": "Amazon showed off its next AI chip, Trainium4, which is on track for 10 times the compute of the current generation and arrives in the second half of 2027, plus a cheaper AI model called Ergo. Despite the news, the stock ended the week roughly flat and trades about 10% below its August record. Amazon's free cash flow swung to a $42.4 billion outflow over the last four quarters as it spends heavily on AI infrastructure, and it has borrowed heavily, including $13 billion of convertible notes. With the stock trading near 24 times expected 2027 earnings and free cash flow worsening, the author rates Amazon a hold while AWS growth near 40% remains a strength.",
+      "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7c90e8c55228f3b6bad7b4cd91d5320747d510bc-2560x1647.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8731
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "e5284e1c81fc83d7aab940217118cde23efa2bca3e48036acedb07e41108e687",
+      "published_at": "2026-12-10T00:42:02Z",
+      "source": "The Motley Fool",
+      "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
+      "summary": "Keithen Drury argues that AI stocks are currently out of favor and trade at deep discounts, making now a good time to buy before sentiment flips in 2027. He highlights Taiwan Semiconductor and Micron as essential chip manufacturers whose revenues are expected to grow strongly in 2027 (about 38% and 106%, respectively) despite low valuations, and Nvidia as a stock weighed down by bad news (CEO issues and China export concerns) that trades at just 16 times trailing earnings while management guides to 75% revenue growth next year.",
+      "url": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5c85a8dbc9e3397b3ab915335f30858c15e4ecb6-2120x1414.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "AMD",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "TSM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.563
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "759f18ef2695c7d42ca26032a74f1e822fab5521068fb6954bb114b82e9f46f0",
+      "published_at": "2026-12-09T23:50:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "FeedMastery Launches Google Merchant Center Business Details Not Verified and Business Video Verification Services",
+      "summary": "FeedMastery, a Google Merchant Center expert agency, has launched a managed service to fix the 'Business Details Not Verified' warning and complete Business Video Verification for online stores. The flat $50 fee is paid only after the work is done, with fixes typically completed in 5 to 10 minutes and affected products approved around 30 minutes after submission. The agency says it has handled more than 700 such cases and also offers account setup, suspension fixes, feed errors and Google Ads services. FeedMastery states it is not affiliated with Google.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418794/0/en/feedmastery-launches-google-merchant-center-business-details-not-verified-and-business-video-verification-services.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/84e1013d-d600-43bf-b992-41cda19241cc",
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9382
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "4552af3f73ac1421d4423275aa675d736fca767dcedd30ffa61404f844b8d4cc",
+      "published_at": "2026-12-09T23:08:02Z",
+      "source": "The Motley Fool",
+      "title": "Meet My Top 5 AI Stocks for 2027",
+      "summary": "Keithen Drury argues that AI stocks sold off heavily to end 2026 despite strong fundamentals, and predicts they could rebound and thrive in 2027. His top picks are Nvidia and Broadcom, which he sees as undervalued relative to their expected growth and whose selloff is tied to export-banned chips reaching China; Taiwan Semiconductor, which has invested $265 billion in U.S. fabs and is a key manufacturer for the AI build-out; and Micron and Sandisk, memory chipmakers trading at roughly 4 times forward earnings because the market fears a downturn, even though management expects tight conditions in 2027 and 2028.",
+      "url": "https://www.fool.com/investing/2026/12/09/meet-my-top-5-ai-stocks-for-2027/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F67fd2117da2a0c9c38b6e8ab8dbc92d695e6cffb-2121x1414.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "AAPL",
+        "NVDA"
+      ],
+      "all_tickers": [
+        "AAPL",
+        "AVGO",
+        "MU",
+        "NVDA",
+        "SNDK",
+        "TSM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL",
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7257
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "6020d58401a70cb644be0f4759adc0021b51045c14fe2fe5fcc8db9541d965dd",
+      "published_at": "2026-12-09T23:08:02Z",
+      "source": "The Motley Fool",
+      "title": "Why Bitcoin Is Gaining Again",
+      "summary": "Bitcoin rose about 5.7% in 24 hours as fears about quantum computing eased. A new Google Quantum AI and KTH Royal Institute of Technology paper estimates that as few as 13 future quantum computers could crack a Bitcoin private key in about 21 seconds, but no such hardware exists yet. Investors appear to be focusing on how distant the threat is and whether Bitcoin can upgrade its security in time. U.S. spot Bitcoin ETFs also took in a net $418 million on Tuesday, ending six weeks of outflows.",
+      "url": "https://www.fool.com/investing/2026/12/09/why-bitcoin-is-gaining-again/?source=iedfolrf0000001",
+      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fefaed9aa808ad122353a1deaece96fd6663a9a44-2148x1395.jpg&w=1200&op=resize",
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9172
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "f2cd0bcde243b64a3512a713025354cee3919179ee817fdec1884f9761d19cd6",
+      "published_at": "2026-12-09T23:08:00Z",
+      "source": "GlobeNewswire Inc.",
+      "title": "UPDATED: UMH PROPERTIES, INC. AMENDS UNSECURED REVOLVING CREDIT AGREEMENT, EXPANDING ITS LENDING GROUP AND INCREASING CAPACITY",
+      "summary": "UMH Properties, Inc. (NYSE: UMH) entered a Fourth Amendment to its Amended and Restated Credit Agreement, adding Bank of America and expanding its unsecured revolving credit facility. Available borrowings rise from $260 million to $340 million, with a $260 million accordion feature that could bring total potential availability to $600 million, subject to conditions. The facility is now syndicated with BMO, JPMorgan Chase, Wells Fargo and BofA Securities, with Bank of Montreal as administrative agent. CEO Samuel A. Landy said the expansion reflects lender confidence and will enhance liquidity and financial flexibility to support the company's growth strategy.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418786/0/en/updated-umh-properties-inc-amends-unsecured-revolving-credit-agreement-expanding-its-lending-group-and-increasing-capacity.html",
+      "image_url": "https://ml.globenewswire.com/Resource/Download/932ef0a6-0dc9-4100-9e24-33b4670fd0b2",
+      "raw_tickers": [
+        "BAC",
+        "JPM"
+      ],
+      "all_tickers": [
+        "AMJB",
+        "BAC",
+        "BACpB",
+        "BACpE",
+        "BACpK",
+        "BACpL",
+        "BACpM",
+        "BACpN",
+        "BACpO",
+        "BACpP",
+        "BACpQ",
+        "BACpS",
+        "BMLpG",
+        "BMLpH",
+        "BMLpJ",
+        "BMLpL",
+        "JPM",
+        "JPMpC",
+        "JPMpD",
+        "JPMpJ",
+        "JPMpK",
+        "JPMpL",
+        "JPMpM",
+        "MERpK",
+        "UMH",
+        "UMHpD",
+        "VYLD",
+        "WFC",
+        "WFCpA",
+        "WFCpC",
+        "WFCpD",
+        "WFCpL",
+        "WFCpY",
+        "WFCpZ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC",
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9273
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "b46ef46f9cc1e35b5820ee760e503f209eb1307a1ad520b5b4a5f6aed06c1d9d",
       "published_at": "2026-12-09T22:40:52Z",
@@ -95,30 +348,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.9356
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "72fb24ebf99b4b4188077ca3ad70414ffd3dcf5486b89407bb9961dab9b84f53",
-      "published_at": "2026-12-09T21:50:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "NVDA ALERT: Bragar Eagel & Squire, P.C. is Investigating NVIDIA Corporation on Behalf of Long-Term Stockholders and Encourages Investors to Contact the Firm",
-      "summary": "Law firm Bragar Eagel & Squire, P.C. is investigating potential claims against NVIDIA on behalf of long-term stockholders after a class action complaint filed October 9, 2026, covering a class period from October 9, 2025 to November 8, 2026. The investigation concerns whether Nvidia's board breached fiduciary duties. The lawsuit alleges that Nvidia made misleading statements and failed to disclose that CEO Jensen Huang had an affair with a suspected Chinese spy who also has a role at Megaspeed, a company suspected of helping China evade export controls, and that this posed reputational and business risks. The firm invites stockholders to contact it, at no cost or obligation, to discuss their rights.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418758/0/en/nvda-alert-bragar-eagel-squire-p-c-is-investigating-nvidia-corporation-on-behalf-of-long-term-stockholders-and-encourages-investors-to-contact-the-firm.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/29481954-f2ff-4756-b5a9-d982a6497bd0",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.7036
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -251,64 +480,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.8361
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "8c7ccfefb224a79a3b98df0d3a54e743ac5c1cdd2b5f3a8387f11689adbfb3c6",
-      "published_at": "2026-12-09T19:36:02Z",
-      "source": "The Motley Fool",
-      "title": "Did Greg Abel Buy the November Dip? 2 Key Dates for Berkshire Investors in 2027.",
-      "summary": "Berkshire Hathaway's Class B shares hit a record high in November 2026 even as the S&P 500 had its worst November since 2008. Investors are watching two February 2027 dates to learn whether CEO Greg Abel bought stocks during the sell-off and whether Berkshire resumed buybacks. The fourth-quarter 13F filing, due around February 16, will show new or added positions such as Alphabet and Lennar. Abel's first annual letter since Warren Buffett's death, expected in late February alongside fourth-quarter earnings, should reveal the buyback total, cash pile size, and any dividend policy changes. The author notes that buybacks likely paused at record prices, but Abel has shown willingness to buy when others sell.",
-      "url": "https://www.fool.com/investing/2026/12/09/did-greg-abel-buy-the-november-dip-2-key-dates-for-berkshire-investors-in-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3fa6d30276fc5eb6b7d794f515c9e58b00f2c501-1280x853.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "BRK.A",
-        "BRK.B",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "LEN",
-        "LEN.B"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.9221
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7880e5bf58c8a1ae21cc681820d846c5563f31c1e5e86781308fa716445e3a6e",
-      "published_at": "2026-12-09T19:36:02Z",
-      "source": "The Motley Fool",
-      "title": "Prediction: This Will Be Alphabet's Stock Price by the End of 2027",
-      "summary": "Alphabet shares are down nearly 10% in 2026 and about 30% below their all-time high of roughly $400, while the S&P 500 is up 6%. The author says AI improvements and rapid growth in Google Cloud (revenue up 103% year over year to $30.7 billion in Q3, with a 36.2% operating margin) are offsetting pressure on Google Search, which AI Overviews are making harder to monetize. Analysts expect 27% revenue growth and EPS of about $15.41 in 2027. Applying a historical mid-20s P/E of 25 to that EPS implies a price near $385, roughly 30% above current levels, so the author considers the stock an excellent buy before 2026 ends.",
-      "url": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabet-s-stock-price-by-the-end-of-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F797699fbf1875c417ab31fe20e9be0ca09a16aa7-3969x2897.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9252
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -691,85 +862,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.8653
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "255e8a9c25ca0e7e72e2273fa625758b47aa4c4237449a153f5d6a007450d4db",
-      "published_at": "2026-12-09T14:45:01Z",
-      "source": "The Motley Fool",
-      "title": "Warren Buffett Was a Stock Market Legend. 3 Ways His Lessons Have Improved My Own Investing.",
-      "summary": "Following Warren Buffett's death on Dec. 1, author Alex Carchidi reflects on three lessons that shaped his investing. First, exceptional brands are rare and costly to build, as shown by Coca-Cola, so distribution costs must be considered when judging brand power. Second, tollbooth businesses like American Express deserve a closer look, since their networks can endure despite cheaper rivals and technological change. Third, consistent earnings growth signals a durable competitive advantage, as Apple's steady EPS growth illustrates, and paying a higher valuation can be justified when cheap stocks often have serious problems.",
-      "url": "https://www.fool.com/investing/2026/12/09/warren-buffett-was-a-stock-market-legend-3-ways-his-lessons-have-improved-my-own-investing/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb0ebca7eebf3fc65eefe9753af9a29b4c1bb1a8b-3000x2000.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL",
-        "KO"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "AXP",
-        "BRK.A",
-        "BRK.B",
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL",
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7924
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "5a4ec60ef31a0d2f456a0908fdf633df3f26957c994ce291791bbd3d97e3431f",
-      "published_at": "2026-12-09T13:57:00Z",
-      "source": "Zacks Investment Research",
-      "title": "BAC vs. MS: Which Banking Giant Is the Smarter Pick for 2027?",
-      "summary": "Bank of America (BAC) and Morgan Stanley (MS) both enter 2027 with solid capital positions and growth drivers, but face risks from rising technology costs and market sensitivity. BAC benefits from a strong deposit franchise, favorable asset repricing and an expected NII growth of at least 8% in 2027, and trades at a lower valuation (9.06X forward P/E vs. 12.66X). MS shows stronger investment banking momentum and a growing wealth management franchise, but its earnings are more tied to volatile capital markets and its ROE is higher. The article concludes BAC is the more attractive pick for 2027, though investors may wait for clearer earnings momentum.",
-      "url": "https://www.zacks.com/stock/news/3042963/bac-vs-ms-which-banking-giant-is-the-smarter-pick-for-2027?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3042963",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/34/40658.jpg",
-      "raw_tickers": [
-        "BAC"
-      ],
-      "all_tickers": [
-        "BAC",
-        "BACpB",
-        "BACpE",
-        "BACpK",
-        "BACpL",
-        "BACpM",
-        "BACpN",
-        "BACpO",
-        "BACpP",
-        "BACpQ",
-        "BACpS",
-        "BMLpG",
-        "BMLpH",
-        "BMLpJ",
-        "BMLpL",
-        "MERpK",
-        "MS",
-        "MSpA",
-        "MSpE",
-        "MSpF",
-        "MSpI",
-        "MSpK",
-        "MSpL",
-        "MSpO",
-        "MSpP",
-        "MSpQ"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8885
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -11282,1023 +11374,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.9533
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "fdf19a0b7ae641b0559c7e296141118adcc0758ca09627fc44cd366a77d510da",
-      "published_at": "2026-11-25T23:28:02Z",
-      "source": "The Motley Fool",
-      "title": "Here’s How Many Coca-Cola Shares It Takes to Earn $1,300 Every Quarter in Dividends",
-      "summary": "To generate $1,300 in quarterly dividend income from Coca-Cola, an investor would need to own approximately 2,453 shares, costing around $240,394 at the current share price of $98. The article highlights Coca-Cola's strong 2026 performance (up 40% year-to-date), its status as a Dividend King with 64 consecutive years of dividend increases, and its resilience during recessions. The company's portfolio of low- or no-calorie beverages also positions it well against GLP-1 drug trends.",
-      "url": "https://www.fool.com/investing/2026/11/25/heres-how-many-coca-cola-shares-it-takes-to-earn-1300-every-quarter-in-dividends/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F079cd8f958b5260838fd10b8dac16758eaa65886-1280x865.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9238
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "70fd47040a7f70081d230fb8814efbe88194aa1bd1f7a7e09bd0a5767cfcdf15",
-      "published_at": "2026-11-25T23:00:28Z",
-      "source": "The Motley Fool",
-      "title": "'Big Short' Investor Michael Burry Just Closed His Bet Against the Nasdaq. Here's What Investors Should Do Now",
-      "summary": "Michael Burry, famous for predicting the 2008 housing crisis, has closed his bearish Nasdaq-100 put options and shifted his portfolio to be 'temporarily almost entirely long,' holding about 25% in cash. This move comes after the Nasdaq Composite fell 14.5% from its October peak. While Burry maintains short positions on Palantir and MetLife, he emphasizes this is temporary and he continues to assess new short opportunities. The article advises individual investors not to copy his trades but rather adopt his strategy of taking profits, maintaining cash reserves, and buying quality stocks in stages during downturns.",
-      "url": "https://www.fool.com/investing/2026/11/25/big-short-investor-michael-burry-just-closed-his-bet-against-the-nasdaq-here-s-what-investors-should-do-now/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23f73c7cd36b471b5ce00ee24df5aee209511faa-1280x871.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "MET",
-        "METpA",
-        "METpE",
-        "METpF",
-        "NVDA",
-        "PLTR"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.5708
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "f2a19d134c08bc6ca0990e7b3da7cc35623ae11cbf919fc5fad0656ba2c0f511",
-      "published_at": "2026-11-25T22:27:01Z",
-      "source": "The Motley Fool",
-      "title": "2 Bargain Stocks to Buy With $1,000 in November",
-      "summary": "The article recommends Novo Nordisk and PepsiCo as bargain stocks in November, both offering historically high dividend yields (4.4% and 4.1% respectively) well above the S&P 500's 1% yield. Novo Nordisk is improving execution in its GLP-1 weight-loss drug portfolio and raised 2026 guidance, while PepsiCo, though facing near-term headwinds in organic sales growth, remains a strong long-term business with a 50+ year dividend increase streak. Both stocks trade at valuations below their industry averages.",
-      "url": "https://www.fool.com/investing/2026/11/25/2-bargain-stocks-to-buy-with-usd1-000-in-november/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd52078e466c0df8f9b9300b1695388012bc06b4d-2119x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "KO",
-        "NVO",
-        "PEP"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9525
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "88b3641320e00b5719e8a0fcc399e6370520e024108fed348d2bfb2fe489dd24",
-      "published_at": "2026-11-25T22:25:09Z",
-      "source": "The Motley Fool",
-      "title": "CoreWeave Stock Could Soar 125%, According to One Wall Street Analyst, Even After a Price Target Cut. Is It a Buy?",
-      "summary": "CoreWeave stock has plummeted 70% from its 52-week high despite bullish analyst price targets implying 89-125% upside. However, the company's bonds are yielding nearly 18%, signaling distress. The critical issue is CoreWeave's need for up to $5 billion in parent capital in 2027, which could lead to significant shareholder dilution or expensive borrowing. Most investors should wait for management's funding plan before investing.",
-      "url": "https://www.fool.com/investing/2026/11/25/coreweave-stock-could-soar-130-according-to-one-wall-street-analyst-even-after-a-price-target-cut-is-it-a-buy/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7d2c67aa8a9381b78ceb33b3b3cf9e183140aa2f-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "CRWV",
-        "META",
-        "METAM",
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9631
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "b795b784b433d02f65e772e01301679d5f9d09d774990417cdd278e8d17f6b0d",
-      "published_at": "2026-11-25T22:15:02Z",
-      "source": "The Motley Fool",
-      "title": "Anthropic Stock Is Down 33% From Its All-Time High. Here's What a $5,000 Investment Could Be Worth in 1 Year.",
-      "summary": "Anthropic's stock has plunged 33% from its all-time high despite record-breaking IPO proceeds of $119.5 billion and extraordinary revenue growth (100x increase from 2023 to 2025). However, the company faces headwinds from intense competition and massive infrastructure commitments ($901 billion), which could pressure profitability. Historical analysis of mega-IPO first-year returns suggests a $5,000 investment could range from $3,300-$3,700 (if following negative trends) to nearly $14,000 (if matching Amazon/Alphabet performance).",
-      "url": "https://www.fool.com/investing/2026/11/25/anthropic-stock-is-down-33-from-its-all-time-high-here-s-what-a-usd5-000-investment-could-be-worth-in-1-year/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4bdfe380ef5f52710ab2103c934d32635d94bfb3-4000x2667.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL",
-        "MSFT",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AMD",
-        "ANT",
-        "AVGO",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "MSFT",
-        "MU",
-        "NVDA",
-        "SPCX",
-        "TSM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL",
-        "MSFT",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9699
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "fb1ed81a822f71bafe3da84c76c22ade6a9f68cd41997a5291788cca69557de5",
-      "published_at": "2026-11-25T21:57:45Z",
-      "source": "The Motley Fool",
-      "title": "Stock Market Today, Nov. 25: Dow Erases 1,100-Point Loss as Wall Street Stages Dramatic Late-Day Comeback",
-      "summary": "The Dow Jones recovered from a 1,100-point intraday loss to finish up 0.33%, while the S&P 500 declined 0.21% and Nasdaq fell 0.62%. Technology stocks remained under pressure amid AI spending concerns and persistent inflation, though energy stocks led gains. HP and Charter Communications surged on positive earnings and defensive positioning, while Ambarella and Nutanix plummeted on disappointing guidance.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/25/stock-market-today-nov-25-dow-erases-1-100-point-loss-as-wall-street-stages-dramatic-late-day-comeback/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F35c0bb216f6992fd42eb5899d582f2ccc791558b-2000x1333.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "BAC"
-      ],
-      "all_tickers": [
-        "AMBA",
-        "BAC",
-        "BACpB",
-        "BACpE",
-        "BACpK",
-        "BACpL",
-        "BACpM",
-        "BACpN",
-        "BACpO",
-        "BACpP",
-        "BACpQ",
-        "BACpS",
-        "BMLpG",
-        "BMLpH",
-        "BMLpJ",
-        "BMLpL",
-        "CHTR",
-        "CHTRP",
-        "HPQ",
-        "MERpK",
-        "NTNX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9389
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "3fbececd3e4a26b7b8aecc106cd0024fc90a390d4a47401b75b858dbe6be2077",
-      "published_at": "2026-11-25T21:15:02Z",
-      "source": "The Motley Fool",
-      "title": "The Dividend ETF I'd Choose to to Generate $500 a Month in Passive Income",
-      "summary": "The Schwab U.S. Dividend Equity ETF (SCHD) is recommended as a diversified, high-yield dividend ETF for generating passive income. With a current yield of 3.1% and holdings of 102 well-vetted dividend-paying stocks, investors would need approximately $200,000 invested to generate $500 monthly. The ETF holds 11 Dividend Kings and complements S&P 500 investments due to its lower tech exposure and focus on consumer staples, healthcare, and energy sectors.",
-      "url": "https://www.fool.com/investing/2026/11/25/the-dividend-etf-id-choose-to-to-generate-500-a-month-in-passive-income/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6323f9b8d0100eaa66bdb491f3032511aef5ea0c-2000x1335.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO",
-        "PG"
-      ],
-      "all_tickers": [
-        "ABT",
-        "KO",
-        "PEP",
-        "PG",
-        "SCHD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO",
-        "PG"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8468
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "bac436e6fa699fed4032180d362da15d152c87e31373fb5cfee8ea91a0c51e4a",
-      "published_at": "2026-11-25T21:01:02Z",
-      "source": "The Motley Fool",
-      "title": "The Best Dividend Stocks to Buy With $5,000 in November",
-      "summary": "The article recommends three dividend stocks for a $5,000 investment in November: Federal Realty (FRT), a reliable high-yield REIT with a 4.2% yield and Dividend King status; Visa (V), a dividend growth stock with a modest 0.75% yield but 370% dividend growth over a decade; and Pfizer (PFE), a turnaround opportunity with a 6.2% yield despite facing major patent expirations in 2028-2031.",
-      "url": "https://www.fool.com/investing/2026/11/25/the-best-dividend-stocks-to-buy-with-5000-in-november/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F75c39cd9f3d840a1de8ee65c8790b02b985cc6b6-1280x853.png&w=1200&op=resize",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "FRT",
-        "FRTpC",
-        "PFE",
-        "V"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7739
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "677c8a039ce2ba9dc0d7db7ddac76bfd60b71d57fee075ba9e18660091eb93bd",
-      "published_at": "2026-11-25T20:20:12Z",
-      "source": "The Motley Fool",
-      "title": "Why Oracle Stock Slumped Today",
-      "summary": "Oracle stock fell over 8% amid growing concerns about AI infrastructure costs and sustainability. The company's credit default swap pricing spiked to 360 basis points, reflecting market fears about Oracle's negative cash flow, soaring capital expenditures for AI build-out, and rising debt levels. Analysts recommend focusing on stronger players like Alphabet during this weakness.",
-      "url": "https://www.fool.com/investing/2026/11/25/why-oracle-stock-slumped-today/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0fdc691e6fe03c491cf1d1853bbceecad55d8b6b-6200x4132.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "ORCL",
-        "ORCLpD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.971
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "3b60ea116a213136a8fd0d0d9fb475a98a1842d5ce00e2a67d030c2e29746d35",
-      "published_at": "2026-11-25T20:00:02Z",
-      "source": "The Motley Fool",
-      "title": "Tech Stock Sell-Off: Here's Why Apple Has Been Immune",
-      "summary": "While AI stocks plummeted in November 2026, Apple remained resilient by focusing on integrating AI into its existing 2.5 billion devices rather than investing heavily in cloud infrastructure like competitors. Apple's strong financial performance—with free cash flow rising 38% to $136 billion and revenue up 15% to $478.8 billion—demonstrates the advantage of its device-centric AI strategy over infrastructure-heavy approaches.",
-      "url": "https://www.fool.com/investing/2026/11/25/tech-stock-sell-off-here-s-why-apple-has-been-immune/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F84e97f1a3f2f2964c85a1a83ea820b8e4ac50803-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL",
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "META",
-        "METAM",
-        "MSFT",
-        "TSLA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL",
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9552
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "1e6b9f0c8cf0ae14f154eb51ca684acebf518e504b57fe1c7d8565601a912aaf",
-      "published_at": "2026-11-25T19:30:02Z",
-      "source": "The Motley Fool",
-      "title": "Walmart+ Members Spend 4 Times As Much As Non-Members. The Retailer’s New $120 Bundle Could Unlock More Growth.",
-      "summary": "Walmart has launched a $120 annual bundle combining Walmart+ and Sam's Club memberships, down from their combined $158 cost. This ecosystem strategy aims to increase customer spending and potentially attract affluent Costco members, as Walmart+ members spend 4x more than non-members. The move positions Walmart to compete more effectively in the premium membership retail space.",
-      "url": "https://www.fool.com/investing/2026/11/25/walmart-members-spend-4-times-as-much-as-non-members-the-retailer-s-new-usd120-bundle-could-unlock-more-growth/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F12dbf856feca62b882fdbe169abd70ffb198b1c2-2189x1459.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "COST",
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8903
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "d8e264c92b0f088d68d27aaf2cafee18d27cb2e9e2f254fc6bd89c9835888742",
-      "published_at": "2026-11-25T17:54:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Energy Stocks Benefit From Supply Disruptions: Can Momentum Last?",
-      "summary": "U.S. energy companies posted strong gains in Q3 2026 as geopolitical tensions in the Middle East, shipping disruptions, and constrained diesel supplies created favorable conditions for refiners and LNG exporters. Valero led with a 99.5% year-to-date gain driven by robust refining margins, while Cheniere Energy gained 52.3% on growing demand for U.S. LNG exports. Chevron and ExxonMobil also benefited from higher crude prices and strong refining operations, though future gains depend on whether supply recovery outpaces demand normalization.",
-      "url": "https://www.zacks.com/stock/news/3035447/energy-stocks-benefit-from-supply-disruptions-can-momentum-last?cid=CS-ZC-FT-analyst_blog|industry_focus-3035447",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/48/2218.jpg",
-      "raw_tickers": [
-        "CVX",
-        "XOM"
-      ],
-      "all_tickers": [
-        "CVX",
-        "LNG",
-        "VLO",
-        "XOM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CVX",
-        "XOM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.957
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "78bac2ae5c06316b93b3153e75ac508712ca1489e910e2cfc6d8b32566c8cbf4",
-      "published_at": "2026-11-25T17:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Bank of America Corporation (NYSE: BAC) — Investors Who Suffered Losses Are Encouraged to Contact the Firm.",
-      "summary": "A class action lawsuit has been filed against Bank of America for alleged securities law violations related to systemic weaknesses in its Bank Secrecy Act and Anti-Money Laundering compliance program. The lawsuit claims BAC failed to properly monitor trillions in transactions, missed or delayed suspicious activity reports, and made false statements about compliance progress following a 2024 Consent Order. Investors who purchased BAC securities between August 1, 2025 and October 13, 2026 may be eligible to recover losses, with a lead plaintiff deadline of December 15, 2026.",
-      "url": "https://www.globenewswire.com/news-release/2026/11/25/3410480/9788/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-bank-of-america-corporation-nyse-bac-investors-who-suffered-losses-are-encouraged-to-contact-the-fir.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/60f856c5-87a3-4ed5-8a7e-c79d51a4afea",
-      "raw_tickers": [
-        "BAC"
-      ],
-      "all_tickers": [
-        "BAC",
-        "BACpB",
-        "BACpE",
-        "BACpK",
-        "BACpL",
-        "BACpM",
-        "BACpN",
-        "BACpO",
-        "BACpP",
-        "BACpQ",
-        "BACpS",
-        "BMLpG",
-        "BMLpH",
-        "BMLpJ",
-        "BMLpL",
-        "MERpK"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.91
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "5d133859a21c319b8e89b0a13f85b7b06999189b39e81d799fea1d9b781222ee",
-      "published_at": "2026-11-25T16:51:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Here's Why Humana Stock Deserves a Place in Your Portfolio",
-      "summary": "Humana Inc. (HUM) reported strong Q3 2026 results with Medicare Advantage membership rising 23.7% to 7.2 million and CenterWell revenues jumping 21.7% to $7.2 billion. Operating cash flow more than doubled to $5.4 billion. However, the company faces headwinds from lower Medicare Advantage Star Ratings for 2025 that will reduce quality bonus payments in 2026, and carries a substantial debt burden of $12.5 billion. Despite challenges, HUM maintains a Zacks Rank #2 (Buy) rating with 2026 earnings consensus at $9.59 per share.",
-      "url": "https://www.zacks.com/stock/news/3035430/here-s-why-humana-stock-deserves-a-place-in-your-portfolio?cid=CS-ZC-FT-analyst_blog|rank_focused-3035430",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/c4/390.jpg",
-      "raw_tickers": [
-        "UNH"
-      ],
-      "all_tickers": [
-        "BTSG",
-        "BTSGU",
-        "CAH",
-        "HUM",
-        "UNH"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "UNH"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.78
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "439a82e471bc3db9e1f023cb187aea9387bdfcf888ff2647f78763eeaf7795fb",
-      "published_at": "2026-11-25T16:33:01Z",
-      "source": "The Motley Fool",
-      "title": "The Bitcoin Dominance Metric Just Fell Below 60%. Could Altcoin Season Be Right Around the Corner?",
-      "summary": "Bitcoin's dominance has fallen below 60% amid a 21% monthly decline, raising questions about an impending altcoin rally. However, the author argues this decline is driven by fear rather than greed, with stablecoins not attracting fresh capital and the Altcoin Season Index remaining low. The article suggests investors focus on Bitcoin's long-term fundamentals—fixed supply, institutional adoption, and Wall Street integration—rather than short-term dominance metrics.",
-      "url": "https://www.fool.com/investing/2026/11/25/the-bitcoin-dominance-metric-just-fell-below-60-could-altcoin-season-be-right-around-the-corner/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdea729b6b1952aadf5b3c1a10f7f080768c0d5bd-7369x4786.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "BAC"
-      ],
-      "all_tickers": [
-        "BAC",
-        "BACpB",
-        "BACpE",
-        "BACpK",
-        "BACpL",
-        "BACpM",
-        "BACpN",
-        "BACpO",
-        "BACpP",
-        "BACpQ",
-        "BACpS",
-        "BMLpG",
-        "BMLpH",
-        "BMLpJ",
-        "BMLpL",
-        "MERpK"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9578
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ae6d5f6b7df609199a3c432bc7a63d54aacef0f6470dd439e90afad4f4121ef6",
-      "published_at": "2026-11-25T16:18:00Z",
-      "source": "Zacks Investment Research",
-      "title": "AGIO Stock Rises 8.4%: Is a Buyout on the Cards Post SNY/INSM Deal?",
-      "summary": "Agios Pharmaceuticals shares surged 8.4% following Sanofi's $41 billion acquisition of Insmed, reviving hopes for biotech M&A activity. The company's strong position in rare blood disorders, particularly with mitapivat's potential expansion into sickle cell disease, positions it as a potential acquisition target for major pharmaceutical companies. Pyrukynd and Aqvesme sales grew 255% to $120.9 million in the first nine months of 2026.",
-      "url": "https://www.zacks.com/stock/news/3035395/agio-stock-rises-8-4-is-a-buyout-on-the-cards-post-sny-insm-deal?cid=CS-ZC-FT-analyst_blog|price_surge_/_plunge-3035395",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/c4/390.jpg",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "AGIO",
-        "INSM",
-        "NVO",
-        "NVS",
-        "PFE",
-        "SNY"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9537
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "e20ee14b5e16161af51d93053b10fa0963c9234b06e734ace7b2347fc526858f",
-      "published_at": "2026-11-25T16:12:00Z",
-      "source": "Zacks Investment Research",
-      "title": "UnitedHealth vs. Clover Health: Which Stock Offers Better Growth?",
-      "summary": "The article compares UnitedHealth Group (UNH) and Clover Health (CLOV) as investment opportunities in the evolving Medicare Advantage market. UNH benefits from diversified operations and improving medical care ratios, while CLOV demonstrates stronger growth momentum with 45% year-over-year membership surge, five-star ratings, and expected profitability. CLOV trades at a higher forward P/E (23.31X vs 14.80X) but offers faster revenue growth (55.6% vs 0.4%) and greater upside potential (48.2% vs 42.3%), making it the more attractive growth opportunity despite both carrying Zacks Rank #2 (Buy) ratings.",
-      "url": "https://www.zacks.com/stock/news/3035390/unitedhealth-vs-clover-health-which-stock-offers-better-growth?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3035390",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/34/973.jpg",
-      "raw_tickers": [
-        "UNH"
-      ],
-      "all_tickers": [
-        "CLOV",
-        "UNH"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "UNH"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9531
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "f7bc0e4955032972f162c554e148791d4e7c713f244b77448d75fee50a3e1cb8",
-      "published_at": "2026-11-25T16:03:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Is UBER's Expansion in Auto Parts Delivery Business a Growth Catalyst?",
-      "summary": "Uber has partnered with AutoParts.com to expand its on-demand delivery platform into automotive parts and accessories through Uber Eats. The initiative diversifies Uber's delivery marketplace beyond restaurants into groceries, beauty, electronics, and now auto parts, aiming to increase customer engagement and order frequency. Recent partnerships with Kohl's and McDonald's further strengthen Uber's position as a multi-category delivery platform.",
-      "url": "https://www.zacks.com/stock/news/3035369/is-uber-s-expansion-in-auto-parts-delivery-business-a-growth-catalyst?cid=CS-ZC-FT-analyst_blog|quick_take-3035369",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/44/1814.jpg",
-      "raw_tickers": [
-        "MCD"
-      ],
-      "all_tickers": [
-        "KSS",
-        "MCD",
-        "UBER"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MCD"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9385
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "9d6cd082ba85b83a55772795320fe43a5dc7fa4eaea609cd12d630a7ea119948",
-      "published_at": "2026-11-25T15:59:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Can PINS's New Microsoft Advertising Deal Boost Its Competitive Edge?",
-      "summary": "Pinterest has partnered with Microsoft to expand advertising reach across Home Feed, Search Results, and Related Pins using AI-powered targeting. The integration will enable Microsoft Advertising campaigns to access Pinterest's 661 million monthly active users and 80 billion monthly searches. While the deal could increase advertiser participation and monetization, Pinterest shares have declined 27.5% over the past year and currently hold a Zacks Rank #4 (Sell) rating.",
-      "url": "https://www.zacks.com/stock/news/3035358/can-pins-s-new-microsoft-advertising-deal-boost-its-competitive-edge?cid=CS-ZC-FT-analyst_blog|quick_take-3035358",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/ed/1058.jpg",
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "META",
-        "METAM",
-        "MSFT",
-        "PINS",
-        "SNAP"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9713
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ea2576420804bf3709581b39e19663d9a4fdf1de0074ac8944243316cddb5ab0",
-      "published_at": "2026-11-25T15:45:02Z",
-      "source": "The Motley Fool",
-      "title": "Here's the ETF Portfolio I'm Building for 2027 -- and Why I'm Not Changing It Even if the Market Crashes",
-      "summary": "An analyst outlines three ETFs for a long-term portfolio heading into 2027: Vanguard S&P 500 ETF for broad market exposure, Schwab U.S. Dividend Equity ETF for stable dividend-paying companies, and iShares Semiconductor ETF as a new addition to capitalize on the semiconductor industry's growth driven by AI demand. The strategy emphasizes holding through market volatility rather than attempting to time crashes.",
-      "url": "https://www.fool.com/investing/2026/11/25/heres-the-etf-portfolio-im-building-for-2027-and-why-im-not-changing-it-even-if-the-market-crashes/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0a4e8df415124aa0e92125c00edca33ff14f20b0-2560x1440.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "PG",
-        "SCHD",
-        "SOXX",
-        "VOO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7994
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "479014a9eb6ec4536a48201bd689c442a60eeac616546396b1e891b96631587f",
-      "published_at": "2026-11-25T15:25:00Z",
-      "source": "Zacks Investment Research",
-      "title": "The Zacks Analyst Blog Highlights Apple, Philip Morris, Intel and Crimson Wine",
-      "summary": "Zacks Equity Research analysts featured four stocks in their daily blog: Apple benefits from its growing device ecosystem and Services business but faces supply constraints and rising memory costs; Philip Morris outperforms the tobacco industry with strong smoke-free portfolio growth and pricing power, though cigarette volumes are declining; Intel outperforms semiconductors with manufacturing recovery and AI portfolio expansion, but faces PC correction and memory shortages; Crimson Wine underperforms the beverage alcohol industry with margin pressures from declining wine club members and distributor bankruptcy risks.",
-      "url": "https://www.zacks.com/stock/news/3035292/the-zacks-analyst-blog-highlights-apple-philip-morris-intel-and-crimson-wine?cid=CS-ZC-FT-press_releases-3035292",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/94/53.jpg",
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "CWGL",
-        "INTC",
-        "PM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.7257
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "42d159d44456207da53a1e64c97ab91607e0cdae6b6cb5e29a512465f85e8b2f",
-      "published_at": "2026-11-25T14:20:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Citigroup Eyes Venezuela Re-Entry: Can It Grow Cross-Border Payments?",
-      "summary": "Citigroup is considering re-entering Venezuela through correspondent banking relationships with local lenders to expand its cross-border payments business, which it exited in 2021. The move could generate fees from payment processing and dollar clearing for multinational clients. Citigroup's Treasury and Trade Solutions business showed strong growth with cross-border transaction value rising 12% to $336.4B and TTS revenues climbing 17% to $14.26B in the first nine months of 2026.",
-      "url": "https://www.zacks.com/stock/news/3035253/citigroup-eyes-venezuela-re-entry-can-it-grow-cross-border-payments?cid=CS-ZC-FT-analyst_blog|quick_take-3035253",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/33/496.jpg",
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "C",
-        "CpN",
-        "CpR",
-        "HSBC",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.951
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "b55d6bbf86e12e9b7b46851f520c9ed99dd8172e19110fa3bd256ca4e92f5d75",
-      "published_at": "2026-11-25T14:12:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Can Chevron Build a Lithium Business in the Smackover Formation?",
-      "summary": "Chevron entered the U.S. lithium sector in June 2025 with leasehold acquisitions in the Smackover Formation, expanding its position to approximately 135,000 net acres. The company is testing direct lithium extraction from underground brine to produce battery-grade lithium for electric vehicles and energy storage. Success depends on recovery rates and extraction costs. Competitors ExxonMobil and Occidental Petroleum are also advancing lithium projects using similar brine extraction technologies.",
-      "url": "https://www.zacks.com/stock/news/3035248/can-chevron-build-a-lithium-business-in-the-smackover-formation?cid=CS-ZC-FT-analyst_blog|quick_take-3035248",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/73/63.jpg",
-      "raw_tickers": [
-        "CVX",
-        "XOM"
-      ],
-      "all_tickers": [
-        "CVX",
-        "OXY",
-        "OXY.WS",
-        "XOM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CVX",
-        "XOM"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.5596
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "60743924958775b2912d2d0e1f8cd8ba60c26acdb1d164a671ea877e018062be",
-      "published_at": "2026-11-25T13:36:05Z",
-      "source": "The Motley Fool",
-      "title": "Coupang vs. Home Depot: Which Consumer Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Coupang and Home Depot as investment options for 2027. Coupang offers growth potential through its e-commerce platform and recent Farfetch acquisition but faces profitability challenges, regulatory scrutiny, and a 32% stock decline this year. Home Depot maintains market dominance with consistent profitability, steady sales growth, and a 2.8% stock gain despite a challenging housing market. The analyst recommends Home Depot for its stability and proven performance.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/25/coupang-vs-home-depot-which-consumer-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2c30e6c27b6c3d72848cbdc7eee97459ca4988e5-3610x2410.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "HD"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "CPNG",
-        "HD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "HD"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8411
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "09a0aa77c5d70e0d37423e6b21582d1136fba92ed77bd73e2a1b71ba1cfc52ba",
-      "published_at": "2026-11-25T13:00:03Z",
-      "source": "Zacks Investment Research",
-      "title": "NextEra Energy, Inc. (NEE) Is a Trending Stock: Facts to Know Before Betting on It",
-      "summary": "NextEra Energy (NEE), parent company of Florida Power & Light Co., is being closely watched by investors. The stock has returned +2.6% over the past month, outperforming the S&P 500's -5% decline. While earnings estimates show modest growth (+8.1% for current fiscal year), the company received a Zacks Rank #3 (Hold) rating, suggesting it may perform in line with the broader market. NextEra trades at a premium valuation (Grade D) compared to peers, and recent earnings beat consensus EPS estimates but missed revenue expectations.",
-      "url": "https://www.zacks.com/stock/news/3035028/nextera-energy-inc-nee-is-a-trending-stock-facts-to-know-before-betting-on-it?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3035028",
-      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default11.jpg",
-      "raw_tickers": [
-        "NEE"
-      ],
-      "all_tickers": [
-        "NEE",
-        "NEEpN",
-        "NEEpS",
-        "NEEpT",
-        "NEEpU",
-        "NEEpV",
-        "NEEpW"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NEE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.926
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "e48970f83f0194c8fc856b2650e73ce74c24bc257bc1152a2cf554a2e652bb58",
-      "published_at": "2026-11-25T11:57:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Will Procter & Gamble's Restructuring Plan Sharpen Its Cost Base?",
-      "summary": "Procter & Gamble is accelerating restructuring efforts through its Supply Chain 3.0 initiative to improve operational efficiency and reduce costs. The company delivered 250 basis points of productivity gains in Q1 FY27, generating $500-550M in pre-tax savings. However, P&G faces $1.4B in after-tax cost headwinds from elevated raw material and energy expenses, and restructuring-related exits could reduce sales growth by 30-50 basis points. Peers Church & Dwight and Colgate-Palmolive are also implementing similar cost optimization strategies.",
-      "url": "https://www.zacks.com/stock/news/3034946/will-procter-gamble-s-restructuring-plan-sharpen-its-cost-base?cid=CS-ZC-FT-analyst_blog|quick_take-3034946",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3d/451.jpg",
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "CHD",
-        "CL",
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "5d745c1e8717faf079a5195f71573b11e73470a7a64d2a66a8e2263a4c773dd6",
-      "published_at": "2026-11-25T11:50:02Z",
-      "source": "The Motley Fool",
-      "title": "The AI Stock Slump Is Crushing Caterpillar. Here’s Why I Like the Stock More Than Ever.",
-      "summary": "Caterpillar shares have declined 51% from their June high and hit a 52-week low amid the unwinding of the AI data center trade. However, the author argues this presents a buying opportunity, as Caterpillar's power equipment will remain central to AI infrastructure buildout. With electricity demand from AI data centers forecast to quadruple over the next decade and capital expenditures expected to shift toward physical infrastructure in 2027, the author believes power generation systems will be critical to solving AI's power constraints.",
-      "url": "https://www.fool.com/investing/2026/11/25/the-ai-stock-slump-is-crushing-caterpillar-here-s-why-i-like-the-stock-more-than-ever/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F57171685ce2b01e4579d326ef058bddea8497e5f-7680x4896.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "CAT"
-      ],
-      "all_tickers": [
-        "CAT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CAT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9639
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "3ed095cdee50f43454894bee71e57d5b603d22f3f989d24d03c93d0f9bada2ea",
-      "published_at": "2026-11-25T11:38:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Home Depot vs. Williams-Sonoma: Which Stock Holds More Promise?",
-      "summary": "Home Depot and Williams-Sonoma represent distinct approaches to capturing consumer spending on homes. Home Depot leverages its extensive store network, professional customer ecosystem, and digital growth to gain market share, while Williams-Sonoma commands the premium home furnishings market through its digital-first model and iconic brands. Despite Williams-Sonoma's stronger earnings growth prospects, Home Depot emerges as the better investment opportunity due to superior recent stock performance, market leadership, and justified valuation premium.",
-      "url": "https://www.zacks.com/stock/news/3034935/home-depot-vs-williams-sonoma-which-stock-holds-more-promise?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3034935",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/ea/308.jpg",
-      "raw_tickers": [
-        "HD"
-      ],
-      "all_tickers": [
-        "HD",
-        "WSM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "HD"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8812
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "45580194ab29ae1a5c20d55825f78b40517e659903dbd2d5ea09b37cfb055148",
-      "published_at": "2026-11-25T10:25:02Z",
-      "source": "The Motley Fool",
-      "title": "Vertex Could Land Its Fifth Franchise on Nov. 30. Should You Buy Before the FDA Decides?",
-      "summary": "Vertex Pharmaceuticals awaits FDA approval for povetacicept in treating IgA nephropathy by November 30, 2026, which could become its fifth franchise. The drug shows strong clinical results and addresses a larger patient population than cystic fibrosis. While approval could drive stock gains, investors should be aware of potential profit-taking risks. Analysts suggest Vertex has solid long-term growth prospects regardless of timing, with Goldman Sachs projecting 30% upside over 12 months.",
-      "url": "https://www.fool.com/investing/2026/11/25/vertex-could-land-its-fifth-franchise-on-nov-30-should-you-buy-before-the-fda-decides/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F43bde86859c1e17e68621e7c28508694ab9702cf-5937x3540.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS",
-        "GSpA",
-        "GSpC",
-        "GSpD",
-        "VRTX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9402
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "37fb875d27900254713ea50137fe50f65a6abf99c8f51c8b785300e2795b469e",
-      "published_at": "2026-11-25T10:20:02Z",
-      "source": "Zacks Investment Research",
-      "title": "Should You Invest in the First Trust Dow Jones Internet Index Fund (FDN)?",
-      "summary": "FDN, a passively managed ETF tracking internet-related companies, offers low-cost exposure to the Technology-Internet sector with $4.62 billion in assets. The fund has declined 6.8% year-to-date and 4.78% over the past year, with high volatility (beta of 1.26). It holds a Zacks ETF Rank of 2 (Buy) and is concentrated in top holdings like Amazon, Meta, and Cisco, which comprise 61% of assets.",
-      "url": "https://www.zacks.com/stock/news/3034906/should-you-invest-in-the-first-trust-dow-jones-internet-index-fund-fdn?cid=CS-ZC-FT-sector_etf-3034906",
-      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default119.jpg",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "CSCO",
-        "FDN",
-        "META",
-        "METAM",
-        "PNQI"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.7822
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "1240c9d93614b301e771f43a50b7330fd8cde5bf885675cb77b7fd9ecca0bffc",
-      "published_at": "2026-11-25T10:20:02Z",
-      "source": "Zacks Investment Research",
-      "title": "Should You Invest in the State Street Financial Select Sector SPDR ETF (XLF)?",
-      "summary": "The State Street Financial Select Sector SPDR ETF (XLF) is a low-cost, passively managed fund providing broad exposure to the financial sector with $51.49 billion in assets. With a 0.08% expense ratio, strong diversification across 80 holdings, and a Zacks ETF Rank of 2 (Buy), it offers medium-risk exposure suitable for long-term investors. Year-to-date performance stands at 3.61%, with a 12-month return of 9.72%.",
-      "url": "https://www.zacks.com/stock/news/3034907/should-you-invest-in-the-state-street-financial-select-sector-spdr-etf-xlf?cid=CS-ZC-FT-sector_etf-3034907",
-      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default19.jpg",
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "BRK.A",
-        "BRK.B",
-        "IYF",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "V",
-        "VFH",
-        "VYLD",
-        "XLF"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7539
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "a5f26828f676e834f8cdb390694db7e40185ece75e62151381b9c6a5b099ec0e",
-      "published_at": "2026-11-25T10:15:02Z",
-      "source": "The Motley Fool",
-      "title": "Realty Income Has Paid 677 Consecutive Monthly Dividends. Here's Why I'd Buy It in December.",
-      "summary": "Realty Income (O), a REIT known as 'The Monthly Dividend Company,' has maintained 677 consecutive monthly dividends since 1969. The stock offers a 5.4% dividend yield, well above the S&P 500 average of 1.1%, supported by a portfolio of over 15,500 net-leased properties. Despite interest rate headwinds, the company generates strong cash flow with a price-to-AFFO ratio of 13, making it an attractive income investment for December.",
-      "url": "https://www.fool.com/investing/2026/11/25/realty-income-has-paid-677-consecutive-monthly-dividends-heres-why-id-buy-it-in-december/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa73e9f80adccbcd9ea12337445f7ae662005148b-1280x960.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "HD",
-        "WMT"
-      ],
-      "all_tickers": [
-        "FDX",
-        "HD",
-        "O",
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "HD",
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7835
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "15954cf6310a66d264c4df73d04265f82007b38eaecf1c813c032a3f4453f70b",
-      "published_at": "2026-11-25T04:52:30Z",
-      "source": "The Motley Fool",
-      "title": "Symbotic: 3 Key Takeaways for Long-Term Investors",
-      "summary": "Symbotic announced a major expanded agreement with Walmart adding nearly $7 billion to its backlog, bringing total backlog to $29.3 billion. The company achieved 25% year-over-year revenue growth to $2.8 billion in fiscal 2026 and turned profitable with $133 million in GAAP net income. Management is expanding its addressable market through modular automation systems and recent acquisitions in postal and international logistics, while leveraging AI and robotics for end-to-end automation platforms.",
-      "url": "https://www.fool.com/earnings/takeaways/2026/11/24/symbotic-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "SYM",
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9177
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "574d80d07b06b163c05c016a3e52610ae3bbd66db5ad7b3795e2b088ddf18214",
-      "published_at": "2026-11-25T00:21:40Z",
-      "source": "The Motley Fool",
-      "title": "Most Stocks Are Losers. Here's How You Can Still Win",
-      "summary": "Research shows that two-thirds of stocks in the Russell 3000 underperform market averages, with 40% having negative returns. However, investors can succeed by focusing on elite 'Tier 1' companies with strong competitive advantages, holding winners long-term, and learning from mistakes. The asymmetry of investing—where losses are capped but gains are unlimited—means a few big winners can offset many losers.",
-      "url": "https://www.fool.com/investing/2026/11/24/most-stocks-are-losers-here-is-how-you-can-still-win/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F006d8ccc738968e4a9694e3a4a6f7a57325c0f3b-2121x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "BRK.A",
-        "BRK.B",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.5604
       },
       "sentiment_model": "ProsusAI/finbert"
     }
