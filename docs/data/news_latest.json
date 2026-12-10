@@ -1,7 +1,127 @@
 {
-  "as_of": "2026-12-10T15:09:41.073068+00:00",
+  "as_of": "2026-12-10T16:06:59.033049+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-141389285",
+      "published_at": "2026-12-10T16:02:14Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase to Construct New London Headquarters in Canary Wharf",
+      "summary": "JPMorgan Chase has announced plans to build a new, pyramid-shaped headquarters in London's Canary Wharf district, which is expected to be among the largest buildings in Europe.",
+      "url": "https://www.marketscreener.com/news/jpmorgan-chase-to-build-london-hq-in-canary-wharf-ce7850d8d88cf721",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5138
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141389281",
+      "published_at": "2026-12-10T16:02:08Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Adjusts Adobe Price Target to $180",
+      "summary": "Goldman Sachs has revised its price target for Adobe Inc. to $180 from the previous $200.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-adobe-to-180-from-200-ce7850d8d88cf126",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.5
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141388216",
+      "published_at": "2026-12-10T16:01:35Z",
+      "source": "fiscal.ai",
+      "title": "Apple Pay Support Returns to Walmart App and Website",
+      "summary": "Walmart has reinstated support for Apple Pay across its digital platforms, allowing customers to use the payment service on its website and mobile application.",
+      "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7923
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141388213",
+      "published_at": "2026-12-10T16:01:31Z",
+      "source": "fiscal.ai",
+      "title": "BillingPlatform Launches AI-Native Billing Solution on AWS Marketplace",
+      "summary": "BillingPlatform has made its BP Billing solution available on the AWS Marketplace, enabling enterprise customers to procure the software through their existing Amazon Web Services accounts.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261210la16120/the-hybrid-economy-runs-on-billingplatform-now-on-aws-marketplace",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5344
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-141388211",
+      "published_at": "2026-12-10T16:01:27Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
+      "summary": "Microsoft has released security updates to address a critical vulnerability (CVE-2026-142748) in its Internet Information Services (IIS) environments that allows for remote code execution.",
+      "url": "https://www.varindia.com/news/microsoft-nemesiis-flaw-sparks-urgent-cybersecurity-alert",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.543
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-141298953",
       "published_at": "2026-12-10T14:33:10Z",
@@ -339,30 +459,6 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "alpaca-141211732",
-      "published_at": "2026-12-10T11:32:49Z",
-      "source": "fiscal.ai",
-      "title": "Amazon Reportedly Scaling Back Kindle Ebook Business in India",
-      "summary": "Reports indicate that Amazon is withdrawing or reducing its Kindle ebook business operations within the Indian market.",
-      "url": "https://www.varindia.com/news/amazon-pulling-back-its-kindle-ebook-business-in-india",
-      "image_url": null,
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9602
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
       "id": "alpaca-141211730",
       "published_at": "2026-12-10T11:32:43Z",
       "source": "fiscal.ai",
@@ -431,30 +527,6 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.7961
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141211726",
-      "published_at": "2026-12-10T11:32:24Z",
-      "source": "fiscal.ai",
-      "title": "JPMorgan Chase Reaches 400,000 Clients in Germany",
-      "summary": "JPMorgan Chase has surpassed 400,000 customers and $21 billion in deposits in Germany following the launch of its digital banking operations.",
-      "url": "https://www.marketscreener.com/news/jpmorgan-chase-hits-400-000-chase-clients-over-21-billion-in-deposits-in-germany-ce7850dbd18af025",
-      "image_url": null,
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "JPM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8468
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -602,36 +674,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.9116
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "78fea72136f4e040eee4e61d7e9926e8893084ff66f1955e4ef28bcef9ba1694",
-      "published_at": "2026-12-10T01:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Clinical Communication and Collaboration Market to Worth USD 5,302.9 Million by 2030, at a CAGR of 13.02% – MarketsandMarkets™",
-      "summary": "The global clinical communication and collaboration market is projected to grow from USD 2,876.1 million in 2025 to USD 5,302.9 million by 2030, a CAGR of 13.02%. Growth is driven by rising patient volumes, demand for real-time information exchange, coordinated care, virtual care, and AI-enabled workflow tools, secure messaging, and interoperable platforms. North America leads the market, collaboration platforms hold the largest platform share, and services is the fastest-growing component. The market is consolidated, with the top five players holding about 55–65% share.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418798/0/en/clinical-communication-and-collaboration-market-to-worth-usd-5-302-9-million-by-2030-at-a-cagr-of-13-02-marketsandmarkets.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/afcc5182-4ae0-43a8-a965-4351d590b7ed",
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "BAX",
-        "CSCO",
-        "MSFT",
-        "ORCL",
-        "ORCLpD",
-        "SPOK",
-        "SYK"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5465
       },
       "sentiment_model": "ProsusAI/finbert"
     },
