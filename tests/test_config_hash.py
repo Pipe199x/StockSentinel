@@ -8,7 +8,8 @@ import yaml
 
 from stocks_etl.validation import config_hash
 
-LIVE_HASH = "c3f2b4fc9bfd"   # V4 + news features (M3), live since 2026-11-12
+LIVE_HASH = "96cc134804aa"   # V4 + news, data from Alpaca (forced trial, decision 0010), live since 2026-12-10
+# Previous: c3f2b4fc9bfd (V4 + news on Massive, 2026-11-12 .. 2026-12-09)
 
 
 def _live_quant():

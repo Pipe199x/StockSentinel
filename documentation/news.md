@@ -4,7 +4,7 @@ Code: `news_etl/`, `etl_common/news_features.py`, `.github/actions/update-news/a
 
 ## Flow
 
-1. **Fetch**: `python -m news_etl.news_client --out data/news_raw.ndjson --tickers-from docs/data/universe.json --days 2` pulls the last days of Massive news for the stocks in `universe.json`.
+1. **Fetch**: `python -m news_etl.news_client --out data/news_raw.ndjson --tickers-from docs/data/universe.json --days 2` pulls the last days of Alpaca news (`--source massive` remains for research) for the stocks in `universe.json`.
 2. **Merge, score and publish**: `python -m news_etl.news_etl --config news_etl/config.yaml` merges the history, scores new articles with FinBERT (`news_etl/finbert_sentiment.py`, `ProsusAI/finbert` on CPU), and updates `docs/data`.
 
 Both steps run inside the composite action `update-news`. It is called by the news cron (12:15 UTC, backup 20:00) and by every stocks run right before the features are built. It is a composite action, not a reusable workflow: a reusable-workflow call inside the shared `publish-data` concurrency group would deadlock.
@@ -14,7 +14,7 @@ Both steps run inside the composite action `update-news`. It is called by the ne
 | Output | Purpose | Rules |
 |---|---|---|
 | `history/news_sentiment.csv` | **Model input** | Built exactly like the historical backfill the meta-model was trained on: Massive article ids, all Massive tags, articles with more than 3 tickers dropped as round-ups (`MAX_TICKERS`), no spam filter, no daily cap |
-| `news_latest.json`, `history/news_history.ndjson` | Dashboard feed | Massive's own tickers, capped per ticker per day (`daily_limits.per_ticker_limit`), spam removed |
+| `news_latest.json`, `history/news_history.ndjson` | Dashboard feed | the provider's own tickers, capped per ticker per day (`daily_limits.per_ticker_limit`), spam removed |
 
 Keep the model input aligned with the backfill: changing how it is built changes the features, and therefore the numbers.
 

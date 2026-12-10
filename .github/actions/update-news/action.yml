@@ -1,14 +1,17 @@
-name: Update news (Massive + FinBERT)
+name: Update news (Alpaca + FinBERT)
 description: >
-  Fetch the last days of Massive news for every stock in docs/data/universe.json, score it with
+  Fetch the last days of Alpaca news for every stock in docs/data/universe.json, score it with
   FinBERT and update docs/data (news_latest.json, news_history.ndjson, news_sentiment.csv and the
   manifest's news section). Shared by the news cron and the stocks run, which calls it right
   before computing features so live news reaches the signal day's 20:00 UTC cutoff. A composite
   action, not a reusable workflow: both callers share the publish-data concurrency group, and a
   reusable-workflow call inside it would deadlock.
 inputs:
-  massive_api_key:
-    description: Massive API key (pass secrets.MASSIVE_API_KEY; composite actions cannot read secrets)
+  alpaca_key_id:
+    description: Alpaca key id (pass secrets.ALPACA_KEY_ID; composite actions cannot read secrets)
+    required: true
+  alpaca_secret:
+    description: Alpaca secret (pass secrets.ALPACA_SECRET)
     required: true
   days:
     description: Days of news to fetch (incremental; history accumulates in docs/data/history)
@@ -38,10 +41,11 @@ runs:
         pip install torch==2.4.1 --index-url https://download.pytorch.org/whl/cpu
         pip install -r news_etl/requirements.txt
 
-    - name: Fetch raw news (Massive)
+    - name: Fetch raw news (Alpaca)
       shell: bash
       env:
-        MASSIVE_API_KEY: ${{ inputs.massive_api_key }}
+        ALPACA_KEY_ID: ${{ inputs.alpaca_key_id }}
+        ALPACA_SECRET: ${{ inputs.alpaca_secret }}
         NEWS_DAYS: ${{ inputs.days }}
       run: |
         set -euo pipefail

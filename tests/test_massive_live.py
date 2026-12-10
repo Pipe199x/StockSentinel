@@ -64,7 +64,8 @@ def test_load_prices_is_massive_only_and_keeps_nyse_sessions():
     sat = int(pd.Timestamp("2026-01-10", tz="America/New_York").timestamp() * 1000)   # a Saturday
     bars = {"AAA": _rows() + [{"t": sat, "o": 1.0, "h": 1.0, "l": 1.0, "c": 1.0, "v": 1.0}], "BBB": _rows()}
     fake = _FakeClient(bars)
-    cfg = {"start": "2016-11-14", "end": "2026-01-12", "massive_history_years": 10, "calendar": "NYSE"}
+    cfg = {"start": "2016-11-14", "end": "2026-01-12", "history_years": 10, "calendar": "NYSE",
+           "quant": {"data_source": "massive"}}   # the Massive path stays for research (decision 0010)
     df = load_prices(cfg, ["AAA", "BBB"], client=fake)
     assert df.groupby("ticker").size().to_dict() == {"AAA": 2, "BBB": 2}     # the Saturday bar is dropped
     assert list(df.columns)[:6] == ["date", "ticker", "open", "high", "low", "close"]
@@ -74,4 +75,5 @@ def test_load_prices_is_massive_only_and_keeps_nyse_sessions():
 
 def test_load_prices_fails_loudly_on_a_ticker_without_bars():
     with pytest.raises(SystemExit):
-        load_prices({"end": "2026-01-12", "calendar": "NYSE"}, ["AAA", "ZZZ"], client=_FakeClient({"AAA": _rows()}))
+        load_prices({"end": "2026-01-12", "calendar": "NYSE", "quant": {"data_source": "massive"}}, ["AAA", "ZZZ"],
+                    client=_FakeClient({"AAA": _rows()}))

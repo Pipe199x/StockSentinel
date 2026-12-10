@@ -4,12 +4,13 @@
 
 | Source | Used for | Code |
 |---|---|---|
-| Massive (formerly Polygon.io), Stocks Developer plan | Daily split-adjusted bars, cash dividends (`/v3/reference/dividends`), splits (`/v3/reference/splits`), news | `etl_common/massive.py`, `news_etl/news_client.py` |
+| Alpaca market data, free plan (since 2026-12-10, decision 0010) | Daily split-adjusted SIP bars (`/v2/stocks/bars`), cash dividends and splits (`/v1/corporate-actions`, which can lag a few weeks), news (`/v1beta1/news`, from 2026-04-29) | `etl_common/alpaca.py`, `news_etl/news_client.py` |
+| Massive (formerly Polygon.io), until 2026-12-09 | The stored history: news in `history/news_sentiment.csv` up to 2026-12-09, and `research/massive` data. No live calls | `etl_common/massive.py` (research only) |
 | FRED series DTB3 (3-month T-bill, public CSV) | Risk-free rate for excess-return Sharpe | `etl_common/risk_free.py` |
 | Hugging Face `ProsusAI/finbert` | News sentiment model (not data) | `news_etl/finbert_sentiment.py` |
 | yfinance | Research baselines only, never live | `research/yf_prices.py` |
 
-The Massive key is read from `MASSIVE_API_KEY` (an Actions secret, or the local `.env`). It is sent only in the Authorization header, never in a URL or a log line. See [decisions/0001](decisions/0001-massive-only-source.md).
+The Alpaca keys are read from `ALPACA_KEY_ID` / `ALPACA_SECRET` (Actions secrets, or the local `.env`). They are sent only as request headers, never in a URL or a log line. See [decisions/0010](decisions/0010-alpaca-data-source.md), which supersedes [0001](decisions/0001-massive-only-source.md).
 
 ## License: read this first
 

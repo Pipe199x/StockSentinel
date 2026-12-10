@@ -27,7 +27,7 @@ DIV_COLUMNS = ["ticker", "ex_date", "pay_date", "cash_amount", "split_factor", "
 
 
 def fetch_dividends(client, symbols: Iterable[str], start: str) -> Tuple[pd.DataFrame, pd.DataFrame]:
-    """(dividends, splits) from Massive for every symbol since `start`."""
+    """(dividends, splits) for every symbol since `start` (Alpaca or Massive client, same shapes)."""
     divs, splits = [], []
     for t in symbols:
         for d in client.dividends(t, start):
@@ -80,7 +80,7 @@ def load_dividends_table(path: str) -> Optional[pd.DataFrame]:
 
 
 def refresh_dividends(prices: pd.DataFrame, symbols, path: str, client=None,
-                      offline: bool = False) -> Tuple[pd.DataFrame, dict]:
+                      offline: bool = False, source: str = "alpaca") -> Tuple[pd.DataFrame, dict]:
     """Prices with dividends attached + a status dict. Refetches the whole table each run (it
     heals itself); if the API fails, or offline, reuses the last published table and says so."""
     start = str(pd.to_datetime(prices["date"]).min().date())
@@ -88,14 +88,19 @@ def refresh_dividends(prices: pd.DataFrame, symbols, path: str, client=None,
     table = None
     if not offline:
         try:
-            if client is None:
+            if client is None and source == "alpaca":
+                from etl_common.alpaca import AlpacaClient
+                client = AlpacaClient()
+            elif client is None:
                 from etl_common.massive import MassiveClient, load_api_key
                 client = MassiveClient(load_api_key())
+            if hasattr(client, "prefetch_actions"):   # Alpaca: one batched pull, then per-ticker reads
+                client.prefetch_actions(list(symbols), start)
             divs, splits = fetch_dividends(client, symbols, start)
             table = split_adjusted_cash(divs, splits)
             os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
             table.to_csv(path, index=False)
-            status["source"] = "massive"
+            status["source"] = source
         except (Exception, SystemExit) as exc:  # noqa: BLE001 - a correction, never a reason to fail the run
             # (MassiveClient raises SystemExit on 401/403, e.g. if the plan stopped serving the endpoint)
             status["error"] = f"{type(exc).__name__}: {str(exc)[:160]}"
