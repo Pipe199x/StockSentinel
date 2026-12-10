@@ -145,7 +145,7 @@ export default function Home() {
         extra={
           <>
             {loading && !data && <LoaderTwo />}
-            {broker && <LivePaper broker={broker} model={data?.paper?.equity_curve} />}
+            {broker && <LivePaper broker={broker} paper={data?.paper} />}
           </>
         }
       />

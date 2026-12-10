@@ -191,3 +191,112 @@ export function Bars({ items, format, threshold }: { items: { label: string; val
     </ul>
   );
 }
+
+/**
+ * Quote layout (Google Finance pattern): left axis labels, solid faint gridlines, a dotted
+ * reference line labeled at the right edge ("Start / $100,000"), one line with a soft fill and a
+ * dot on the last point, evenly spaced dates. Hover reports the point to the parent (no tooltip).
+ */
+const QW = 720;
+const QH = 280;
+const QP = { l: 74, r: 86, t: 12, b: 28 };
+
+export function QuoteChart({
+  points,
+  baseline,
+  format,
+  onHover,
+  label,
+  className,
+}: {
+  points: Point[];
+  baseline: { value: number; label: string };
+  format: (v: number) => string;
+  onHover?: (p: Point | null) => void;
+  label: string;
+  className?: string;
+}) {
+  const [hover, setHover] = useState<number | null>(null);
+  const svgRef = useRef<SVGSVGElement>(null);
+  const geo = useMemo(() => {
+    const vals = [...points.map((p) => p.value), baseline.value].filter(fin);
+    if (points.length < 2) return null;
+    let lo = Math.min(...vals);
+    let hi = Math.max(...vals);
+    const pad = (hi - lo || Math.abs(hi) * 0.01 || 1) * 0.12;
+    lo -= pad;
+    hi += pad;
+    const x = (i: number) => QP.l + (i / (points.length - 1)) * (QW - QP.l - QP.r);
+    const y = (v: number) => QP.t + (1 - (v - lo) / (hi - lo)) * (QH - QP.t - QP.b);
+    const d = points.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p.value).toFixed(1)}`).join("");
+    const a = `${d}L${x(points.length - 1).toFixed(1)},${QH - QP.b}L${x(0).toFixed(1)},${QH - QP.b}Z`;
+    return { lo, hi, x, y, d, a };
+  }, [points, baseline]);
+  if (!geo) return <div className="grid h-48 place-items-center text-sm text-neutral-500">The chart starts after the first full day.</div>;
+
+  const last = points[points.length - 1];
+  const up = last.value >= baseline.value;
+  const color = up ? "#34d399" : "#fb7185";
+  const n = points.length;
+  const xTicks = [...new Set(Array.from({ length: Math.min(5, n) }, (_, k) => Math.round((k * (n - 1)) / Math.max(Math.min(5, n) - 1, 1))))];
+  const onMove = (e: React.PointerEvent) => {
+    const r = svgRef.current?.getBoundingClientRect();
+    if (!r) return;
+    const xr = ((e.clientX - r.left) / r.width) * QW;
+    const i = Math.min(n - 1, Math.max(0, Math.round(((xr - QP.l) / (QW - QP.l - QP.r)) * (n - 1))));
+    setHover(i);
+    onHover?.(points[i]);
+  };
+  const by = geo.y(baseline.value);
+  return (
+    <svg
+      ref={svgRef}
+      viewBox={`0 0 ${QW} ${QH}`}
+      className={cn("h-auto w-full touch-none select-none", className)}
+      role="img"
+      aria-label={label}
+      onPointerMove={onMove}
+      onPointerLeave={() => {
+        setHover(null);
+        onHover?.(null);
+      }}
+    >
+      <defs>
+        <linearGradient id="qc-fill" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0%" stopColor={color} stopOpacity="0.22" />
+          <stop offset="100%" stopColor={color} stopOpacity="0" />
+        </linearGradient>
+      </defs>
+      {ticks(geo.lo, geo.hi).map((t, i) => (
+        <g key={`${i}-${t}`}>
+          <line x1={QP.l} x2={QW - QP.r} y1={geo.y(t)} y2={geo.y(t)} className="stroke-white/[0.08]" />
+          <text x={QP.l - 10} y={geo.y(t)} textAnchor="end" dominantBaseline="middle" className="fill-neutral-400 text-[12px]">
+            {format(t)}
+          </text>
+        </g>
+      ))}
+      {xTicks.map((i) => (
+        <text key={i} x={geo.x(i)} y={QH - 6} textAnchor={i === 0 ? "start" : i === n - 1 ? "end" : "middle"} className="fill-neutral-400 text-[12px]">
+          {shortDate(points[i].date)}
+        </text>
+      ))}
+      <line x1={QP.l} x2={QW - QP.r} y1={by} y2={by} strokeDasharray="1 5" strokeLinecap="round" strokeWidth={2} className="stroke-neutral-400" />
+      <text x={QW - QP.r + 10} y={by - 8} className="fill-neutral-300 text-[12px]">
+        {baseline.label}
+      </text>
+      <text x={QW - QP.r + 10} y={by + 10} className="fill-neutral-300 text-[12px]">
+        {format(baseline.value)}
+      </text>
+      <path d={geo.a} fill="url(#qc-fill)" />
+      <path d={geo.d} fill="none" stroke={color} strokeWidth={2} strokeLinejoin="round" />
+      {hover == null ? (
+        <circle cx={geo.x(n - 1)} cy={geo.y(last.value)} r={4.5} fill={color} />
+      ) : (
+        <g>
+          <line x1={geo.x(hover)} x2={geo.x(hover)} y1={QP.t} y2={QH - QP.b} className="stroke-neutral-500" />
+          <circle cx={geo.x(hover)} cy={geo.y(points[hover].value)} r={4.5} fill={color} />
+        </g>
+      )}
+    </svg>
+  );
+}
