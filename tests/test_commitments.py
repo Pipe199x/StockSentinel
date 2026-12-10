@@ -96,6 +96,8 @@ def test_booking_status_labels_repeats_and_stays_out_of_public_file():
     assert out["MCD"]["booked"] and out["MCD"]["held_since"] is None      # booked today, nothing else held
     assert out["NEE"]["booked"]
     assert (out["KO"]["booked"], out["KO"]["held_since"]) == (False, None)
+    assert out["NEE"]["entry_session"] == "2026-11-16"            # Fri 11-13 -> next session Mon 11-16
+    assert out["NEE"]["opg_cutoff_utc"].startswith("2026-11-16T14:28")  # 9:28 ET (winter)
     public = json.dumps(redact_signals(list(out.values())))
-    for k in ("booked", "held_since", "held_side"):
+    for k in ("booked", "held_since", "held_side", "entry_session", "opg_cutoff_utc"):
         assert k not in public
