@@ -38,6 +38,8 @@ In CI, `web.yml` runs `publish:docs` on every push to `main` that touches `web/`
 
 ## Rules
 
+- The "Live paper account" panel (`live-paper.tsx`) shows the Alpaca paper account from `broker_summary.json`; positions are paid (premium copy only).
+
 - Trade cards label picks the ledger did not book (`booked === false`): "already holding since <date>", a side reversal, or "not booked". The FAQ entry on checking picks appears only when `manifest.commitments.health` is `ok`.
 
 - Edit `web/`, never the built files in `docs/`.

@@ -250,6 +250,21 @@ export type PaperSummary = {
 export type Universe = { sectors: Record<string, string[]>; benchmark: string };
 export type Manifest = { stocks?: { last_updated_utc: string; as_of: string }; news?: { last_updated_utc: string }; commitments?: { health: "ok" | "degraded" | "off"; commits?: number } };
 
+/** Alpaca paper account mirroring the ledger (decision 0011). Public copy has no positions. */
+export type BrokerSummary = {
+  as_of: string;
+  mode: "live" | "dry_run";
+  equity: number;
+  cash: number;
+  start_equity: number;
+  total_return: number;
+  tracking_since: string;
+  equity_curve: { date: string; equity: number }[];
+  n_orders_today?: number;
+  n_positions?: number;
+  positions?: { symbol: string; qty: number; side?: string; avg_entry_price: number; market_value: number; unrealized_pl: number }[];
+};
+
 export type Dashboard = {
   /** true when the premium files were refused: tickers, levels and odds below are placeholders. */
   locked: boolean;
@@ -262,6 +277,7 @@ export type Dashboard = {
   risk: RiskReport | null;
   universe: Universe | null;
   manifest: Manifest | null;
+  broker: BrokerSummary | null;
 };
 
 /** Public signals_latest.json (stocks_etl/publish_json.redact_signals): no ticker, level, odds or size. */
@@ -322,6 +338,7 @@ export function useDashboard() {
       getJSON<Universe>("universe.json"),
       getJSON<Manifest>("manifest.json"),
     ]);
+    const broker = (await getJSON<BrokerSummary>("premium/broker_summary.json")) ?? (await getJSON<BrokerSummary>("broker_summary.json"));
     const locked = !Array.isArray(fullSignals);
     let signals: Signal[] = fullSignals ?? [];
     let paper = fullPaper;
@@ -332,7 +349,7 @@ export function useDashboard() {
       if (!pub) setError("Could not load today's picks.");
       else setError(null);
     } else setError(null);
-    setData({ locked, signals, report, prices, news, deep: locked ? null : deep, paper, risk: locked ? null : risk, universe, manifest });
+    setData({ locked, signals, report, prices, news, deep: locked ? null : deep, paper, risk: locked ? null : risk, universe, manifest, broker });
     setLoading(false);
   }, []);
 

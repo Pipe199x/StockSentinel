@@ -23,7 +23,7 @@ So:
 | `output_dir`, `csv_compression` | Local outputs in `data/` |
 | `universe` | Tickers by sector. **Single source of truth**: published as `universe.json` and read by the dashboard and `news_etl` |
 | `deep:` | Weekly deep models (see [deep-models.md](deep-models.md)) |
-| `report:` | Measurement layer: Monte Carlo limits, stability seeds, Gate 1 α and power, red-flag thresholds, `commitments.enabled` (commit-reveal log, decision 0009; off by default, not a trial) |
+| `report:` | Measurement layer: Monte Carlo limits, stability seeds, Gate 1 α and power, red-flag thresholds, `commitments.enabled` (commit-reveal log, decision 0009) and `broker.enabled` (Alpaca paper account, decision 0011); both off in code by default, not trials |
 | `publish:` | `docs_dir` and `price_window_days` |
 
 ## `quant:` keys (live values)
