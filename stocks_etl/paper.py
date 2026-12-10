@@ -265,8 +265,19 @@ def booking_status(ledger: pd.DataFrame, records: list) -> list:
             since = str(h["entry_date"])[:10] if h["status"] == "open" and isinstance(h.get("entry_date"), str) \
                 else str(h["signal_date"])[:10]
         out.append({**rec, "booked": key in keys, "held_since": since,
-                    "held_side": int(h["side"]) if h is not None else None})
+                    "held_side": int(h["side"]) if h is not None else None, **_entry_window(key[1])})
     return out
+
+
+def _entry_window(as_of: str, cal: str = "NYSE") -> dict:
+    """Copy plan dates for a pick: the session it enters at and the market-on-open cutoff (9:28 ET)."""
+    try:
+        nxt = next_session(as_of, cal)
+        opening = session_open_utc(nxt, cal) if nxt is not None else None
+    except Exception:  # noqa: BLE001 - labels only; never block publishing
+        return {"entry_session": None, "opg_cutoff_utc": None}
+    return {"entry_session": str(nxt.date()) if nxt is not None else None,
+            "opg_cutoff_utc": (opening - pd.Timedelta(minutes=2)).isoformat() if opening is not None else None}
 
 
 def equity_curve(ledger: pd.DataFrame, prices: pd.DataFrame) -> pd.DataFrame:

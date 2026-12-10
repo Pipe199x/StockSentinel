@@ -19,6 +19,7 @@ import { FAQ, type Question } from "@/components/saas-landing-page/faq";
 import { CTA } from "@/components/saas-landing-page/cta";
 import { Footer } from "@/components/saas-landing-page/footer";
 import { TradeCards } from "@/components/dashboard/trade-cards";
+import { HeadlineStrip } from "@/components/dashboard/headlines";
 import { LivePaper } from "@/components/dashboard/live-paper";
 import { money } from "@/components/dashboard/story";
 import { useDashboard } from "@/lib/data";
@@ -36,7 +37,7 @@ const NOTE = "Paper account: simulated money, real market prices. Not advice.";
 const STEPS = [
   { n: "1", title: "It reads the market", text: "Every market day it reads prices, news and the mood of the whole market." },
   { n: "2", title: "It picks a few trades", text: "Each pick comes with a target, a stop and an exit date. Some days there are none." },
-  { n: "3", title: "The live account follows", text: "Every new pick is placed in the live account before the next open, and closed at its target, stop or exit date." },
+  { n: "3", title: "You follow, or just watch", text: "Each pick tells you exactly what to place in your own broker. The live account places the same orders every night." },
 ];
 
 const iconBtn =
@@ -99,6 +100,10 @@ export default function Home() {
       answer: `A paper account at a real brokerage (simulated money, real market prices). It started with ${start} and places every new pick before the next open, then closes it at its target, its stop or its exit date. It updates every night, wins and losses included.`,
     },
     {
+      question: "How do I follow a pick?",
+      answer: "Unlock, open today's pick and copy its plan into your own broker: buy (or sell short) at the next open, set the target and the stop, and close it on the exit date if neither was hit. That is exactly what the live account does.",
+    },
+    {
       question: "What do I get if I unlock?",
       answer: "Today's picks in full: the stock, long or short, the size, the target, the stop and the exit date, plus which stocks the live account holds right now.",
     },
@@ -140,7 +145,7 @@ export default function Home() {
         extra={
           <>
             {loading && !data && <LoaderTwo />}
-            {broker && <LivePaper broker={broker} />}
+            {broker && <LivePaper broker={broker} model={data?.paper?.equity_curve} />}
           </>
         }
       />
@@ -162,7 +167,14 @@ export default function Home() {
             </Reveal>
           </Section>
 
-          <Section id="how">
+          <Section id="news">
+            <SectionHeader title="What it is reading" description="The latest headlines behind today's decisions. The dot shows the tone of each one." />
+            <div className="mt-10">
+              <HeadlineStrip news={data.news} />
+            </div>
+          </Section>
+
+          <Section id="how" tone="tinted">
             <Reveal>
               <SectionHeader title="How it works" description="Three steps, every market day." />
               <ol className="mt-10 grid gap-4 md:grid-cols-3">

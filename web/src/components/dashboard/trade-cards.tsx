@@ -103,6 +103,12 @@ function TradeCard({ s, id, onOpen, fresh }: { s: Signal; id: string; onOpen: ()
           </div>
         ))}
       </dl>
+      {!locked && s.booked !== false && s.entry_session && (
+        <p className="rounded-lg bg-cyan-500/10 px-2.5 py-1.5 text-xs text-cyan-900 dark:text-cyan-100">
+          <span className="font-semibold">To follow: </span>
+          {long ? "Buy" : "Sell short"} at the open on {shortDate(s.entry_session)} (order before 9:28 ET) · target {num(s.tp)} · stop {num(s.sl)} · close by {shortDate(s.t_max_date)}
+        </p>
+      )}
       {!locked && s.booked === false && (
         <p className="rounded-lg bg-amber-500/10 px-2.5 py-1.5 text-xs text-amber-800 dark:text-amber-200">{repeatLabel(s)}</p>
       )}

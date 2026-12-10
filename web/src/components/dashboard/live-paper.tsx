@@ -1,60 +1,64 @@
 "use client";
 
 /**
- * The live paper account that follows every pick (decision 0011), shown in the hero. Everyone sees
- * its equity, return and curve; which stocks it holds is paid content. The broker is not named.
+ * The live account that follows every pick (decision 0011), in the hero. Built on Aceternity's
+ * CardSpotlight and TextGenerateEffect; the broker is not named. Until the live account has a few
+ * days of history, the chart shows the model portfolio followed in real time since Nov 11.
  */
+import { CardSpotlight } from "@/components/ui/card-spotlight";
+import { TextGenerateEffect } from "@/components/ui/text-generate-effect";
 import { LineChart } from "@/components/charts/line-chart";
-import { longDate, num, pct } from "@/lib/format";
+import { longDate, num, pct, shortDate } from "@/lib/format";
 import type { BrokerSummary } from "@/lib/data";
 import { compactMoney, money } from "./story";
 import { Locked, usePaywall } from "./paywall";
 
-export function LivePaper({ broker }: { broker: BrokerSummary }) {
+const LIVE_CURVE_MIN = 5;
+
+export function LivePaper({ broker, model }: { broker: BrokerSummary; model?: { date: string; equity: number }[] }) {
   const { locked } = usePaywall();
   const ret = broker.total_return ?? 0;
-  const tone = ret > 0 ? "text-emerald-600 dark:text-emerald-400" : ret < 0 ? "text-rose-600 dark:text-rose-400" : "text-(--folio-muted)";
-  const curve = (broker.equity_curve ?? []).map((p) => ({ date: p.date, value: p.equity }));
+  const live = (broker.equity_curve ?? []).map((p) => ({ date: p.date, value: p.equity }));
+  const useLive = live.length >= LIVE_CURVE_MIN || !model?.length;
+  const points = useLive ? live : (model ?? []).map((p) => ({ date: p.date, value: broker.start_equity * p.equity }));
   const positions = broker.positions ?? [];
   const open = broker.n_positions ?? positions.length;
   return (
-    <div className="mt-4 w-full max-w-xl rounded-2xl border border-black/10 bg-white/70 p-5 text-left shadow-sm backdrop-blur dark:border-white/10 dark:bg-white/[0.04]">
-      <div className="flex items-center justify-between gap-3">
-        <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.16em] text-(--folio-muted) uppercase">
-          <span className="relative flex size-2">
-            <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-60" />
-            <span className="relative inline-flex size-2 rounded-full bg-emerald-500" />
+    <CardSpotlight className="dark mt-6 w-full max-w-2xl rounded-3xl p-6 text-left sm:p-8">
+      <div className="relative z-20">
+        <p className="text-xs font-medium tracking-[0.2em] text-neutral-400 uppercase">Live account · updated {longDate(broker.as_of)}</p>
+        <div className="flex flex-wrap items-end gap-x-4">
+          <TextGenerateEffect words={money(broker.equity)} className="text-5xl sm:text-6xl [&_div]:text-5xl sm:[&_div]:text-6xl" />
+          <span className={`pb-1 text-xl font-semibold tabular-nums ${ret > 0 ? "text-emerald-400" : ret < 0 ? "text-rose-400" : "text-neutral-400"}`}>
+            {ret >= 0 ? "+" : ""}
+            {pct(ret)}
           </span>
-          Live account
-        </span>
-        <span className="text-xs text-(--folio-muted)">Updated {longDate(broker.as_of)}</span>
+        </div>
+        <p className="mt-2 text-sm text-neutral-400">
+          Started with {money(broker.start_equity)} on {shortDate(broker.tracking_since)} · {num(open, 0)} open {open === 1 ? "trade" : "trades"}
+        </p>
+        {points.length > 1 && (
+          <div className="mt-6">
+            <p className="mb-2 text-xs text-neutral-500">{useLive ? "Live account value" : `Model portfolio, followed live since ${shortDate(model![0].date)}`}</p>
+            <LineChart label={useLive ? "Live account value" : "Model portfolio value"} points={points} format={compactMoney} area />
+          </div>
+        )}
+        {positions.length > 0 && (
+          <ul className="mt-6 divide-y divide-white/10 text-sm text-neutral-200">
+            {positions.map((p, i) => (
+              <li key={`${p.symbol}-${i}`} className="flex items-center justify-between py-2">
+                <span className="font-semibold">
+                  <Locked>{locked ? "XXXX" : p.symbol}</Locked>
+                </span>
+                <span className={p.unrealized_pl >= 0 ? "text-emerald-400 tabular-nums" : "text-rose-400 tabular-nums"}>
+                  <Locked>{locked ? "$000" : `${p.unrealized_pl >= 0 ? "+" : "-"}${money(p.unrealized_pl)}`}</Locked>
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+        <p className="mt-6 text-xs text-neutral-500">Simulated money, real market prices. Not advice.</p>
       </div>
-      <div className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <span className="text-4xl font-semibold tracking-tight tabular-nums sm:text-5xl">{money(broker.equity)}</span>
-        <span className={`text-lg font-medium tabular-nums ${tone}`}>
-          {ret >= 0 ? "+" : ""}
-          {pct(ret)}
-        </span>
-      </div>
-      <p className="mt-1 text-sm text-(--folio-muted)">
-        Started with {money(broker.start_equity)} on {longDate(broker.tracking_since)} · {num(open, 0)} open {open === 1 ? "trade" : "trades"}
-      </p>
-      {curve.length > 1 && <LineChart label="Live account value" points={curve} format={compactMoney} area className="mt-4" />}
-      {positions.length > 0 && (
-        <ul className="mt-4 divide-y divide-black/5 text-sm dark:divide-white/10">
-          {positions.map((p, i) => (
-            <li key={`${p.symbol}-${i}`} className="flex items-center justify-between py-1.5">
-              <span className="font-semibold">
-                <Locked>{locked ? "XXXX" : p.symbol}</Locked>
-              </span>
-              <span className={p.unrealized_pl >= 0 ? "text-emerald-600 tabular-nums dark:text-emerald-400" : "text-rose-600 tabular-nums dark:text-rose-400"}>
-                <Locked>{locked ? "$000" : `${p.unrealized_pl >= 0 ? "+" : "-"}${money(p.unrealized_pl)}`}</Locked>
-              </span>
-            </li>
-          ))}
-        </ul>
-      )}
-      <p className="mt-4 text-xs text-(--folio-muted)">Paper account at a real brokerage: simulated money, real market prices. Not advice.</p>
-    </div>
+    </CardSpotlight>
   );
 }

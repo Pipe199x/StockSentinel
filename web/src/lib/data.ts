@@ -30,6 +30,9 @@ export type Signal = {
   booked?: boolean;
   held_since?: string | null;
   held_side?: -1 | 1 | null;
+  /** Premium only: the session the pick enters at and the market-on-open cutoff (copy plan). */
+  entry_session?: string | null;
+  opg_cutoff_utc?: string | null;
   sigma_garch?: number | null;
   garch_persistence?: number | null;
   garch_nu?: number | null;
