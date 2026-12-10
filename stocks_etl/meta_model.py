@@ -16,7 +16,7 @@ from xgboost import XGBClassifier
 
 from stocks_etl.features import MODEL_FEATURES
 from stocks_etl.labeling import triple_barrier, triple_barrier_live, triple_barrier_ohlc
-from stocks_etl.primary import STRATEGY_NAMES, primary_side
+from stocks_etl.primary import STRATEGY_NAMES, in_stress, primary_side
 from stocks_etl.regime import REGIME_NAMES
 from stocks_etl.risk import (
     cornish_fisher_var, es_cap, expected_max_losing_streak, kelly_fraction, max_losing_streak,
@@ -197,13 +197,15 @@ KELLY_FRACTION_MAX = 0.5   # never full Kelly (advisor, 16 Oct video): a hard gu
 
 
 def position_size(p: float, sigma: float, nu: float, t_max: float, cfg: dict,
-                  payoff: Optional[float] = None) -> Tuple[float, str]:
+                  payoff: Optional[float] = None, stress: bool = False) -> Tuple[float, str]:
     """½ Kelly × objetivo de volatilidad, recortado para que el Expected Shortfall (1%) de la
     operación no cueste más de `max_es_loss` del capital. Devuelve (tamaño, límite activo).
     payoff: b de Kelly (por defecto k_tp / k_sl)."""
     b = float(payoff) if payoff is not None else _payoff_cfg(cfg)
     frac = min(float(cfg.get("kelly_fraction", 0.5)), KELLY_FRACTION_MAX)
     size = kelly_fraction(p, b, frac) * vol_target_scale(sigma, float(cfg.get("target_vol", 0.20)))
+    if stress:   # only reachable with stress_gate: false (opt-in); 1.0 keeps the size unchanged
+        size *= float(cfg.get("stress_size", 1.0))
     max_loss = cfg.get("max_es_loss")
     if max_loss and size > 0:
         cap = es_cap(sigma, nu, t_max, float(max_loss))
@@ -263,7 +265,8 @@ def sequential_trades(ev: pd.DataFrame, prob: np.ndarray, cfg: dict, use_meta: b
             if use_meta:
                 if not np.isfinite(r.prob) or kelly_fraction(r.prob, r.kelly_b, 1.0) <= 0:
                     continue
-                size, _ = position_size(r.prob, r.sigma_garch, r.garch_nu, r.t_max, cfg, payoff=r.kelly_b)
+                size, _ = position_size(r.prob, r.sigma_garch, r.garch_nu, r.t_max, cfg, payoff=r.kelly_b,
+                                        stress=in_stress(r, cfg))
                 if size <= 0:
                     continue
             else:
@@ -469,7 +472,7 @@ def make_signals(feats: pd.DataFrame, meta: Dict[str, Dict], cfg: dict, cal_name
             p, b = float(pp[0]), float(bb[0])
             nu = getattr(r, "garch_nu", np.nan)
             size, limit = position_size(p, r.sigma_garch, nu if pd.notna(nu) else meta[r.ticker]["garch"]["nu"],
-                                        r.t_max, cfg, payoff=b)
+                                        r.t_max, cfg, payoff=b, stress=in_stress(r, cfg))
         regime = int(r.regime) if pd.notna(r.regime) else None
         row = {
             "ticker": r.ticker,

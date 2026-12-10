@@ -30,7 +30,7 @@ import yaml
 from stocks_etl.meta_model import (_nth_trading_day, build_events, make_signals, position_size,
                                    sequential_trades, train_meta)
 from stocks_etl.paper import COLUMNS, run_day, summarize
-from stocks_etl.primary import primary_side
+from stocks_etl.primary import in_stress, primary_side
 from stocks_etl.validation import sharpe
 
 OUT = Path("research/replay/out")
@@ -121,7 +121,7 @@ def build_signals(cand: pd.DataFrame, prob: np.ndarray, cfg: dict, cal: str, pay
         if not np.isfinite(p):
             continue
         nu = r.garch_nu if np.isfinite(r.garch_nu) else 5.0
-        size, limit = position_size(p, r.sigma_garch, nu, r.t_max, cfg, payoff=float(b))
+        size, limit = position_size(p, r.sigma_garch, nu, r.t_max, cfg, payoff=float(b), stress=in_stress(r, cfg))
         if size <= 0:
             continue
         close = float(r.close)

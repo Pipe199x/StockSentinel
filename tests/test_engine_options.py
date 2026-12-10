@@ -88,3 +88,20 @@ def test_news_nan_mode_marks_unknown_as_missing_not_zero():
     assert nan.loc[1, "news_count_5d"] == 0.0 and np.isnan(nan.loc[1, "news_sent_5d"])      # covered, quiet window
     stale = news_features(feats, scored, missing="nan", fresh_through="2026-01-12T12:00Z")
     assert np.isnan(stale.loc[1, "news_count_5d"])                                           # not fetched to the cutoff
+
+
+def test_stress_gate_default_blocks_stress_and_opt_out_trades_it():
+    """Stress-filter review (2026-12-10): the default keeps the live rule; stress_gate false opts in."""
+    f = _f(mkt_regime=[2, 2, 0])
+    live = primary_side(f, {"strategies": ["momentum"]})
+    opened = primary_side(f, {"strategies": ["momentum"], "stress_gate": False})
+    assert list(live["strategy"][:2]) == [0, 0]                      # default: no candidates in stress
+    assert list(opened["strategy"][:2]) == list(primary_side(_f(), {"strategies": ["momentum"]})["strategy"][:2])
+
+
+def test_stress_size_scales_only_stress_trades():
+    from stocks_etl.meta_model import position_size
+    cfg = {"stress_size": 0.5}
+    base, _ = position_size(0.6, 0.015, 6.0, 20, cfg)
+    half, _ = position_size(0.6, 0.015, 6.0, 20, cfg, stress=True)
+    assert abs(half - 0.5 * base) < 1e-12 and position_size(0.6, 0.015, 6.0, 20, {}, stress=True)[0] == base

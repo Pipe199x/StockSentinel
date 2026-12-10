@@ -64,3 +64,7 @@ These are grouped into the pre-declared packages C1-C3; see [portfolio.md](portf
 2. Keep it out of `config.yaml` until it is approved as a trial.
 3. Add a test showing that the default changes no trade (in the style of `tests/test_engine_options.py` and `tests/test_reporting_invariance.py`).
 4. If it is purely reporting, put it under `report:`, not `quant:`.
+
+### Research options (absent in the live config)
+
+- `stress_gate` (default `true`): `false` lets stress days produce candidates. `stress_size` (default `1.0`) scales the size of trades opened in stress. Setting either under `quant:` is a trial. Evaluated in `research/replay/stress_variants.py` (2026-12-10).

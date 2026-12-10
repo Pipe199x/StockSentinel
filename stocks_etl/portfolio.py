@@ -237,6 +237,7 @@ def admit_day(cands: pd.DataFrame, book: List[Pos], di: int, ctx: Ctx, rules: Ru
     """Decide today's candidates (columns: ticker, side, p, b, sigma, nu, t_max[, p_stress_10]).
     Appends admitted positions to `book`; returns one decision per candidate."""
     from stocks_etl.meta_model import position_size   # local import: meta_model imports this module
+    from stocks_etl.primary import in_stress
 
     out: List[Dict] = []
     if cands is None or len(cands) == 0:
@@ -256,7 +257,8 @@ def admit_day(cands: pd.DataFrame, book: List[Pos], di: int, ctx: Ctx, rules: Ru
         elif brk["paused"]:
             dec["admission"] = "breaker"
         else:
-            size, limit = position_size(float(r.p), float(r.sigma), float(r.nu), float(r.t_max), cfg, payoff=float(r.b))
+            size, limit = position_size(float(r.p), float(r.sigma), float(r.nu), float(r.t_max), cfg, payoff=float(r.b),
+                                        stress=in_stress(r, cfg))
             dec["size_raw"] = size
             binding = limit
             if size <= 0:
@@ -326,6 +328,8 @@ def simulate(ev: pd.DataFrame, prob: np.ndarray, payoff: np.ndarray, cfg: dict, 
                               "nu": (day_events["garch_nu"].to_numpy(float) if "garch_nu" in day_events
                                      else np.full(len(day_events), np.nan)),
                               "t_max": day_events["t_max"].to_numpy(float),
+                              "mkt_regime": (day_events["mkt_regime"].to_numpy(float) if "mkt_regime" in day_events
+                                             else np.full(len(day_events), np.nan)),
                               "p_stress_10": (day_events["mkt_p_stress_10"].to_numpy(float)
                                               if "mkt_p_stress_10" in day_events else np.full(len(day_events), np.nan)),
                               "_row": day_events.index.to_numpy()})
@@ -382,6 +386,8 @@ def admit_live(signals: pd.DataFrame, ledger: pd.DataFrame, ctx: Ctx, cfg: dict,
                           "sigma": live["sigma_garch"].to_numpy(float),
                           "nu": live["garch_nu"].to_numpy(float),
                           "t_max": live["t_max_days"].to_numpy(float),
+                          "mkt_regime": (np.where(live["market_regime"] == "stress", 2.0, 0.0) if "market_regime" in live
+                                         else np.full(len(live), np.nan)),
                           "p_stress_10": (live["market_p_stress_10"].to_numpy(float)
                                           if "market_p_stress_10" in live else np.full(len(live), np.nan))})
     decisions = {d["ticker"]: d for d in admit_day(cands, book, di, ctx, rules, cfg, prior_wins, path, last_sl)}
