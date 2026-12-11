@@ -1,7 +1,55 @@
 {
-  "as_of": "2026-12-11T00:51:19.771102+00:00",
+  "as_of": "2026-12-11T05:51:25.732847+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-142041418",
+      "published_at": "2026-12-11T01:01:41Z",
+      "source": "fiscal.ai",
+      "title": "CEO Jensen Huang Testifies Before House Intelligence Committee",
+      "summary": "NVIDIA CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door meeting regarding the company's operations and regulatory environment.",
+      "url": "https://www.moomoo.com/news/post/1007285737/nvidia-ceo-jensen-huang-scheduled-to-testify-before-house-intelligence",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9085
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-142041414",
+      "published_at": "2026-12-11T01:01:35Z",
+      "source": "fiscal.ai",
+      "title": "Study Reports Increase in Microsoft 365 to Google Mail Switches During November Outage",
+      "summary": "A study by MailGlo indicates that switches from Microsoft 365 to Google mail services peaked at 2.5 times the typical weekday average during the November 2026 Exchange Online outage.",
+      "url": "https://www.abnewswire.com/pressreleases/switches-from-microsoft-365-to-google-hit-nearly-25-times-a-typical-weekday-on-the-final-day-of-the-exchange-online-outage_854408.html",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7604
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-142040505",
       "published_at": "2026-12-11T00:01:48Z",
