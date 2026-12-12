@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "started": "2026-11-11",
   "config_hash": "96cc134804aa",
   "counts": {
     "pending": 0,
-    "open": 3,
-    "closed": 5,
+    "open": 2,
+    "closed": 6,
     "missed": 0
   },
   "current_closed": 0,
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.006811096744928191,
+  "total_return": -0.006810686046833325,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -93,6 +93,10 @@
     {
       "date": "2026-12-10",
       "equity": 0.9931889032550718
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 0.9931893139531667
     }
   ],
   "recent_closed": [
@@ -135,8 +139,8 @@
       "exit_date": "2026-12-10",
       "exit_price": 345.15,
       "exit_reason": "time",
-      "ret_gross": -0.02793817309148472,
-      "ret_net": -0.02893817309148472,
+      "ret_gross": -0.0279381730914847,
+      "ret_net": -0.0289381730914847,
       "published_utc": null,
       "config_hash": "f71882e35e28",
       "strategy_label": "V4",
@@ -181,8 +185,8 @@
       "exit_date": "2026-12-10",
       "exit_price": 283.32,
       "exit_reason": "time",
-      "ret_gross": 0.022815884476534265,
-      "ret_net": 0.021815884476534264,
+      "ret_gross": 0.0228158844765342,
+      "ret_net": 0.0218158844765342,
       "published_utc": null,
       "config_hash": "f71882e35e28",
       "strategy_label": "V4",
@@ -204,12 +208,35 @@
       "exit_date": "2026-12-10",
       "exit_price": 82.43,
       "exit_reason": "time",
-      "ret_gross": -0.05176579189437602,
-      "ret_net": -0.052765791894376024,
+      "ret_gross": -0.051765791894376,
+      "ret_net": -0.052765791894376,
       "published_utc": null,
       "config_hash": "f71882e35e28",
       "strategy_label": "V4",
       "div_cash": 0.0
+    },
+    {
+      "ticker": "TLT",
+      "signal_date": "2026-11-12",
+      "side": -1,
+      "size": 0.001,
+      "p_success": 0.5009915828704834,
+      "tp": 75.84715999853076,
+      "sl": 83.59284000146924,
+      "exit_by": "2026-12-11",
+      "status": "closed",
+      "entry_date": "2026-11-13",
+      "entry_price": 79.3,
+      "last_checked": "2026-12-11",
+      "exit_date": "2026-12-11",
+      "exit_price": 81.78,
+      "exit_reason": "time",
+      "ret_gross": -0.03537557377049194,
+      "ret_net": -0.03637557377049194,
+      "published_utc": null,
+      "config_hash": "c3f2b4fc9bfd",
+      "strategy_label": "V4+news",
+      "div_cash": 0.325283
     }
   ],
   "by_config": [
@@ -227,11 +254,11 @@
       "config_hash": "c3f2b4fc9bfd",
       "strategy_label": "V4+news",
       "first_signal": "2026-11-12",
-      "closed": 0,
-      "open": 3,
+      "closed": 1,
+      "open": 2,
       "missed": 0,
-      "expected_value": null,
-      "win_rate": null
+      "expected_value": -0.03637557377049194,
+      "win_rate": 0.0
     }
   ],
   "config_switches": [
@@ -250,13 +277,13 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.027281535247333864,
-    "backtest_expected_value": 0.0030744353109898592,
+    "backtest_sr_per_trade": 0.02013612847344116,
+    "backtest_expected_value": 0.004127095256827942,
     "backtest_cpcv_range": [
-      0.008268594711676253,
-      0.08208010264959682
+      -0.02016308705544816,
+      0.06770043252020624
     ],
-    "backtest_cpcv_median": 0.021806751897272096,
+    "backtest_cpcv_median": 0.0491545414366265,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
@@ -268,17 +295,17 @@
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.5041577262676408,
-    "p_backtest": 0.5324427480916031,
-    "trades_required": 2450,
+    "p_breakeven": 0.4902418267685414,
+    "p_backtest": 0.5286259541984732,
+    "trades_required": 1331,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 36.5162213740458,
+    "years_to_go": 19.837996183206105,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.0030744353109898592,
+    "backtest_ev": 0.004127095256827942,
     "points": [],
     "status": "collecting"
   },
@@ -291,11 +318,7 @@
     {
       "side": -1,
       "status": "open"
-    },
-    {
-      "side": -1,
-      "status": "open"
     }
   ],
-  "invested": 0.040400000000000005
+  "invested": 0.039400000000000004
 }
