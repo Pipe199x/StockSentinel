@@ -1,7 +1,151 @@
 {
-  "as_of": "2026-12-12T05:51:57.906121+00:00",
+  "as_of": "2026-12-13T04:22:45.556863+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-143280063",
+      "published_at": "2026-12-13T02:02:14Z",
+      "source": "fiscal.ai",
+      "title": "Pfizer Announces Positive Phase 3 Results for ELREXFIO in Multiple Myeloma",
+      "summary": "Pfizer reported detailed progression-free survival and response rate data from the Phase 3 MagnetisMM-5 study, showing ELREXFIO reduced the risk of disease progression or death by 44% compared to standard-of-care treatment.",
+      "url": "https://www.businesswire.com/newsroom",
+      "image_url": null,
+      "raw_tickers": [
+        "PFE"
+      ],
+      "all_tickers": [
+        "PFE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PFE"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9484
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143279997",
+      "published_at": "2026-12-13T02:01:45Z",
+      "source": "fiscal.ai",
+      "title": "Johnson & Johnson Announces Long-Term Results from Phase 3 PERSEUS Study",
+      "summary": "Johnson & Johnson reported long-term results from the Phase 3 PERSEUS study, demonstrating the efficacy of a DARZALEX FASPRO-based regimen in transplant-eligible patients with newly diagnosed multiple myeloma.",
+      "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-deep-durable-responses-with-darzalex-faspro-daratumumab-and-hyaluronidase-fihj-based-quadruplet-regimen-in-newly-diagnosed-multiple-myeloma-after-nearly-seven-years-of-follow-up-302966041.html",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9226
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143279996",
+      "published_at": "2026-12-13T02:01:45Z",
+      "source": "fiscal.ai",
+      "title": "Johnson & Johnson Announces Positive Phase 3 Results for Multiple Myeloma Combination Therapy",
+      "summary": "Johnson & Johnson reported significant improvements in progression-free and overall survival in the Phase 3 MonumenTAL-6 study evaluating talquetamab in combination with teclistamab or pomalidomide for relapsed or refractory multiple myeloma.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/12/3420299/0/en/johnson-johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-talvey-talquetamab-plus-teclistamab-versus-standard-of-care.html",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9476
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143279995",
+      "published_at": "2026-12-13T02:01:45Z",
+      "source": "fiscal.ai",
+      "title": "Johnson & Johnson Reports Positive Phase 2 Results for Investigational Trispecific Antibody Ramantamig",
+      "summary": "Johnson & Johnson announced promising results from the Phase 2 MajesTEC-5 study, where the investigational trispecific antibody ramantamig, combined with daratumumab and lenalidomide, achieved a 100% overall response rate in transplant-eligible newly diagnosed multiple myeloma patients.",
+      "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-100-overall-response-rate-with-investigational-trispecific-antibody-ramantamig-in-combination-with-daratumumab-and-lenalidomide-in-newly-diagnosed-multiple-myeloma-302966037.html",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9515
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143279983",
+      "published_at": "2026-12-13T02:01:33Z",
+      "source": "fiscal.ai",
+      "title": "Philippines Confirms Procurement of Boeing CH-47 Chinook Helicopters",
+      "summary": "The Philippine Department of National Defense confirmed that training and logistics support are included in the acquisition of six Boeing CH-47 Chinook helicopters.",
+      "url": "https://www.pna.gov.ph/article/chinook-acquisition-program-includes-training-logistics-support-dnd-chief",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.521
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143279981",
+      "published_at": "2026-12-13T02:01:24Z",
+      "source": "fiscal.ai",
+      "title": "Apple Reportedly Planning Four High-End iPhone 20 Models with Varied Screen Designs",
+      "summary": "Apple is reportedly developing four high-end iPhone 20 models for a 2027 release, featuring a mix of flat and quad-curved screen designs.",
+      "url": "https://beritawire.com/apple-dikabarkan-siapkan-empat-model-pro-untuk-iphone-20/",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8994
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-142882505",
       "published_at": "2026-12-11T22:32:20Z",
@@ -11017,424 +11161,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.7732
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "4d6d214dea759353d50d258a1f49a45d2259b3ce79f57cd8189454d781765260",
-      "published_at": "2026-11-28T23:47:02Z",
-      "source": "The Motley Fool",
-      "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
-      "summary": "Nvidia stock fell approximately 26% in November 2026, marking its worst month since April 2022. Historical analysis of Nvidia's nine worst months since going public shows the stock gained in the year following seven of these downturns, with a median one-year gain around 50%. However, the stock typically dropped further before recovering. The key difference this time is valuation: at 16x trailing earnings and 9x forward earnings, the stock is significantly cheaper than April 2022's 48x multiple, though risks remain if AI spending cools.",
-      "url": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F996ff0ef889a44793c43b5f00f3287d8fc801d7e-2000x1200.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.4598
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7ca1f320c718b1f1a51b8d5c701237f0f3a8867e93150df2ef22e544e340aea6",
-      "published_at": "2026-11-28T20:40:02Z",
-      "source": "The Motley Fool",
-      "title": "Amazon Has Never Paid a Dividend. That's Exactly Why I'd Own It for the Next Decade.",
-      "summary": "Amazon's decision to forgo dividends and reinvest cash into AI infrastructure positions it well for long-term growth. While the company faces risks from massive capital expenditures ($220B+ expected in 2026, potentially $395B in 2027), the booming cloud AI market presents significant opportunities. Amazon's 541% stock return over the past decade outpaces the S&P 500's 228%, supporting the reinvestment strategy over dividend payments.",
-      "url": "https://www.fool.com/investing/2026/11/28/amazon-has-never-paid-a-dividend-thats-exactly-why-id-own-it-for-the-next-decade/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F160d43dfd7350cd39035020acd24f5be2e3e1199-1290x860.png&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "JPM",
-        "MSFT",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "AMZN",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "META",
-        "METAM",
-        "MSFT",
-        "NVDA",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "JPM",
-        "MSFT",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9407
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "adae1078166b9b58b92850c21a21313475127bba973609616bf2b7f24f841b4f",
-      "published_at": "2026-11-28T20:26:22Z",
-      "source": "The Motley Fool",
-      "title": "Pinterest Buyout Rumors Heat Up: There are 7 Realistic Suitors",
-      "summary": "Pinterest stock jumped 20% following an executive compensation filing that strengthened severance protections in case of acquisition, sparking buyout speculation. At roughly $12 billion valuation, the company is now a quarter of its 2021 asking price. Seven potential acquirers are analyzed based on affordability, strategic fit, and regulatory hurdles: Microsoft, Amazon, Elliott Investment Management (take-private), OpenAI, Alphabet, PayPal, and Meta Platforms. However, no actual bid has been reported, and founders controlling two-thirds of voting power would need to approve any deal.",
-      "url": "https://www.fool.com/investing/2026/11/28/pinterest-buyout-rumors-heat-up-there-are-7-realistic-suitors/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F14e37ad8ec43526ab1439f2c1d64dd880cd6f7d7-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "META",
-        "METAM",
-        "MSFT",
-        "PINS",
-        "PYPL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8285
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "617cb84e7b3f6abecf1a3023ec79fbf0de6c284e5931204a35da3976721147aa",
-      "published_at": "2026-11-28T20:19:02Z",
-      "source": "The Motley Fool",
-      "title": "VOO and VGT Cost Almost the Same. They Behave Very Differently.",
-      "summary": "Vanguard's S&P 500 ETF (VOO) and Information Technology ETF (VGT) charge nearly identical fees but deliver vastly different results. Over 10 years, VGT returned 22.4% annually versus VOO's 14.5%, turning $10,000 into $75,300 versus $38,700 respectively. However, VGT's heavy concentration in tech giants (47% in Apple, Nvidia, and Microsoft) makes it 40% more volatile than the market, currently down 19.5% from its 52-week high compared to VOO's 6.7% decline. VOO serves as a stable core holding while VGT functions as a higher-risk, tech-focused satellite position.",
-      "url": "https://www.fool.com/investing/2026/11/28/voo-and-vgt-cost-almost-the-same-they-behave-very-differently/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff28cb82de724506c57f1dc4e84f76ec3fdfb7f6a-1620x1080.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL",
-        "MSFT",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "MSFT",
-        "NVDA",
-        "VGT",
-        "VOO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL",
-        "MSFT",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9704
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "c9f25a0bc2e8e7f88c1977177a51eda2084c91ced513400e49d3eb84394e7ef5",
-      "published_at": "2026-11-28T18:40:02Z",
-      "source": "The Motley Fool",
-      "title": "Airbnb vs. Chewy: Which Consumer Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Airbnb and Chewy as investment options for 2027. Airbnb demonstrates superior profitability with a 23% net margin and strong cash flow generation, but trades at a premium 32x forward earnings valuation. Chewy offers a more defensive profile with its growing Autoship subscription program and reasonable 26.3x P/E ratio, though it faces intense competition from Amazon and traditional retailers. The analyst recommends Chewy for 2027 due to its more attractive valuation despite Airbnb's stronger fundamentals.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/28/airbnb-vs-chewy-which-consumer-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F920c18961c575810f9323c507bf69d69da6ba262-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "ABNB",
-        "AMZN",
-        "BKNG",
-        "CHWY",
-        "EXPE",
-        "PCLN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9456
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "6f1d8feddeebf4234dd91eae0c745426aed699e5d7ec000061fc41ce403f6095",
-      "published_at": "2026-11-28T18:10:02Z",
-      "source": "The Motley Fool",
-      "title": "Advance Auto Parts vs. Shopify: Which Retail Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Advance Auto Parts and Shopify as investment options for 2027. Advance Auto Parts faces challenges with flat sales and heavy debt but is executing a turnaround strategy with mixed results. Shopify demonstrates strong growth with 32.5% revenue increase and a debt-free balance sheet, positioning it as the better investment despite its premium valuation. The analyst recommends Shopify over Advance Auto Parts due to its superior growth trajectory and potential from AI-driven commerce trends.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/28/advance-auto-parts-vs-shopify-which-retail-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F69f40bb519d54a304eecf520684b3cc6b62d3251-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "AAP",
-        "AZO",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "ORLY",
-        "PYPL",
-        "SHOP"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9518
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "345934f0c6fb7c7efa0015d321ea82eca392ab9df03b991b413f854a52e4a1d5",
-      "published_at": "2026-11-28T17:45:02Z",
-      "source": "The Motley Fool",
-      "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-      "summary": "While Walmart and Costco have outperformed the S&P 500 and Nasdaq in 2026, Target emerges as a potentially better buy for 2027. Under new CEO Michael Fiddelke, Target has reversed years of decline with a $5 billion store and supply chain update plan, achieving 6% net sales growth in the first nine months of fiscal 2026 and 46% earnings growth. Target offers a more attractive valuation (P/E of 16 vs. Walmart's 50 and Costco's 53) and a higher dividend yield of 2.67%, making it a compelling growth-and-income opportunity.",
-      "url": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff860d7209bf26cfb9811681187f59fb08223b14f-1280x854.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "COST",
-        "TGT",
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9381
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "37cf887c6b935c54cf2c794dae6a0425dbfcf30524bdb492ecdd3a39f734b49f",
-      "published_at": "2026-11-28T16:42:02Z",
-      "source": "The Motley Fool",
-      "title": "Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?",
-      "summary": "Eli Lilly and Pfizer represent contrasting investment strategies in healthcare. Eli Lilly demonstrates explosive growth with 45.5% revenue increase driven by GLP-1 drugs like Zepbound and Mounjaro, commanding a premium valuation with a 39.3x forward P/E. Pfizer offers value-oriented stability with conservative leverage, modest 1.3% growth, and a 9.3x forward P/E, while rebuilding through acquisitions in oncology. The article recommends Eli Lilly for long-term investors willing to pay a premium for sustained growth potential.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/28/eli-lilly-vs-pfizer-which-healthcare-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5cf16962d458274590f58692c4c94fd5b71fdd0a-2000x1333.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "CAH",
-        "COR",
-        "LLY",
-        "MCK",
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9276
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7208cbb770ef758715f3b06aa7075a02f05c1c25e439a79399b58c9881a25c6a",
-      "published_at": "2026-11-28T16:35:02Z",
-      "source": "The Motley Fool",
-      "title": "Alphabet Stock Is Near a 52-Week Low. Here's Why I'd Buy the Dip.",
-      "summary": "Alphabet's stock has fallen to a 52-week low due to concerns over massive capital expenditures ($195-205 billion in 2027), which pushed free cash flow negative. However, the author argues this spending is building a promising new business: Google's custom AI chips (TPUs) and Google Cloud services. Google Cloud's operating income tripled year-over-year with a 36% operating margin, and TPU system sales are expected to ramp meaningfully in 2027. At 18x forward earnings, Alphabet appears undervalued given its growth prospects.",
-      "url": "https://www.fool.com/investing/2026/11/28/alphabet-stock-near-52-week-low-why-i-d-buy-the-dip/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ffc8014c49beb6262daed823785fc54b75639e7-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9304
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "c456accd2f8c13c9d469f88e94c104fff8d6166541911150695093ad5beef0c1",
-      "published_at": "2026-11-28T15:42:01Z",
-      "source": "The Motley Fool",
-      "title": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027?",
-      "summary": "The article compares two space infrastructure companies for 2027 investment. Firefly Aerospace offers lunar delivery and in-space mobility services with a $3.3B market cap and lower valuation metrics, while Rocket Lab provides vertically integrated launch and satellite manufacturing services with a $32B market cap. Firefly achieved a successful lunar landing in March 2025 and plans annual NASA missions, while Rocket Lab is acquiring Iridium Communications for $8 billion to become a major SpaceX competitor. The analyst recommends Firefly for its more reasonable valuation despite both companies currently operating at losses.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/28/firefly-aerospace-vs-rocket-lab-which-space-infrastructure-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F30b158f0554fc34ca3c5673c1f78134098811188-2560x1439.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "ASTS",
-        "BA",
-        "BApA",
-        "FLY",
-        "IRDM",
-        "LMT",
-        "NOC",
-        "RKLB",
-        "SPCX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.4475
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ecb1ef1efaaa08975da3439690119be9982c6396e48bc397cb766c02a4440ea6",
-      "published_at": "2026-11-28T13:05:02Z",
-      "source": "The Motley Fool",
-      "title": "Could $5,000 in NuScale Power Stock Set You Up for Life? (Hint: Yes, But There's a Catch)",
-      "summary": "NuScale Power and other small modular reactor (SMR) developers have significant upside potential due to AI and data center demand for reliable, carbon-free power. However, the technology remains largely unproven with only two commercial facilities worldwide, costs far exceed alternatives, and the company faces execution risks and potential decades-long timelines to profitability. While Bank of America projects a $1 trillion SMR market by 2050, investors must accept substantial risk of capital loss.",
-      "url": "https://www.fool.com/investing/2026/11/28/could-usd5-000-in-nuscale-power-stock-set-you-up-for-life-hint-yes-but-there-s-a-catch/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcfc037adcf63ce77fa808be102462d33836bebc4-2197x1365.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS",
-        "GSpA",
-        "GSpC",
-        "GSpD",
-        "OKLO",
-        "SMR"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8989
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "651aeac0d0216bb86088f4e481370b74e162c525320349bfd3714eb941a4cce6",
-      "published_at": "2026-11-28T12:41:02Z",
-      "source": "The Motley Fool",
-      "title": "If You'd Invested $10,000 in Walmart Stock 20 Years Ago, Here's How Much You'd Have Today",
-      "summary": "Walmart has proven to be a market-beating investment over the past 20 years, with a $10,000 investment from 20 years ago now worth approximately $123,000 today, representing a 1,130% gain. The company's success is driven by its extensive retail footprint, strong e-commerce growth (up 17% year-over-year), and its status as a Dividend King with 53 consecutive years of dividend increases.",
-      "url": "https://www.fool.com/investing/2026/11/28/if-youd-invested-10000-in-walmart-stock-20-years-ago-heres-how-much-you-d-have-today/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F706532d225f3b266475048d08405f90047aaf4f7-1290x860.png&w=1200&op=resize",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9066
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "81db282324ca3fee572f948b43b44ebd0c2208c34544787df2a9f0c46404973a",
-      "published_at": "2026-11-28T10:30:00Z",
-      "source": "The Motley Fool",
-      "title": "$1,000 Invested in Berkshire Hathaway Stock 10 Years Ago Is Worth About $3,650. Where Will It Be in 2036?",
-      "summary": "A $1,000 investment in Berkshire Hathaway 10 years ago has grown to approximately $3,650. The article projects the stock could reach around $11,336 by 2036, assuming 12% annual growth. While Berkshire's long-term performance has been strong, current valuations appear elevated compared to historical averages, and the company's growth rate is expected to moderate from its historical 20% annual average due to its massive $1.2 trillion market cap.",
-      "url": "https://www.fool.com/investing/2026/11/28/1000-invested-in-berkshire-hathaway-brkb-stock-10/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F892530%2Ffool-berkshire-hathaway-brk.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "AXP",
-        "BRK.A",
-        "BRK.B",
-        "KO",
-        "OXY",
-        "OXY.WS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9468
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "74446cb0a6348e57f675c9142410284f056b1181cf04e6451477ecdfc468415a",
-      "published_at": "2026-11-28T10:02:02Z",
-      "source": "The Motley Fool",
-      "title": "S&P 500 Market Correction: 3 “Safe” Stocks to Buy Now",
-      "summary": "Amid S&P 500 market correction concerns driven by inflation worries, AI infrastructure spending, and tech volatility, the article recommends three defensive stocks: Vertex Pharmaceuticals for its strong cystic fibrosis franchise and pipeline expansion, Johnson & Johnson for its diversified pharmaceutical portfolio and oncology leadership goals, and Costco Wholesale for its essential-focused business model and high membership renewal rates.",
-      "url": "https://www.fool.com/investing/2026/11/28/s-and-p-500-market-correction-3-safe-stocks-to-buy-now/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa0219d26e2a1ee02dd8595523551e81b65f29210-2121x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "COST",
-        "JNJ",
-        "VRTX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.6372
       },
       "sentiment_model": "ProsusAI/finbert"
     }
