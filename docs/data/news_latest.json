@@ -1,7 +1,223 @@
 {
-  "as_of": "2026-12-13T04:22:45.556863+00:00",
+  "as_of": "2026-12-14T03:45:42.568853+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-143529689",
+      "published_at": "2026-12-14T02:01:52Z",
+      "source": "fiscal.ai",
+      "title": "Boeing and Sun PhuQuoc Airways Announce Order for up to 20 777X Jets",
+      "summary": "Boeing and Sun PhuQuoc Airways have announced a new order for up to 20 777X aircraft.",
+      "url": "https://www.prnewswire.com/news-releases/boeing-and-sun-phuquoc-airways-announce-order-for-up-to-20-777x-jets-302966181.html",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8459
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143529681",
+      "published_at": "2026-12-14T02:01:45Z",
+      "source": "fiscal.ai",
+      "title": "The Coca-Cola Foundation Supports 'Partnership for a Circular Tomorrow' in Pakistan",
+      "summary": "The Coca-Cola Foundation is supporting the 'Partnership for a Circular Tomorrow' (PACT) initiative in Pakistan, aimed at strengthening PET recovery and recycling efforts.",
+      "url": "https://stocknewslive.com/topic/product-launch/",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8425
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143529679",
+      "published_at": "2026-12-14T02:01:43Z",
+      "source": "fiscal.ai",
+      "title": "Fast Food Index Releases US Big Mac Price Data",
+      "summary": "The Fast Food Index released a report on December 13, 2026, detailing Big Mac pricing variations across 12,302 US McDonald's restaurants based on data collected between September and December 2026.",
+      "url": "https://smb.americanpress.com/article/The-Most-Expensive-Big-Mac-in-America-Costs-dollar980-in-Anchorage-Alaska/6b1e46c6f693f00002d2ab99",
+      "image_url": null,
+      "raw_tickers": [
+        "MCD"
+      ],
+      "all_tickers": [
+        "MCD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MCD"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7429
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143529678",
+      "published_at": "2026-12-14T02:01:42Z",
+      "source": "fiscal.ai",
+      "title": "UK National Lottery Integrates Apple Pay",
+      "summary": "Allwyn UK has introduced Apple Pay as a payment method for the National Lottery for the first time in its history, recording significant transaction volume on the launch day.",
+      "url": "https://cdcgaming.com/brief/allwyn-offers-apple-pay-for-the-first-time-in-uk-national-lottery-history/",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8139
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143529676",
+      "published_at": "2026-12-14T02:01:42Z",
+      "source": "fiscal.ai",
+      "title": "Apple Expands Operations in Ireland",
+      "summary": "Apple is deepening its operational footprint in Ireland, a move that has prompted local policymakers to evaluate the long-term fiscal implications of increased reliance on major technology firms.",
+      "url": "https://stocknewslive.com/stock/aapl/",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9479
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143529668",
+      "published_at": "2026-12-14T02:01:31Z",
+      "source": "fiscal.ai",
+      "title": "Johnson & Johnson Announces New Findings for IMAAVY in Warm Autoimmune Hemolytic Anemia",
+      "summary": "Johnson & Johnson reported new findings from the Phase 2/3 ENERGY study of IMAAVY, showing sustained improvements in hemoglobin and fatigue scores in patients with warm autoimmune hemolytic anemia.",
+      "url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-imaavy-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia-302964928.html",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9522
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143529667",
+      "published_at": "2026-12-14T02:01:31Z",
+      "source": "fiscal.ai",
+      "title": "Johnson & Johnson Announces Phase 2 Results for Bleximenib in Relapsed or Refractory AML",
+      "summary": "Johnson & Johnson reported positive interim results from the Phase 2 cAMeLot-1 study of bleximenib, an investigational oral menin inhibitor for patients with relapsed or refractory acute myeloid leukemia.",
+      "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-strong-remission-rates-in-relapsed-or-refractory-acute-myeloid-leukemia-with-bleximenib-an-investigational-menin-inhibitor-302966165.html",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9419
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143362030",
+      "published_at": "2026-12-13T14:01:51Z",
+      "source": "fiscal.ai",
+      "title": "The Goldman Sachs Group, Inc. Files Major Holdings Notification for Adtran Holdings, Inc.",
+      "summary": "The Goldman Sachs Group, Inc. disclosed a change in its voting rights holdings in Adtran Holdings, Inc. following a threshold crossing on December 7, 2026.",
+      "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-adtran-holdings-inc-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036839045",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9042
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-143362023",
+      "published_at": "2026-12-13T14:01:36Z",
+      "source": "fiscal.ai",
+      "title": "Vice President JD Vance Criticizes Classroom Tablet Use",
+      "summary": "Vice President JD Vance suggested in an interview that tablets in classrooms should be treated like cigarettes, drawing attention to Alphabet's Chromebooks.",
+      "url": "https://bigstocks.com/release/69624",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7027
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-143280063",
       "published_at": "2026-12-13T02:02:14Z",
@@ -10842,325 +11058,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.8442
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "901c9d7f49bec186f95a84f04a4d6b7570181cb92a506e27b5ad12c57b52ec6a",
-      "published_at": "2026-11-29T19:51:21Z",
-      "source": "The Motley Fool",
-      "title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-      "summary": "The article compares two AI stocks: Cerebras Systems, which builds specialized wafer-scale chips for AI infrastructure with 79.9% revenue growth but $651.4M net losses, and SoundHound AI, which provides voice AI platforms with 50.7% revenue growth and smaller $73.6M losses. The analyst recommends Cerebras as the better 2027 investment due to its proprietary hardware moat and validation from major tech customers, though SoundHound is noted as a solid buy given its lower valuation and path to profitability.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/29/cerebras-systems-vs-soundhound-ai-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F966e6b7238dec442a1dc1e6e4cae342d4c3c8928-1285x734.png&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL",
-        "AMZN",
-        "MSFT",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "AMZN",
-        "CBRS",
-        "MSFT",
-        "NVDA",
-        "SOUN",
-        "SOUNW"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL",
-        "AMZN",
-        "MSFT",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6752
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "a8819fa7b3c3da02edff4e43d374f81df7153b281a81c2d5394abe00aab37992",
-      "published_at": "2026-11-29T19:43:02Z",
-      "source": "The Motley Fool",
-      "title": "Meet the Dividend Stock That Warren Buffett Backed for Decades. Here's Why Greg Abel Is Still Holding.",
-      "summary": "Greg Abel, Berkshire Hathaway's new CEO, has maintained the company's substantial position in Coca-Cola with 400 million shares. Coca-Cola continues to appeal as an investment due to its strong brand, global distribution, steady revenue growth, and impressive dividend history—having raised dividends for 64 consecutive years. The stock has outperformed the S&P 500 with a 110.3% five-year return, making it attractive for dividend-focused investors.",
-      "url": "https://www.fool.com/investing/2026/11/29/meet-the-dividend-stock-that-warren-buffett-backed-for-decades-heres-why-greg-abel-is-still-holding/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1c1391dac27f219d90e921d1e00eb76d22990755-1836x1225.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "BRK.A",
-        "BRK.B",
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9319
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7ced8a00cc8b07555da58386e94e729605ef2f7ef023d68fd29772b1542a19db",
-      "published_at": "2026-11-29T19:15:02Z",
-      "source": "The Motley Fool",
-      "title": "Nvidia Is Back Near $150. Here’s What $1,000 Could Be Worth in 5 Years, and the Price I’d Pay to Buy More.",
-      "summary": "Nvidia stock is trading near $150 after recent volatility involving CEO Jensen Huang's resignation and reinstatement. The analyst models three scenarios for the stock over five years: a bear case showing a 22% loss, a base case with 15% annual returns, and a bull case with significant gains. While acknowledging strong growth potential, the analyst expresses caution due to SEC accounting investigations, leadership scandals, and potential AI spending slowdowns, and would only buy more at $140.",
-      "url": "https://www.fool.com/investing/2026/11/29/nvidia-is-back-near-usd150-here-s-what-usd1-000-could-be-worth-in-5-years-and-the-price-i-d-pay-to-buy-more/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F47e15353727b9f5b86866a5556ec1fbd1e0e0009-2000x1200.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.4178
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "596f1b408bab6f6c575dc73848d6ed47356d22657e53703325f2cb09215050a3",
-      "published_at": "2026-11-29T17:12:16Z",
-      "source": "The Motley Fool",
-      "title": "Coupang vs. Target: Which Retail Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Coupang and Target as retail investment options for 2027. While Coupang dominates South Korean e-commerce with logistics and membership services, it reported a $1.4 billion net loss and faces regulatory scrutiny. Target operates profitably in the U.S. with a stores-as-hubs model, posting $4.9 billion in net income and strong Q3 performance. The analyst recommends Target as the better investment due to consistent profitability, superior valuation metrics, and a 2.7% dividend yield, despite Coupang's historical faster growth.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/11/29/coupang-vs-target-which-retail-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe2ffdf7e5924d4bb0787ced38cdcb9520b35c594-1280x853.png&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL",
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "AMZN",
-        "CPNG",
-        "SBUX",
-        "TGT",
-        "ULTA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL",
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9278
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "c6e56342a76e89188a7a61e5e62c4c98e6ca0ec63be1feee06acd45b65319d37",
-      "published_at": "2026-11-29T17:02:02Z",
-      "source": "The Motley Fool",
-      "title": "A Once-in-a-Generation Opportunity: Here's Why I'm Buying Nvidia Stock Now",
-      "summary": "Despite facing significant risks including CEO leadership turmoil and ongoing investigations into potential illegal chip sales to China, analyst Keithen Drury argues Nvidia represents a generational buying opportunity. With the stock down 35% from recent peaks and expected 75% revenue growth next year, Drury believes the market has overpriced negative scenarios. If Nvidia achieves projected profits of $464 billion next year at typical tech valuations, the stock could see substantial upside, though the investment carries execution risk.",
-      "url": "https://www.fool.com/investing/2026/11/29/a-once-in-a-generation-opportunity-here-s-why-i-m-buying-nvidia-stock-now/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1a4bae1da4a05d0d0e00a764e0d498057cecc411-3240x2160.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9669
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "fefc7cedb059806729aed00deb757fd735efecc623d72efa68958428ca448aab",
-      "published_at": "2026-11-29T16:13:02Z",
-      "source": "The Motley Fool",
-      "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
-      "summary": "Billionaire hedge fund manager Stephen Mandel of Lone Pine Capital made significant investments in five major AI stocks during Q3 2026: Amazon ($1.4B, largest position), Meta, TSMC (1,600% increase), Alphabet (900% increase), and Intel (new position). Mandel's bets reflect confidence in cloud computing growth, AI infrastructure expansion, consumer AI agents, and semiconductor manufacturing dominance.",
-      "url": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1e72cfbf7b0be04ba92069724c4565a2b951422a-1337x720.png&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "INTC",
-        "META",
-        "METAM",
-        "TSM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6506
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "b344dfa304d17229aa7433e80afadce5535ec67f9c9e0fc56142ed10144297c9",
-      "published_at": "2026-11-29T13:47:02Z",
-      "source": "The Motley Fool",
-      "title": "Walmart Is a Great Business. Is It a Great Stock for 2027?",
-      "summary": "Walmart's business is performing exceptionally well with strong growth in high-margin segments like advertising (up 37% YoY) and memberships (up 17% YoY), plus an impressive delivery network reaching 96% of U.S. households within 3 hours. However, the stock has already priced in this good news, trading at nearly 50 times trailing earnings—close to its highest valuation in five years. At this valuation, the stock may struggle to outperform in 2027 despite continued business expansion, similar to its performance during the dot-com bubble era.",
-      "url": "https://www.fool.com/investing/2026/11/29/walmart-is-a-great-business-is-it-a-great-stock-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0a4e8df415124aa0e92125c00edca33ff14f20b0-2560x1440.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9547
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ed37ae3ae177d034078663d7e526634ebe113b27c3f66b4a06e37337be8a34c8",
-      "published_at": "2026-11-29T12:07:02Z",
-      "source": "The Motley Fool",
-      "title": "Once Upon a Time, Google Helped Create SpaceX Starlink. Google's Next Move: Use Blue Origin to Put AI in Space.",
-      "summary": "Alphabet has signed a launch services agreement with Blue Origin to deploy Project Suncatcher AI satellites into orbit using the New Glenn rocket, scheduled for Q1 2029. This move mirrors Alphabet's 2015 $1 billion investment in SpaceX and represents the company's strategy to compete with SpaceX in space-based AI infrastructure. The mission will leverage Planet Labs' satellite manufacturing and Alphabet's Tensor Processing Units.",
-      "url": "https://www.fool.com/investing/2026/11/29/google-helped-create-spacex-starlink-next-move-use-blue-origin-to-put-ai-in-space/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F708e4833b594ec4c6d83066ffbb09c06fc40070b-1300x731.png&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "PL",
-        "SPCX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8347
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "26957a59ca3c6c01786017ae1a55acb1f4d1c8db3214e55573d76dc13530f260",
-      "published_at": "2026-11-29T11:43:02Z",
-      "source": "The Motley Fool",
-      "title": "Procter & Gamble Plans to Return $15 Billion to Shareholders in Fiscal 2027",
-      "summary": "Procter & Gamble plans to return $15 billion to shareholders in fiscal 2027 through dividends and buybacks, maintaining its 70-year dividend increase streak. However, the company faces slow growth with core EPS expected to rise just 1.5% at midpoint guidance, and its P/E ratio of 26 appears expensive relative to its growth prospects and the 4.92% 10-year Treasury yield.",
-      "url": "https://www.fool.com/investing/2026/11/29/procter-and-gamble-plans-to-return-15-billion-to-shareholders-in-fiscal-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc0407e6a11c690bdc2a2000abb918e4b010a946e-2000x1200.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9498
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "aa77165b0d76def49139422d9aa367f277a36be966d44e93713946d1b784f540",
-      "published_at": "2026-11-29T09:12:02Z",
-      "source": "The Motley Fool",
-      "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-      "summary": "Billionaire hedge fund manager Stanley Druckenmiller sold his entire stake in Alphabet during Q3 2026 and purchased Western Digital shares. While Western Digital's HDD storage business is benefiting from AI infrastructure demand with 112% upside potential, the article argues Alphabet remains the more attractive long-term investment due to its strong AI-driven growth in search and cloud computing, despite trading at a cheap 14.4x earnings multiple.",
-      "url": "https://www.fool.com/investing/2026/11/29/stanley-druckenmiller-sell-alphabet-stock-buy-ai-stock-soar-112/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F20de2320dc966c303cca8830a0ee1844aa0a1fe9-2121x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "STX",
-        "WDC"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8631
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "3a387cc56ea342c120f62a25bc54a597f2e89b9f58b1c95378c8ac10e12f2f10",
-      "published_at": "2026-11-29T03:07:02Z",
-      "source": "The Motley Fool",
-      "title": "4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%",
-      "summary": "Four companies—Annaly Capital, Visa, JPMorgan Chase, and Main Street Capital—raised their dividends in 2026. While all increased payouts, they appeal to different investor types. Conservative income investors should prefer Visa and Main Street Capital, while Annaly's nearly 17% yield reflects market concerns about sustainability. JPMorgan Chase offers dividend growth with solid fundamentals, and Visa provides recession-resistant growth with a strong transaction track record.",
-      "url": "https://www.fool.com/investing/2026/11/28/4-dividend-stocks-to-buy-after-their-2026-raises-including-1-that-yields-nearly-17/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcfc524d603d473f789591350a43caf33d441d749-5210x3308.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "MAIN",
-        "NLY",
-        "NLYpF",
-        "NLYpG",
-        "NLYpJ",
-        "V",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7732
       },
       "sentiment_model": "ProsusAI/finbert"
     }
