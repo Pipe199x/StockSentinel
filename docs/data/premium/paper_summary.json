@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "started": "2026-11-11",
   "config_hash": "96cc134804aa",
   "counts": {
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.006810686046833325,
+  "total_return": -0.005875697926899126,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -56,47 +56,51 @@
     },
     {
       "date": "2026-11-27",
-      "equity": 0.993958812479498
+      "equity": 0.9940508920024216
     },
     {
       "date": "2026-11-30",
-      "equity": 0.9936222690131061
+      "equity": 0.9937143485360297
     },
     {
       "date": "2026-12-01",
-      "equity": 0.9937667593054985
+      "equity": 0.9938949130086129
     },
     {
       "date": "2026-12-02",
-      "equity": 0.994462619624014
+      "equity": 0.9945907733271284
     },
     {
       "date": "2026-12-03",
-      "equity": 0.9947746394345477
+      "equity": 0.994902793137662
     },
     {
       "date": "2026-12-04",
-      "equity": 0.9951863752284059
+      "equity": 0.9953145289315202
     },
     {
       "date": "2026-12-07",
-      "equity": 0.9946621462185277
+      "equity": 0.994790299921642
     },
     {
       "date": "2026-12-08",
-      "equity": 0.9938175832927916
+      "equity": 0.9939457369959059
     },
     {
       "date": "2026-12-09",
-      "equity": 0.9940932503986111
+      "equity": 0.9942214041017254
     },
     {
       "date": "2026-12-10",
-      "equity": 0.9931889032550718
+      "equity": 0.9933167993761425
     },
     {
       "date": "2026-12-11",
-      "equity": 0.9931893139531667
+      "equity": 0.9933172101271242
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 0.9941243020731009
     }
   ],
   "positions": [
@@ -112,7 +116,7 @@
       "status": "open",
       "entry_date": "2026-11-17",
       "entry_price": 28.48,
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-14",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -135,7 +139,7 @@
       "status": "open",
       "entry_date": "2026-11-19",
       "entry_price": 49.31,
-      "last_checked": "2026-12-11",
+      "last_checked": "2026-12-14",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -233,12 +237,12 @@
       "exit_date": "2026-12-10",
       "exit_price": 283.32,
       "exit_reason": "time",
-      "ret_gross": 0.0228158844765342,
-      "ret_net": 0.0218158844765342,
+      "ret_gross": 0.029783393501805033,
+      "ret_net": 0.028783393501805032,
       "published_utc": null,
       "config_hash": "f71882e35e28",
       "strategy_label": "V4",
-      "div_cash": 0.0
+      "div_cash": 1.93
     },
     {
       "ticker": "NEE",
@@ -256,12 +260,12 @@
       "exit_date": "2026-12-10",
       "exit_price": 82.43,
       "exit_reason": "time",
-      "ret_gross": -0.051765791894376,
-      "ret_net": -0.052765791894376,
+      "ret_gross": -0.04459680537864852,
+      "ret_net": -0.04559680537864852,
       "published_utc": null,
       "config_hash": "f71882e35e28",
       "strategy_label": "V4",
-      "div_cash": 0.0
+      "div_cash": 0.6232
     },
     {
       "ticker": "TLT",
@@ -279,8 +283,8 @@
       "exit_date": "2026-12-11",
       "exit_price": 81.78,
       "exit_reason": "time",
-      "ret_gross": -0.03537557377049194,
-      "ret_net": -0.03637557377049194,
+      "ret_gross": -0.0353755737704919,
+      "ret_net": -0.0363755737704919,
       "published_utc": null,
       "config_hash": "c3f2b4fc9bfd",
       "strategy_label": "V4+news",
@@ -295,7 +299,7 @@
       "closed": 5,
       "open": 0,
       "missed": 0,
-      "expected_value": -0.06099264098678141,
+      "expected_value": -0.05816534187858176,
       "win_rate": 0.2
     },
     {
@@ -305,7 +309,7 @@
       "closed": 1,
       "open": 2,
       "missed": 0,
-      "expected_value": -0.03637557377049194,
+      "expected_value": -0.0363755737704919,
       "win_rate": 0.0
     }
   ],
@@ -325,35 +329,76 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.02013612847344116,
-    "backtest_expected_value": 0.004127095256827942,
+    "backtest_sr_per_trade": 0.06817582472511248,
+    "backtest_expected_value": 0.0032231542133780225,
     "backtest_cpcv_range": [
-      -0.02016308705544816,
-      0.06770043252020624
+      0.015482662279630298,
+      0.11976539139906266
     ],
-    "backtest_cpcv_median": 0.0491545414366265,
+    "backtest_cpcv_median": 0.04895932772802025,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
     "reason": "0 of 30 closed trades needed before judging"
   },
   "ledger_integrity": {
-    "revised_rows": [],
+    "revised_rows": [
+      {
+        "ticker": "MCD",
+        "signal_date": "2026-11-11",
+        "old": {
+          "exit_date": "2026-12-10",
+          "exit_price": 283.32,
+          "exit_reason": "time",
+          "ret_gross": 0.0228158844765342,
+          "ret_net": 0.0218158844765342,
+          "div_cash": 0.0
+        },
+        "new": {
+          "exit_date": "2026-12-10",
+          "exit_price": 283.32,
+          "exit_reason": "time",
+          "ret_gross": 0.029783393501805033,
+          "ret_net": 0.028783393501805032,
+          "div_cash": 1.93
+        }
+      },
+      {
+        "ticker": "NEE",
+        "signal_date": "2026-11-11",
+        "old": {
+          "exit_date": "2026-12-10",
+          "exit_price": 82.43,
+          "exit_reason": "time",
+          "ret_gross": -0.051765791894376,
+          "ret_net": -0.052765791894376,
+          "div_cash": 0.0
+        },
+        "new": {
+          "exit_date": "2026-12-10",
+          "exit_price": 82.43,
+          "exit_reason": "time",
+          "ret_gross": -0.04459680537864852,
+          "ret_net": -0.04559680537864852,
+          "div_cash": 0.6232
+        }
+      }
+    ],
     "rebased_for_splits": []
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.4902418267685414,
-    "p_backtest": 0.5286259541984732,
-    "trades_required": 1331,
+    "p_breakeven": 0.5176875797468939,
+    "p_backtest": 0.5464895635673624,
+    "trades_required": 2358,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 19.837996183206105,
+    "years_to_go": 35.123908918406066,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.004127095256827942,
+    "backtest_ev": 0.0032231542133780225,
     "points": [],
     "status": "collecting"
   },
@@ -362,22 +407,22 @@
     {
       "ticker": "PFE",
       "signal_date": "2026-11-16",
-      "sessions_elapsed": 18,
-      "pnl_sigma": 0.3254084933322583,
+      "sessions_elapsed": 19,
+      "pnl_sigma": 0.2563824492920816,
       "p_entry": 0.5018745064735413,
-      "n_similar": 295,
-      "p_tp_now": 0.006779661016949152,
-      "p_profit_now": 0.864406779661017
+      "n_similar": 293,
+      "p_tp_now": 0.006825938566552901,
+      "p_profit_now": 0.8976109215017065
     },
     {
       "ticker": "BAC",
       "signal_date": "2026-11-18",
-      "sessions_elapsed": 16,
-      "pnl_sigma": 1.072135290073581,
+      "sessions_elapsed": 17,
+      "pnl_sigma": 1.3603726670531615,
       "p_entry": 0.6588156819343567,
-      "n_similar": 122,
-      "p_tp_now": 0.26229508196721313,
-      "p_profit_now": 1.0
+      "n_similar": 123,
+      "p_tp_now": 0.21951219512195122,
+      "p_profit_now": 0.991869918699187
     }
   ]
 }
