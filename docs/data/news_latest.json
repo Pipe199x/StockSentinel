@@ -1,7 +1,871 @@
 {
-  "as_of": "2026-12-15T10:03:37.513809+00:00",
+  "as_of": "2026-12-16T00:07:14.839327+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-145355418",
+      "published_at": "2026-12-16T00:02:00Z",
+      "source": "fiscal.ai",
+      "title": "Walmart's Myntra Secures Court Relief in India Foreign Investment Case",
+      "summary": "Walmart-owned Myntra has received a temporary reprieve in an Indian court regarding federal proceedings over alleged foreign direct investment law violations.",
+      "url": "https://www.moomoo.com/stock/WMT-US?chain_id=Name1K9-3FXPhg.1li3aig&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FWMT-US%22%7D",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7473
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145355408",
+      "published_at": "2026-12-16T00:01:32Z",
+      "source": "fiscal.ai",
+      "title": "Teamsters Union Conducts Coordinated Walkouts at Amazon Facilities",
+      "summary": "The Teamsters union organized simultaneous walkouts across three Amazon facilities in a single region, marking a new development in labor organizing efforts.",
+      "url": "https://hoodline.com/2026/12/redlands-amazon-workers-walk-out-launch-teamsters-push-across-three-inland-empire-sites/",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5409
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145075031",
+      "published_at": "2026-12-15T21:31:34Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Declares Preferred Stock Dividends",
+      "summary": "JPMorgan Chase & Co. has announced the declaration of dividends on its outstanding Series CC preferred stock.",
+      "url": "https://www.businesswire.com/newsroom/industry/professional-services/banking",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9393
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144919046",
+      "published_at": "2026-12-15T20:01:32Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Reports November 2026 Credit Card Charge-off Rate",
+      "summary": "JPMorgan Chase disclosed a 1.47% credit card charge-off rate for the month of November 2026 in a recent SEC filing.",
+      "url": "https://www.moomoo.com/news/flash/1007637126/jpmorgan-chase-co-credit-card-charge-off-rate-1-47",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.6374
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144817600",
+      "published_at": "2026-12-15T19:02:25Z",
+      "source": "fiscal.ai",
+      "title": "Scotiabank Initiates Coverage on Chevron with Sector Perform Rating",
+      "summary": "Scotiabank analyst Ryan Todd has initiated coverage on Chevron Corporation (NYSE: CVX) with a Sector Perform rating and a price target of $241.",
+      "url": "https://www.futunn.com/en/stock/CVX-US/news?chain_id=Name1K9-3FXPhg.1kokt80&global_content=%7B%22promote_id%22%3A13766,%22sub_promote_id%22%3A33,%22f%22%3A%22news.futunn.com%2Fen%2Fpost%2F63492292%2Fst-boying-002047-sz-dahengqin-group-is-planning-a-change%22%7D",
+      "image_url": null,
+      "raw_tickers": [
+        "CVX"
+      ],
+      "all_tickers": [
+        "CVX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CVX"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8015
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144817594",
+      "published_at": "2026-12-15T19:02:20Z",
+      "source": "fiscal.ai",
+      "title": "Morgan Stanley Adjusts Price Target on Johnson & Johnson to $310 From $292",
+      "summary": "Morgan Stanley has updated its price target for Johnson & Johnson, increasing it from $292 to $310.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-johnson-johnson-to-310-from-292-ce7850dfd881f724",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8954
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144817581",
+      "published_at": "2026-12-15T19:02:05Z",
+      "source": "fiscal.ai",
+      "title": "Jason Muncy of Procter & Gamble Elected to BBB National Programs Board of Directors",
+      "summary": "Jason Muncy, Senior Vice President & General Counsel for Global Sector Business Units at Procter & Gamble, has been elected to the Board of Directors of the nonprofit BBB National Programs.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261215dc21010/nonprofit-bbb-national-programs-board-of-directors-elects-two-new-board-members-and-re-elects-four-board-members",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9239
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144816009",
+      "published_at": "2026-12-15T19:01:45Z",
+      "source": "fiscal.ai",
+      "title": "UK Regulator Finds Apple Effectively Executing App Store Commitments",
+      "summary": "The UK Competition and Markets Authority (CMA) reported that Apple is effectively meeting its commitments regarding fair treatment of application developers in its App Store.",
+      "url": "https://www.moomoo.com/news/post/1007655528/apple-google-executing-app-store-commitments-effectively-uk-regulator-says",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.5408
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144816008",
+      "published_at": "2026-12-15T19:01:42Z",
+      "source": "fiscal.ai",
+      "title": "Amazon Expands Ultra-Fast Delivery Service to Over 300 Communities",
+      "summary": "Amazon has expanded its 'Amazon Now' 30-minute delivery service to more than 300 communities across the United States.",
+      "url": "https://www.pymnts.com/news/delivery/2026/amazon-expands-30-minute-delivery-over-300-communities/",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.927
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144816007",
+      "published_at": "2026-12-15T19:01:41Z",
+      "source": "fiscal.ai",
+      "title": "Hyperquake Completes Experience Design for Microsoft Experience Center One",
+      "summary": "Independent agency Hyperquake has delivered immersive experience design, including UX and motion content, for Microsoft's invite-only destination on its Redmond campus.",
+      "url": "https://www.prnewswire.com/news-releases/hyperquake-delivers-immersive-experience-design-for-microsoft-experience-center-one-302967430.html",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8833
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144816005",
+      "published_at": "2026-12-15T19:01:40Z",
+      "source": "fiscal.ai",
+      "title": "Federal Judge Dismisses Medicare-Fraud Lawsuit Against UnitedHealth Group",
+      "summary": "A U.S. District Court judge has dismissed a long-running federal lawsuit alleging that UnitedHealth Group overbilled the government for Medicare services.",
+      "url": "https://www.marketscreener.com/news/judge-sides-with-unitedhealth-group-in-doj-medicare-fraud-suit-ce7850dfdb80f420",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9169
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144816004",
+      "published_at": "2026-12-15T19:01:35Z",
+      "source": "fiscal.ai",
+      "title": "Chase Announces Q1 2027 Rewards Categories for Freedom Credit Cards",
+      "summary": "Chase has announced that Freedom and Freedom Flex cardmembers can earn 5% cash back on grocery store and streaming service purchases from January 1 through March 31, 2027.",
+      "url": "https://www.barchart.com/press-releases/9288683/chase-freedom-offers-5-cash-back-on-grocery-stores-and-top-streaming-services-in-q1-2027",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6789
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144551471",
+      "published_at": "2026-12-15T16:02:48Z",
+      "source": "fiscal.ai",
+      "title": "Morgan Stanley Adjusts NextEra Energy Price Target to $115",
+      "summary": "Morgan Stanley has revised its price target for NextEra Energy from $117 to $115 while maintaining an \"Overweight\" rating.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-nextera-energy-price-target-to-115-from-117-maintains-overweight-rating-ce7850dfd88cf325",
+      "image_url": null,
+      "raw_tickers": [
+        "NEE"
+      ],
+      "all_tickers": [
+        "NEE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NEE"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.5319
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144551444",
+      "published_at": "2026-12-15T16:02:04Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet's Google Cloud Expands Partnership With Ingram Micro for Global AI Adoption",
+      "summary": "Alphabet's Google Cloud has expanded its strategic partnership with Ingram Micro to accelerate the global adoption of artificial intelligence solutions.",
+      "url": "https://www.marketscreener.com/news/alphabet-s-google-cloud-expands-partnership-with-ingram-micro-for-global-ai-adoption-ce7850dfd88ff625",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9445
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144550116",
+      "published_at": "2026-12-15T16:01:51Z",
+      "source": "fiscal.ai",
+      "title": "Pfizer Exercises Second Field Option Under Novavax License Agreement",
+      "summary": "Pfizer has exercised its right to designate a second field for development using Novavax's Matrix-M adjuvant technology.",
+      "url": "https://www.prnewswire.com/news-releases/novavax-announces-that-pfizer-has-exercised-its-second-field-option-under-matrix-m-adjuvant-license-agreement-302966922.html",
+      "image_url": null,
+      "raw_tickers": [
+        "PFE"
+      ],
+      "all_tickers": [
+        "PFE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PFE"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5774
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144550114",
+      "published_at": "2026-12-15T16:01:48Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Recognizes KPI Partners as Fabric Featured Partner",
+      "summary": "Microsoft has designated KPI Partners as a Fabric Featured Partner and awarded it the Analytics on Microsoft Azure specialization.",
+      "url": "https://natlawreview.com/press-releases/kpi-partners-earns-microsoft-fabric-featured-partner-status-and-analytics",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8866
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144550111",
+      "published_at": "2026-12-15T16:01:42Z",
+      "source": "fiscal.ai",
+      "title": "Caterpillar Inc. Maintains Quarterly Dividend",
+      "summary": "Caterpillar Inc. announced that its Board of Directors has voted to maintain the company's quarterly dividend at $1.63 per share.",
+      "url": "https://www.prnewswire.com/news-releases/caterpillar-inc-maintains-dividend-302967897.html",
+      "image_url": null,
+      "raw_tickers": [
+        "CAT"
+      ],
+      "all_tickers": [
+        "CAT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CAT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7873
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144550110",
+      "published_at": "2026-12-15T16:01:39Z",
+      "source": "fiscal.ai",
+      "title": "Apple Begins Shipping Mac Mini Assembled in Houston",
+      "summary": "Apple has commenced shipping Mac mini computers assembled at its Houston, Texas facility, marking a milestone in its U.S. manufacturing commitment.",
+      "url": "https://www.barchart.com/press-releases/9287516/apple-begins-mac-mini-final-assembly-in-houston",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9113
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144435453",
+      "published_at": "2026-12-15T14:32:18Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet Expands Commercial Partnership with The New York Times",
+      "summary": "Alphabet's Google has expanded its commercial agreement with The New York Times to provide licensed content through its platforms.",
+      "url": "https://www.marketscreener.com/news/new-york-times-expands-commercial-partnership-with-google-to-offer-licensed-times-content-ce7850dfd981ff2d",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9361
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144434284",
+      "published_at": "2026-12-15T14:31:45Z",
+      "source": "fiscal.ai",
+      "title": "Chevron Under Investigation by US Lawmakers Regarding Profit Increases",
+      "summary": "Chevron is among several major oil companies under investigation by US lawmakers concerning profit growth following the Iran war.",
+      "url": "https://www.moomoo.com/hans/news/post/1007635729/market-chatter-exxonmobil-warns-us-senators-windfall-tax-could-increase",
+      "image_url": null,
+      "raw_tickers": [
+        "CVX"
+      ],
+      "all_tickers": [
+        "CVX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CVX"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9299
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144434278",
+      "published_at": "2026-12-15T14:31:31Z",
+      "source": "fiscal.ai",
+      "title": "SLB OneSubsea Awarded Sixth Consecutive Umbilical Contract by ExxonMobil Guyana Limited",
+      "summary": "SLB's OneSubsea joint venture has secured its sixth consecutive umbilical contract from ExxonMobil Guyana Limited for the Longtail project in the Stabroek Block.",
+      "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+      "image_url": null,
+      "raw_tickers": [
+        "XOM"
+      ],
+      "all_tickers": [
+        "XOM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "XOM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9505
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144434277",
+      "published_at": "2026-12-15T14:31:29Z",
+      "source": "fiscal.ai",
+      "title": "Vensure Employer Solutions Announces Strategic Collaboration with Microsoft",
+      "summary": "Vensure Employer Solutions has entered into a multi-year collaboration with Microsoft to integrate AI-powered automation and intelligence into its business applications.",
+      "url": "https://www.prnewswire.com/news-releases/vensure-employer-solutions-announces-collaboration-with-microsoft-to-scale-ai-powered-workflows-across-the-enterprise-302967152.html",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9032
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144362051",
+      "published_at": "2026-12-15T13:02:07Z",
+      "source": "fiscal.ai",
+      "title": "Apple Begins Mac Mini Final Assembly in Houston",
+      "summary": "Apple has commenced the final assembly of its Mac Mini computers at a new facility located in Houston.",
+      "url": "https://www.marketscreener.com/news/apple-begins-mac-mini-final-assembly-at-houston-facility-ce7850ded080ff26",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8729
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144345664",
+      "published_at": "2026-12-15T12:32:28Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Maintains Hold Rating on Rockwell Automation",
+      "summary": "Goldman Sachs has reiterated its Hold rating on Rockwell Automation with a price target of $447.",
+      "url": "https://www.moomoo.com/news/post/1007637057/goldman-sachs-maintains-rockwell-automation-rokus-with-hold-rating-maintains",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8581
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144345167",
+      "published_at": "2026-12-15T12:31:50Z",
+      "source": "fiscal.ai",
+      "title": "Pfizer Reaffirms 2026 Guidance and Issues 2027 Financial Outlook",
+      "summary": "Pfizer Inc. reaffirmed its full-year 2026 financial guidance and provided its initial outlook for the 2027 fiscal year.",
+      "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+      "image_url": null,
+      "raw_tickers": [
+        "PFE"
+      ],
+      "all_tickers": [
+        "PFE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PFE"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.495
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144345164",
+      "published_at": "2026-12-15T12:31:48Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Releases 2026 Global Equity Volatility Insights",
+      "summary": "Bank of America published its latest Global Equity Volatility Insights report, highlighting investment risks and opportunities for 2027, including comparisons to the 1990s dot-com era.",
+      "url": "https://www.euro2day.gr/news/world/article/2384890/bofa-giati-den-tha-einai-ekplhxh-mia-ptosh-30-ston.html",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8215
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144345163",
+      "published_at": "2026-12-15T12:31:48Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Survey Shows Continued Investor Optimism Despite Market Volatility",
+      "summary": "A recent Bank of America survey of fund managers indicates that investor optimism remains high, with low cash levels and limited expectations for an economic 'hard landing'.",
+      "url": "https://www.euro2day.gr/news/world/article/2384915/bofa-den-vlepoyn-bear-market-oi-ependytes-para-toy.html",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8277
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144345159",
+      "published_at": "2026-12-15T12:31:44Z",
+      "source": "fiscal.ai",
+      "title": "SWI Compute Selects GIGABYTE as Primary OEM for European AI Factories",
+      "summary": "SWI Compute has partnered with GIGABYTE to deploy nearly 9,000 NVIDIA GPUs across its European AI infrastructure.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261215ln19760/swi-compute-selects-gigabyte-as-primary-oem-for-its-nvidia-accelerated-ai-cloud-in-europe",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8024
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144321156",
+      "published_at": "2026-12-15T11:32:46Z",
+      "source": "fiscal.ai",
+      "title": "Boeing 787 Dreamliner Involved in Ground Collision at JFK Airport",
+      "summary": "An El Al Boeing 787 Dreamliner was involved in a ground collision with a regional aircraft at New York's John F. Kennedy International Airport.",
+      "url": "https://www.milanofinanza.it/news/incidente-aereo-all-aeroporto-new-york-uno-dei-velivoli-e-della-israeliana-el-al-probabile-un-problema-202612150933583973",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9206
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144321155",
+      "published_at": "2026-12-15T11:32:46Z",
+      "source": "fiscal.ai",
+      "title": "Boeing and Vietnam Airlines Partner on Sustainable Aviation Fuel",
+      "summary": "Boeing and Vietnam Airlines have signed a memorandum of understanding to collaborate on developing a domestic sustainable aviation fuel industry in Vietnam.",
+      "url": "https://cargonewswire.com/boeing-vietnam-airlines-to-advance-sustainable-aviation/",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9336
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144321154",
+      "published_at": "2026-12-15T11:32:46Z",
+      "source": "fiscal.ai",
+      "title": "Lesha Bank to Sell Five Boeing 777-300ER Aircraft",
+      "summary": "Lesha Bank has announced the sale of five Boeing 777-300ER aircraft for approximately $273.2 million.",
+      "url": "https://www.marketscreener.com/news/boeing-s-five-777-300er-aircraft-to-be-sold-by-lesha-bank-for-roughly-273-2-million-ce7850ded088ff2c",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7403
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144321152",
+      "published_at": "2026-12-15T11:32:33Z",
+      "source": "fiscal.ai",
+      "title": "UnitedHealth Wins Dismissal of Federal Lawsuit Over Medicaid Premiums",
+      "summary": "A federal court has dismissed a lawsuit brought against UnitedHealth Group regarding its Medicaid premium practices.",
+      "url": "https://www.marketscreener.com/news/unitedhealth-wins-dismissal-of-federal-lawsuit-over-medicaid-premiums-ce7850ded18aff2d",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9374
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144321149",
+      "published_at": "2026-12-15T11:32:21Z",
+      "source": "fiscal.ai",
+      "title": "Itel and Google Partner to Integrate Gemini App for Emerging Markets",
+      "summary": "Google has partnered with global tech brand itel to bring the Gemini AI app to entry-level smartphones, aiming to expand access to AI tools in emerging markets.",
+      "url": "https://www.moomoo.com/stock/GOOGL-US?chain_id=Name1K9-3FXPhg.1lhsk40&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F9984-JP%2Fcommunity%22%7D",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9103
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144321144",
+      "published_at": "2026-12-15T11:32:17Z",
+      "source": "fiscal.ai",
+      "title": "ExxonMobil Warns US Senators Windfall Tax Could Increase Energy Costs",
+      "summary": "ExxonMobil has cautioned US lawmakers that the implementation of a windfall tax could lead to higher energy costs for consumers.",
+      "url": "https://www.marketscreener.com/news/exxonmobil-warns-us-senators-windfall-tax-could-increase-energy-costs-ce7850ded088f024",
+      "image_url": null,
+      "raw_tickers": [
+        "XOM"
+      ],
+      "all_tickers": [
+        "XOM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "XOM"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9557
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144321137",
+      "published_at": "2026-12-15T11:32:04Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA Extends Payment Terms for Key Cloud Partners",
+      "summary": "NVIDIA has reportedly allowed major cloud customers, including Amazon and Meta, to delay payments for AI chip purchases.",
+      "url": "https://www.marketscreener.com/news/nvidia-allows-amazon-meta-to-delay-payments-on-ai-chips-ce7850ded18af721",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9613
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-144321136",
+      "published_at": "2026-12-15T11:32:04Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA Halts Shipments of Lower-End Chips to China",
+      "summary": "NVIDIA has reportedly stopped the shipment of certain lower-end chip models to the Chinese market.",
+      "url": "https://www.marketscreener.com/news/nvidia-halts-shipments-of-lower-end-chips-to-china-ce7850dede80f22d",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9492
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-144236107",
       "published_at": "2026-12-15T03:01:43Z",
@@ -23,78 +887,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.698
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-144231229",
-      "published_at": "2026-12-15T01:01:45Z",
-      "source": "fiscal.ai",
-      "title": "Reports Indicate Google and Broadcom Approached Nscale",
-      "summary": "Sources report that Google and Broadcom held discussions regarding Nscale last month.",
-      "url": "https://www.moomoo.com/stock/GOOG-US?chain_id=Name1K9-3FXPhg.1li0t7g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FCACC-US%22%7D",
-      "image_url": null,
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOGL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7989
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-144230788",
-      "published_at": "2026-12-15T00:01:58Z",
-      "source": "fiscal.ai",
-      "title": "JPMorgan Global Head of M&A Shares Outlook on AI Infrastructure and Dealmaking",
-      "summary": "Charlie Bouckaert, JPMorgan's global head of mergers and acquisitions, provided insights on the current state of the M&A market and the future of AI-related capital expenditures.",
-      "url": "https://www.milanofinanza.it/news/ai-la-corsa-agli-investimenti-puo-fermarsi-nel-2027-l-allarme-di-jpmorgan-202612141708525411",
-      "image_url": null,
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "JPM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8515
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-144230787",
-      "published_at": "2026-12-15T00:01:49Z",
-      "source": "fiscal.ai",
-      "title": "Google Included in Oracle's $42 Billion Cloud Infrastructure Expansion",
-      "summary": "Oracle announced $42 billion in new cloud infrastructure contracts, including agreements with Google, Meta, and other customers.",
-      "url": "https://www.moomoo.com/stock/GOOG-US?chain_id=Name1K9-3FXPhg.1li0pn0&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2F10-xstockpicks-71015631%22%7D",
-      "image_url": null,
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOGL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8736
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -9923,1001 +10715,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.9449
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "0d8eb9d4b9a0940684fe1fd86ded9356cc6d4e751bc6cd465ee947505ba494f9",
-      "published_at": "2026-12-01T23:47:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims on Behalf of Investors of Caterpillar Inc. - CAT",
-      "summary": "Pomerantz LLP is investigating potential securities fraud claims against Caterpillar Inc. (NYSE: CAT) and certain officers and directors. The probe follows Caterpillar's Q3 2026 results (reported October 29, 2026), which showed inventories up 22% year-over-year to $22.2 billion, $460 million in manufacturing cost pressures from freight, materials, and tariffs, and $128 million in tariff recoveries that may not be sustainable. Caterpillar's stock fell 9.25% ($65.99) to $647.39 that day. The same firm also announced investigations into Aurora Innovation (NASDAQ: AUR) and Biodesix (NASDAQ: BDSX), with no financial details provided for either.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413582/1087/en/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-caterpillar-inc-cat.html",
-      "image_url": "https://www.globenewswire.com/news-release/2026/12/01/3413582/1087/en/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-caterpillar-inc-cat.html",
-      "raw_tickers": [
-        "CAT"
-      ],
-      "all_tickers": [
-        "AUR",
-        "BDSX",
-        "CAT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CAT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9693
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "d77e1d5b06684beef9d3a5e6a9d56ebf3a4a63409ecbee4511fc86f6f910a701",
-      "published_at": "2026-12-01T23:19:02Z",
-      "source": "The Motley Fool",
-      "title": "Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It.",
-      "summary": "Microsoft has erased its 2026 gains, trading near $478 versus a $555.80 record close on Nov. 4 and a $483.62 close at the end of 2025. Azure revenue rose 48% in the fiscal first quarter and management expects 49% to 50% growth next quarter, but adjusted EPS growth slowed to 18%, the slowest in at least five quarters, and free cash flow fell about 27% as capital spending rises. Amazon's new AI office apps (Quick Docs, Quick Sheets, Quick Slides) add competitive risk to Microsoft 365, though previews are only just starting. The author views the stock as reasonably priced at about 26.5 times trailing adjusted earnings and considers buying in stages.",
-      "url": "https://www.fool.com/investing/2026/12/01/microsoft-stock-is-now-down-for-2026-here-s-where-i-stand-on-it/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffdcc4ec1f771e91568e945914c9ec14087a8bf10-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9389
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "519f40314207261ada2df16574f7f9680fca456db7ddc496a53bd38dfa634940",
-      "published_at": "2026-12-01T21:56:52Z",
-      "source": "The Motley Fool",
-      "title": "Why Infleqtion Stock Soared 10.7% Today",
-      "summary": "Infleqtion (INFQ) shares closed up 10.7% on December 1, 2026, after announcing plans to install the first neutral atom quantum computer at Nvidia's Accelerated Quantum Research Center. The system, Sqale, will be paired with Nvidia GPUs to enhance quantum error correction and explore fault-tolerant quantum computing. Nvidia praised the partnership, though the article cautions that Infleqtion continues to incur net losses with no near-term sign of change, making the stock risky and best suited to investors with high risk tolerance.",
-      "url": "https://www.fool.com/investing/2026/12/01/why-infleqtion-stock-soared-10-7-today/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdf3b90f643ff2e13f64fd83961a4d1730da85a37-2120x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "INFQ",
-        "INFQ.WS",
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9254
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "97f89497cf5d30d82b20abcc23c232a642d3b71a63c8ef37649d6ac292f9b3e7",
-      "published_at": "2026-12-01T21:45:01Z",
-      "source": "The Motley Fool",
-      "title": "2 Beaten-Down Stocks to Buy in December and Hold for 10 Years",
-      "summary": "Despite recent market volatility, the author argues that Intuitive Surgical and Novo Nordisk are beaten-down stocks worth holding for the long term. Intuitive Surgical still dominates the robotic-assisted surgery market, which remains underpenetrated, and its da Vinci 5 and planned telesurgery clearance could drive growth despite rising competition. Novo Nordisk has lost GLP-1 market share, but oral Wegovy has expanded its market, and a promising pipeline, including zenagamtide and CagriSema, could help it rebound.",
-      "url": "https://www.fool.com/investing/2026/12/01/2-beaten-down-stocks-to-buy-in-december-and-hold-for-10-years/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe1e1913aac6d063f22dfda4056c92ceea06b6f13-1500x1049.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "ISRG",
-        "JNJ",
-        "NVO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8589
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "1521529f7c24b947a6bdb430e9092f87a7e2baeae4cffd2168657e6afb584e61",
-      "published_at": "2026-12-01T21:37:01Z",
-      "source": "The Motley Fool",
-      "title": "The Best 3 Tech Stocks to Buy for 2027",
-      "summary": "Daniel Sparks argues that Sandisk, Adobe, and Alphabet are the best tech stocks to buy for 2027. All three have shares down sharply from their highs, yet their revenue is still growing: 378% for Sandisk, 13% for Adobe, and 25% for Alphabet. Sandisk's long-term customer contracts guarantee at least $93.9 billion in revenue at floor prices, and it trades under 6 times earnings. Adobe has about $24.5 billion of unused buyback authority, roughly a quarter of its market value, and trades near 8.5 times expected earnings. Alphabet's Google Cloud revenue more than doubled, and its $561 billion backlog supports strong growth, with the stock at about 18 times expected 2027 earnings. The author considers Sandisk the riskiest of the three because falling flash prices could hurt its profits.",
-      "url": "https://www.fool.com/investing/2026/12/01/the-best-3-tech-stocks-to-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F32b483b324c74a9d0d075f4674ba2dd0528614e1-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "ADBE",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "SNDK"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9429
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7a48309cbd234a1ef8b35c50d9775e411c35044fc9baf5eddfdf72f636140427",
-      "published_at": "2026-12-01T21:31:02Z",
-      "source": "The Motley Fool",
-      "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
-      "summary": "Nvidia's stock has fallen about 40% from its October high, the fifth such drawdown in its public history. Past 40% declines in 2002 and 2008 were followed by further weakness two years later, while the 2018 and 2022 declines were followed by gains of 229% and 307%. The article notes Nvidia's business remains strong, with revenue up over 100% last quarter to $115.8 billion and an EBIT margin of 66%. Its two-year stock performance will depend mainly on whether the AI boom continues or bursts and drags down the broader economy.",
-      "url": "https://www.fool.com/investing/2026/12/01/nvidia-stock-is-down-40-from-its-high-history-suggests-a-usd5-000-investment-now-will-be-worth-this-much-by-2028/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5129cc85e67acf9267c99f604e89668cf96e455d-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9137
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7edfd87dbb5c7e67c251ff59ca398cabe4d4700cac92a31d04e59f7b1d60845b",
-      "published_at": "2026-12-01T21:25:54Z",
-      "source": "The Motley Fool",
-      "title": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
-      "summary": "Apple's quarterly revenue has consistently exceeded ASML's, with Apple reaching over $140 billion in Q4 2025 due to seasonal holiday demand. ASML's revenue, though far smaller at about $13.4 billion in Q3 2026, has grown much faster year over year (roughly 60% versus Apple's 12%), driven by AI-related chip investment. The article views ASML as offering greater long-term upside but notes its revenue is cyclical and its recent pace may not be sustainable, while Apple offers more diversified and stable revenue.",
-      "url": "https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fcharts%2Fproduction%2Fprocessed%2Faapl-asml%2Fquarter%2Frevenue%2Fbar%2Fprimary%2Fstandard%2Flimit-8%2Flatest%2Faapl-asml_quarter_revenue_bar_primary_standard_limit8.png&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "ASML"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9305
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "791023474f55430cf0ca4bbbdd79d2e596a8ec5857b026835f0844e036dc3e63",
-      "published_at": "2026-12-01T20:18:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Top Research Reports for Chevron, Lam Research & BlackRock",
-      "summary": "Zacks' daily research roundup highlights new reports on 16 stocks. Chevron, Lam Research, and BlackRock are rated neutral or favorable on growth and acquisitions but face cyclical, geopolitical, or cost risks. Utah Medical Products faces declining sales and litigation costs. Analog Devices benefits from AI data center demand, while Integra and Remegen-style clinical-stage risks weigh on others. The article also summarizes shorter analyst notes on companies including TransDigm, Host Hotels, Generac, Flowserve, ABM, Bio-Techne, Wolverine, Cracker Barrel, Petrobras, and PBF Energy.",
-      "url": "https://www.zacks.com/commentary/3037734/top-research-reports-for-chevron-lam-research-blackrock?cid=CS-ZC-FT-research_daily-3037734",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/73/488.jpg",
-      "raw_tickers": [
-        "CVX"
-      ],
-      "all_tickers": [
-        "ABM",
-        "ADI",
-        "BLK",
-        "CBRL",
-        "CVX",
-        "DIVB",
-        "FLS",
-        "GNRC",
-        "HST",
-        "IART",
-        "LRCX",
-        "PBF",
-        "PBR",
-        "PBR.A",
-        "RXRX",
-        "TDG",
-        "TECH",
-        "UTMD",
-        "WWW"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CVX"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.6005
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "3d2cbf9eda6bd56add7682c7fb14fe8dba71bdfaa74c916c71b63031d2cb477a",
-      "published_at": "2026-12-01T19:55:02Z",
-      "source": "The Motley Fool",
-      "title": "Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer.",
-      "summary": "Nvidia's stock has fallen more than 30% from its October 6 record high of $239.24, pressured by CEO Jensen Huang's resignation and reinstatement amid personal misconduct allegations, plus regulatory scrutiny over chip sales to China via Megaspeed. Despite these near-term challenges, the author believes the stock will recover, citing Megaspeed's absence from the Entity List during the sales period, lack of clear evidence tying an executive to the Chinese government, and Nvidia's ability to offset China losses with other markets. Analysts expect strong revenue and earnings growth through fiscal 2029, and the stock trades at about 16 times forward earnings, making it a solid buy for investors who believe Nvidia can weather the challenges.",
-      "url": "https://www.fool.com/investing/2026/12/01/is-now-the-time-to-invest-usd1-000-in-nvidia-here-s-my-honest-answer/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb308ffb2f409320af975ddcf6f76148a6f9d8260-1980x1320.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9668
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "30d5544f232133013a6918458aa66bed0eddcf3a5dfc1b5a0ad5d4b8476d87e7",
-      "published_at": "2026-12-01T19:50:02Z",
-      "source": "The Motley Fool",
-      "title": "Is Google's Rally Getting Ahead of Reality?",
-      "summary": "Alphabet stock rallied 11% over five trading days as hope returned to the AI trade, but credit and earnings signals point to growing caution. Five-year credit default swap spreads hit a record high near 95 basis points, and Wall Street's 2027 earnings estimate was cut to $14.84 per share from its October peak. Third-quarter search and other advertising revenue grew just 12%, below estimates and well down from 17-19% earlier in the year, while free cash flow was negative $9.1 billion as AI spending rises. Evercore's Mark Mahaney expects the stock to stay flat for three months as search comparisons toughen, and investors will watch whether search can hold up against rivals like ChatGPT and Claude.",
-      "url": "https://www.fool.com/investing/2026/12/01/is-google-s-rally-getting-ahead-of-reality/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F37272583e4f693b34b47718d62f13c9851b06d9c-1280x720.png&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9722
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "f98acdf18a1341a02c1cded394cffe2c127c4cc3126d7ea12ae53ae2b4a4ba4b",
-      "published_at": "2026-12-01T17:55:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Intuit Expands AI Reach: Can Partnerships Drive Growth?",
-      "summary": "Intuit (INTU) is extending its financial tools across major AI platforms after signing partnerships with Meta, Microsoft and SpaceXSI in the first quarter of fiscal 2027. QuickBooks is available through Meta Muse, Microsoft Copilot, Claude, ChatGPT and Perplexity, and TurboTax and Credit Karma are accessible through Claude and ChatGPT. More than 30% of connected QuickBooks customers engage weekly, and QuickBooks Connector invoicing has passed a $1 billion annualized payment volume run rate. Management has not quantified the revenue impact and calls the integrations early, while Intuit's shares are down 16.8% over six months and consensus fiscal 2027 EPS estimates have been cut.",
-      "url": "https://www.zacks.com/stock/news/3038229/intuit-expands-ai-reach-can-partnerships-drive-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3038229",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/d3/848.jpg",
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "CRM",
-        "INTU",
-        "META",
-        "METAM",
-        "MSFT",
-        "ORCL",
-        "ORCLpD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9719
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "6df7588743889161547b2349085364a45216a35048a58db0d7a743e3befb2b71",
-      "published_at": "2026-12-01T17:52:00Z",
-      "source": "Zacks Investment Research",
-      "title": "J&J's Eczema Drug Wins Phase II Goal, Gets FDA Nod for AFib Treatment",
-      "summary": "Johnson & Johnson's experimental bispecific antibody JNJ-7528 met its primary endpoint in a phase IIb study for atopic dermatitis (eczema), showing statistically significant and clinically meaningful improvement at week 12 and a favorable safety profile. The drug targets IL-13 and TSLP and may be dosed as infrequently as every 12 weeks, and J&J plans to advance it to phase 3. Separately, the FDA approved the VARIPULSE Pro Platform for atrial fibrillation, offering five-times-faster ablation and integration with the AI-powered CARTO 3 System. The article also highlights Zacks Rank-based picks Eton Pharmaceuticals and Iovance Biotherapeutics, which have seen rising earnings estimates and strong year-to-date share gains.",
-      "url": "https://www.zacks.com/stock/news/3038227/j-j-s-eczema-drug-wins-phase-ii-goal-gets-fda-nod-for-afib-treatment?cid=CS-ZC-FT-analyst_blog|company_news_medical_sector-3038227",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/7d/1177.jpg",
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "ETON",
-        "IOVA",
-        "JNJ"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9315
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "5cc6893f52e5f4849d562d7726041ce680983ca07e4fd6c13bc599229aab42f2",
-      "published_at": "2026-12-01T17:50:02Z",
-      "source": "The Motley Fool",
-      "title": "Axon Enterprise vs. SentinelOne: Which Security Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Axon Enterprise, a public safety hardware-and-cloud company, with SentinelOne, an AI-driven cybersecurity firm, as 2027 investments. Axon posts strong revenue growth (about 34%) and GAAP profitability, and its outlook is supported by Taser and body camera demand, cloud evidence management, and expansion into Europe and Canada. SentinelOne grows about 21% but has a GAAP net loss and trails larger rivals like CrowdStrike and Microsoft. The author concludes Axon is the more appealing pick, especially given its lower forward P/E.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/01/axon-enterprise-vs-sentinelone-which-security-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdec09990c836d8bcf893d21fdb8c8afec14094f0-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "AXON",
-        "CRWD",
-        "MSFT",
-        "MSI",
-        "S"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8103
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "46d054086a194000dafdefb0a47f6ee7a1770d1191a31ccfc1ed08381e504f53",
-      "published_at": "2026-12-01T17:48:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Can AI Help 4 Oil Giants Protect Profits as Crude Swings?",
-      "summary": "BP, Chevron, ExxonMobil and TotalEnergies are using AI to analyze drilling data, detect equipment failures and improve production efficiency. BP uses Palantir and Databricks tools like Wells Assistant, Chevron deploys AI across its Permian operations and ApEX platform, ExxonMobil expands autonomous drilling in Guyana and the Permian, and TotalEnergies partners with Mistral AI on a three-year program exceeding €100 million. The article argues that lower operating costs can protect margins during weak crude prices, and that investors should track drilling costs, production interruptions, completion times and maintenance expenses to judge AI's financial value.",
-      "url": "https://www.zacks.com/stock/news/3038225/can-ai-help-4-oil-giants-protect-profits-as-crude-swings?cid=CS-ZC-FT-analyst_blog|industry_focus-3038225",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/76/183884.webp",
-      "raw_tickers": [
-        "CVX"
-      ],
-      "all_tickers": [
-        "BP",
-        "CVX",
-        "TTE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CVX"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7343
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "535efdd6a0997dcf027ec754fe1de7131f41a031818b3cda4815a702af5ede14",
-      "published_at": "2026-12-01T17:46:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Can Pfizer's $80 Billion Acquisition Spree Fuel Sustainable Growth?",
-      "summary": "Pfizer has spent nearly $80 billion on acquisitions, mainly Seagen, Metsera and Biohaven, and acquired products are now driving sales growth. Padcev and Nurtec are performing strongly, while Adcetris and Tivdak have declined. The Metsera deal gives Pfizer a new obesity pipeline, led by berobenatide, with approval targeted for 2028, but it trails Eli Lilly and Novo Nordisk in that market. Setbacks such as the Oxbryta withdrawal and impairment charges show the risks of this strategy. Pfizer trades at a lower forward P/E than the industry average, and its 2026 EPS estimates have risen. The company holds a Zacks Rank #3 (Hold).",
-      "url": "https://www.zacks.com/stock/news/3038220/can-pfizer-s-80-billion-acquisition-spree-fuel-sustainable-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3038220",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/d4/89419.jpg",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "LLY",
-        "NVO",
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6811
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "591ea1373e1638034e9498c2709940c78db8b1d0c8419fb745f70740d029d952",
-      "published_at": "2026-12-01T17:41:00Z",
-      "source": "The Motley Fool",
-      "title": "Where Will SpaceX Stock Be in 3 Years?",
-      "summary": "SpaceX (SPCX) has seen a volatile stock run since its IPO, now trading near its $135 IPO price. Its business is growing fast, with Q3 revenue up 161% year over year to $14.6 billion, driven by its AI infrastructure segment, which earns large monthly payments from renting data center computing power to Alphabet and Anthropic. Musk's $1 trillion annual revenue by 2030 target is viewed skeptically, and the planned data center satellites remain unproven. With a price-to-sales ratio of 51 versus the S&P 500's 2.3, the author expects the stock to trade near its current price in three years.",
-      "url": "https://www.fool.com/investing/2026/12/01/where-will-spacex-stock-be-in-3-years/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F894213%2Fgettyimages-1289228163.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "ANT",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "SPCX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8638
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "0d163542122faa3ed56335aaed57a603f066d67b8e00b5b6c2a206a1ead3627c",
-      "published_at": "2026-12-01T16:50:02Z",
-      "source": "The Motley Fool",
-      "title": "Robinhood Markets vs. S&P Global: Which Financial Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Robinhood Markets, a fast-growing retail brokerage and crypto platform with revenue up about 21% to roughly $5.1 billion, and S&P Global, a credit ratings and index leader with steadier growth of about 6% and a cheaper valuation. Robinhood faces regulatory risk around payment for order flow, while S&P Global faces cybersecurity, regulatory, and conflict-of-interest risks. The author favors Robinhood for 2027, citing its growth and expected analyst revenue gains, while noting that uncertainty over a possible spin-off of S&P Global's Capital IQ and Kensho arms could limit its share price until clarity emerges.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/01/robinhood-markets-vs-sp-global-which-financial-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1969a84a33cd03123ad03b891b4769db9fe8e3ff-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "GME",
-        "HOOD",
-        "MORN",
-        "SPGI"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7981
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "45e68c64e20121b50238135a56d7a653a3b928e0e6dda1b60b5a9e9d4c77beb4",
-      "published_at": "2026-12-01T16:50:02Z",
-      "source": "The Motley Fool",
-      "title": "Colgate-Palmolive vs. PepsiCo: Which Consumer Goods Stock Is a Better Buy for 2027?",
-      "summary": "The article compares consumer staples giants Colgate-Palmolive and PepsiCo as 2027 investments. Colgate has a dominant oral care business and steady growth targets, but a high valuation (forward P/E of 25.5x) and heavy reliance on Walmart (about 11% of sales). PepsiCo, mostly a snack company, is growing sales and shifting its product mix toward savory snacks, though margins are under pressure. PepsiCo trades at a lower valuation (forward P/E of 17.2x), and the author concludes it is the wiser long-term choice for consumer goods stability.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/01/colgate-palmolive-vs-pepsico-which-consumer-goods-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7201f3266022438113a8257d09aadf5818e1ddf5-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO",
-        "WMT"
-      ],
-      "all_tickers": [
-        "CL",
-        "KO",
-        "PEP",
-        "WMT",
-        "YUM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO",
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.487
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "772f190ddfedafda83e1eea3a2afa2bcf3a1ee25a77efed0c8e061a752b8ca95",
-      "published_at": "2026-12-01T16:28:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Can Ormat Technologies' Acquisition Strengthen Its Geothermal Growth?",
-      "summary": "In November 2026, Ormat Technologies agreed to acquire the Coso geothermal complex and related battery storage projects from Atlantica Sustainable Infrastructure for a base price of $340 million, with $265 million paid in cash at closing and three $25 million deferred annual payments. The Coso complex averaged 105 MW of net output in 2025, includes two contracted battery storage projects totaling 45 MW and 180 MWh, and holds geothermal leases for up to 470 MW of enhanced geothermal systems. The deal, expected to close around the end of Q1 2027, strengthens Ormat's California presence and supports its 2028 growth targets. The article notes ORA shares fell 22.7% over the past year, trade at a premium on forward price/sales, and carry a Zacks Rank #3 (Hold).",
-      "url": "https://www.zacks.com/stock/news/3038180/can-ormat-technologies-acquisition-strengthen-its-geothermal-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3038180",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/58/2932.jpg",
-      "raw_tickers": [
-        "NEE"
-      ],
-      "all_tickers": [
-        "BEP",
-        "BEPH",
-        "BEPI",
-        "BEPJ",
-        "BEPpA",
-        "NEE",
-        "NEEpN",
-        "NEEpS",
-        "NEEpT",
-        "NEEpU",
-        "NEEpV",
-        "NEEpW",
-        "ORA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NEE"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9237
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "834965e78e5ce47ccc070636e119921f0c14712e6676469ec2c59928ad1a88d4",
-      "published_at": "2026-12-01T15:45:02Z",
-      "source": "The Motley Fool",
-      "title": "Looking For a Sector That's Less Volatile Than Energy and Tech? Try This One.",
-      "summary": "Healthcare stocks have outperformed the broader market in 2026 with lower volatility than energy and technology. Tech (XLK) is up 9.3% YTD but has 51.9% volatility amid AI-trade swings, and energy (XLE) is up 35% YTD with 29.1% volatility tied to Persian Gulf conflict. Healthcare (XLV) is up 19% YTD with 22.7% volatility, below the S&P 500's 26.6%. Major drug makers such as Eli Lilly, Johnson & Johnson, AbbVie, and Merck have gained 31-34% YTD, and healthcare is viewed as a defensive sector that can also offer growth. The author recommends the State Street Health Care ETF as a starting point.",
-      "url": "https://www.fool.com/investing/2026/12/01/looking-for-a-sector-thats-less-volatile-than-energy-and-tech-try-this-one/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa1b1b8abea4eaac905cdcf29c512a130fc0c7a8b-1280x961.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "ABBV",
-        "JNJ",
-        "LLY",
-        "MRK",
-        "XLE",
-        "XLK",
-        "XLV"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9177
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "cd9c9d833cc86ee11c7a16f273a90b8a356ed571b876c4ce39415d530881d7ab",
-      "published_at": "2026-12-01T15:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Walmart Canada lance sa campagne annuelle « Créez de p’tits miracles » au profit du Children’s Miracle Network",
-      "summary": "From November 26 to December 24, 2026, Walmart Canada and the Children's Miracle Network (CMN) invite customers to donate at checkout, in stores or on Walmart.ca, to fund pediatric care at children's hospitals across Canada. All customer donations go to the children's hospital foundation closest to the donor. On Giving Tuesday, December 1, Walmart Canada will give $1 for each toy sold, up to $200,000. Walmart says that over 32 years, it, its associates, and customers have raised more than $250 million for children's hospital foundations, making it CMN's main corporate partner. The campaign highlights young patient ambassadors, such as two brothers from Strathroy, Ontario, who received robotic epilepsy surgery funded by donations.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413114/0/fr/walmart-canada-lance-sa-campagne-annuelle-cr%C3%A9ez-de-p-tits-miracles-au-profit-du-children-s-miracle-network.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/2098ebf6-0983-46f2-8989-a71b94ccd66a",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.794
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "43104545f0d5f7dde5965fd08db20c5a7591a0590f63be2a1e21e781d590a920",
-      "published_at": "2026-12-01T15:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Walmart Canada Launches Annual Spark a Miracle Campaign for Children’s Miracle Network",
-      "summary": "From November 26 to December 24, 2026, Walmart Canada and Children's Miracle Network invite customers to donate at checkout in stores or online to children's hospital foundations across Canada, with 100% of donations staying local. On Giving Tuesday, December 1, Walmart Canada will donate $1 from every toy sold, up to $200,000. Over more than 32 years, Walmart Canada and its customers have donated over $250 million to these foundations. The campaign highlights patient stories, such as brothers with epilepsy who now access robotic surgery at London Health Sciences Centre.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413114/0/en/walmart-canada-launches-annual-spark-a-miracle-campaign-for-children-s-miracle-network.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/2098ebf6-0983-46f2-8989-a71b94ccd66a",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8408
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "32a62317a6d15957b4b4ce27bddaf82c04c48cd36447bfbd2e8bb05bbd19703f",
-      "published_at": "2026-12-01T14:39:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Can Kimberly-Clark's Powering Care Model Revive Growth at Kenvue?",
-      "summary": "Kimberly-Clark (KMB) is using its innovation-led Powering Care strategy to drive growth across the combined portfolio following its Kenvue acquisition. Science-backed products and targeted marketing aim to expand geographic reach and household penetration, with above-category growth targeted from year two of integration. Kimberly-Clark shares rose 0.8% over the past year versus an industry gain of 13%, and it trades at a lower forward P/E (15.25) than peers Colgate-Palmolive and Procter & Gamble, though consensus expects a nearly 9% EPS decline. The company holds a Zacks Rank #3 (Hold).",
-      "url": "https://www.zacks.com/stock/news/3038095/can-kimberly-clark-s-powering-care-model-revive-growth-at-kenvue?cid=CS-ZC-FT-analyst_blog|quick_take-3038095",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3a/878.jpg",
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "CL",
-        "KMB",
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8127
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "04133f19c406bf1b4c46be818abb5bad5ac8955d3710724e25dccb97f4546863",
-      "published_at": "2026-12-01T14:18:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Chevron Starts Drilling in Namibia as Offshore Activity Surges",
-      "summary": "Chevron has begun drilling the Nabba-1X exploration well in PEL 90 in Namibia's Orange Basin using the Stena Forth drillship, as part of a broader multi-well African exploration program. The company's affiliate also agreed to acquire Trago Energy's 10% stake in PEL 90 for $11 million upfront plus milestone payments. Meanwhile, TotalEnergies plans a final investment decision on its Venus project by end-2026, with estimated capacity of about 160,000 barrels per day, supporting Namibia's goal of oil production by 2030. Although Nabba-1X's commercial potential is unproven, success would expand Chevron's upstream resource base.",
-      "url": "https://www.zacks.com/stock/news/3038068/chevron-starts-drilling-in-namibia-as-offshore-activity-surges?cid=CS-ZC-FT-analyst_blog|company_news_energy_sector-3038068",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/73/63.jpg",
-      "raw_tickers": [
-        "CVX"
-      ],
-      "all_tickers": [
-        "CVX",
-        "SHEL",
-        "TTE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CVX"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8555
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "f91273abd8790ced30d0b18afc62fa858f1f1986fe5550c4ff876ab1652ff599",
-      "published_at": "2026-12-01T14:08:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Can PepsiCo's Cost-Cutting Drive Revive Stalled Profit Growth?",
-      "summary": "PepsiCo is accelerating cost reductions through automation, digitalization, network standardization, and asset rationalization, and it is targeting corporate overhead and redundancies. Organic revenue grew 3.1% in Q3 2026, but rising input costs, an unfavorable sales mix, and weak North American performance led management to lower its earnings outlook. PepsiCo plans to reinvest savings in marketing and innovation, which could delay profit recovery. Keurig Dr Pepper and The Coca-Cola Company are also using productivity gains to support profitability, with Keurig's U.S. Refreshment Beverages operating income up 8.3% and Coca-Cola's margins expanding in Q3 2026. PEP trades at a forward P/E of 16.58X versus an industry average of 20.58X, and carries a Zacks Rank #4 (Sell).",
-      "url": "https://www.zacks.com/stock/news/3038062/can-pepsico-s-cost-cutting-drive-revive-stalled-profit-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3038062",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/40/102.jpg",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "KDP",
-        "KO",
-        "PEP"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.5069
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "72ebb183cae36839829114e4adf08534f4f01ff8da317cff5a7a068a4fef74c0",
-      "published_at": "2026-12-01T14:00:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Beyond November's Market Rout: 3 Bank Stocks to Keep an Eye On",
-      "summary": "U.S. equities, including bank stocks, sold off in November 2026 on persistent inflation, expected Fed rate hikes, tech valuation concerns, and credit-quality worries, which were amplified by the collapse of United Fidelity Bank. The article argues that the selloff gives investors a chance to reassess fundamentally strong banks. Bank of America, JPMorgan Chase, and Morgan Stanley are highlighted for their diversified operations, deposit franchises, capital strength, and growth drivers: BAC's net interest income growth, JPM's lending and investment banking leadership, and MS's expanding wealth management. The article cautions that elevated expenses, credit quality, and capital markets uncertainty warrant care.",
-      "url": "https://www.zacks.com/stock/news/3038057/beyond-november-s-market-rout-3-bank-stocks-to-keep-an-eye-on?cid=CS-ZC-FT-analyst_blog|investment_ideas-3038057",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b6/2622.jpg",
-      "raw_tickers": [
-        "BAC",
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "BAC",
-        "BACpB",
-        "BACpE",
-        "BACpK",
-        "BACpL",
-        "BACpM",
-        "BACpN",
-        "BACpO",
-        "BACpP",
-        "BACpQ",
-        "BACpS",
-        "BMLpG",
-        "BMLpH",
-        "BMLpJ",
-        "BMLpL",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "MERpK",
-        "MS",
-        "MSpA",
-        "MSpE",
-        "MSpF",
-        "MSpI",
-        "MSpK",
-        "MSpL",
-        "MSpO",
-        "MSpP",
-        "MSpQ",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC",
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5596
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "d73295ed046d6866ec31065a1e41b1af42e2da61322ede080fdfddbc1add8f62",
-      "published_at": "2026-12-01T14:00:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Coca-Cola's Price/Mix Growth Slows: Is Pricing Power Fading?",
-      "summary": "Coca-Cola's third-quarter 2026 price/mix rose just 1% as unfavorable mix offset 4 points of underlying pricing, while unit case volume grew 5% and organic revenue rose 7%. The company is balancing affordable single-serve packaging in developing markets with premium offerings like Core Power and smartwater, and considers about two-thirds of Q3 mix headwinds manageable into 2027. PepsiCo and Keurig Dr Pepper face similar value-conscious consumer pressures, with pricing gains offset by volume weakness in some segments and promotional spending pressuring margins.",
-      "url": "https://www.zacks.com/stock/news/3038059/coca-cola-s-price-mix-growth-slows-is-pricing-power-fading?cid=CS-ZC-FT-analyst_blog|quick_take-3038059",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b0/524.jpg",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "KDP",
-        "KO",
-        "PEP"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.5802
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "b1e66dbf86572cd2ca5e60c55df2636ced5373ec0428db148029058ccc34260a",
-      "published_at": "2026-12-01T13:00:05Z",
-      "source": "Zacks Investment Research",
-      "title": "Pfizer Inc. (PFE) Is a Trending Stock: Facts to Know Before Betting on It",
-      "summary": "Pfizer (PFE) has appeared on a list of the most searched stocks, with shares down 6.8% over the past month versus a 3.2% decline in the Zacks S&P 500 composite. The current-quarter EPS consensus is $0.69, up 4.6% year over year, but the current-year EPS estimate of $3.02 implies a 6.2% decline. Revenue estimates point to 0.9% growth this fiscal year and a 3% decline next year. Pfizer beat EPS and revenue estimates in the last reported quarter and has topped consensus EPS in each of the trailing four quarters. It is rated Zacks Rank #3 (Hold), suggesting in-line near-term performance, and receives a Value grade of B, indicating a discount to peers.",
-      "url": "https://www.zacks.com/stock/news/3037838/pfizer-inc-pfe-is-a-trending-stock-facts-to-know-before-betting-on-it?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3037838",
-      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default111.jpg",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9534
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "2228c2e593805d09e22e4e6d5aaa7aecc80787ad6d7e64c6ad9a82e4c1a24600",
-      "published_at": "2026-12-01T13:00:05Z",
-      "source": "Zacks Investment Research",
-      "title": "Procter & Gamble Company (The) (PG) Is a Trending Stock: Facts to Know Before Betting on It",
-      "summary": "Procter & Gamble (PG) has drawn attention from Zacks.com visitors, with shares up 5.8% over the past month versus a -3.2% decline for the Zacks S&P 500 composite. Current-quarter EPS consensus of $1.81 is down 3.7% year over year, while the current fiscal year ($6.99, +1.5%) and next fiscal year ($7.41, +6.1%) estimates are unchanged. Revenue estimates point to modest growth (+2.8% for the quarter, +3.2% and +2.7% for the next two fiscal years). P&G beat EPS estimates in each of the last four quarters and topped revenue estimates twice. It holds a Zacks Rank #3 (Hold), suggesting in-line near-term performance, and receives a D Zacks Value Style Score, indicating a premium valuation relative to peers.",
-      "url": "https://www.zacks.com/stock/news/3037842/procter-gamble-company-the-pg-is-a-trending-stock-facts-to-know-before-betting-on-it?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks_v1-3037842",
-      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default86.jpg",
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.6294
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "fee28c8341801725185818d97f2549b2ac78fd23b5a5f89b1778c528d33dfc0a",
-      "published_at": "2026-12-01T12:50:00Z",
-      "source": "Zacks Investment Research",
-      "title": "CVS Expects Weak Health Services Earnings in 2027: Can Growth Return?",
-      "summary": "CVS Health expects its Health Services segment to generate adjusted operating income of at least $7 billion in 2027, which management views as a trough year before a return to growth. Headwinds include continued pressure on the 340B business, a less robust selling season, and health plan client membership attrition. Support comes from specialty pharmacy growth and improvements in Health Care Delivery. Q3 2026 segment adjusted operating income rose nearly 3% to $2.1 billion. Peers Cigna's Evernorth and UnitedHealth's Optum showed mixed results, and CVS shares have lagged the S&P 500 over the past six months.",
-      "url": "https://www.zacks.com/stock/news/3037806/cvs-expects-weak-health-services-earnings-in-2027-can-growth-return?cid=CS-ZC-FT-analyst_blog|quick_take-3037806",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/41/899.jpg",
-      "raw_tickers": [
-        "UNH"
-      ],
-      "all_tickers": [
-        "CI",
-        "CVS",
-        "UNH"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "UNH"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9499
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "123fbbb74ad904b1ba4fce546e2cfe26869ce6c4829ca35b565aaa7defa449d7",
-      "published_at": "2026-12-01T11:01:00Z",
-      "source": "Zacks Investment Research",
-      "title": "JPMorgan Tops FSB's G-SIB List: What Does It Mean for Investors?",
-      "summary": "The Financial Stability Board's 2026 G-SIB list keeps JPMorgan as the only bank in Bucket 4, with a 2.5% capital buffer, while Bank of America, Citigroup and HSBC stay in Bucket 3 at 2%. JPMorgan's 14% CET1 ratio comfortably exceeds its 11.5% requirement, and its returns and dividend increase support its position. However, its U.S. G-SIB surcharge is expected to rise to 5.5% by 2028, potentially constraining lending, buybacks and returns on equity. Shares have fallen 9.5% over three months, the stock trades above the industry average on price-to-tangible book, and the Zacks Rank is #3 (Hold).",
-      "url": "https://www.zacks.com/stock/news/3037722/jpmorgan-tops-fsb-s-g-sib-list-what-does-it-mean-for-investors?cid=CS-ZC-FT-analyst_blog|quick_take-3037722",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/24/1352.jpg",
-      "raw_tickers": [
-        "BAC",
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "BAC",
-        "BACpB",
-        "BACpE",
-        "BACpK",
-        "BACpL",
-        "BACpM",
-        "BACpN",
-        "BACpO",
-        "BACpP",
-        "BACpQ",
-        "BACpS",
-        "BMLpG",
-        "BMLpH",
-        "BMLpJ",
-        "BMLpL",
-        "C",
-        "CpN",
-        "CpR",
-        "HSBC",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "MERpK",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC",
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9566
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "064694f9cd1e56e4b77a84a1493b5a34b5b3a3bbbf54a08c5543dfe38ce12d10",
-      "published_at": "2026-12-01T10:42:01Z",
-      "source": "The Motley Fool",
-      "title": "Prediction: $1,000 Invested in Archer Aviation Near $3 Will Be Worth This Much in 10 Years",
-      "summary": "Archer Aviation and other eVTOL stocks have slumped in 2026 as FAA certification delays, rising interest rates, United Airlines' cautionary comments on airport air-taxi shuttles, and funding concerns pushed out earnings and free cash flow expectations. Wall Street consensus expects no Archer free cash flow until 2030, with 2030 FCF estimates cut from $385 million to $81 million and 2026 EBITDA losses widening. Long-term value hinges on FAA type certification, commercial launch, third-party sales, and cost reduction in phase one, then autonomous eVTOL development (led by the planned Wisk acquisition from Boeing, which would make Boeing Archer's largest shareholder) in phase two. Analyst FCF estimates for 2036 range from $740 million (bear case, about six-fold return at 20x FCF) to $2.3 billion (bull case, about 18-fold), assuming no dilution. The author calls it a high-risk, high-reward investment that can fit in a diversified portfolio and advises tracking milestones rather than relying on long-term estimates.",
-      "url": "https://www.fool.com/investing/2026/12/01/prediction-1000-invested-in-archer-aviation-near-3-will-be-worth-this-much-in-10-years/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F8d19524f6ac329b30760e88e1a01ad8979481b93-1920x1242.png&w=1200&op=resize",
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "ACHR",
-        "BA",
-        "BApA",
-        "JOBY",
-        "UAL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8649
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7db6d2cdf57d60b6f692fcea0adc4309652e0cbdd9b264964434e9d47ce30a58",
-      "published_at": "2026-12-01T08:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "RQ Bio Appoints Dr Elaine Thomas as Head of R&D to Advance Lead Programme RQB01 into Clinical Development for Flu Prevention",
-      "summary": "RQ Bio, a UK-based private biotechnology company developing long-acting antibodies to prevent influenza in high-risk and immunocompromised people, has appointed Dr Elaine Thomas as Head of Research & Development. She has over 20 years of respiratory virology and antiviral experience, most recently as Senior Director, Virology at Pfizer. She will work with Chief Scientific Officer Prof. Paul Kellam to advance lead programme RQB01 into the clinic. The appointment follows a $115 million Series A financing and the recent hiring of Dr Gavin Koh as Chief Medical Officer.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412624/0/en/rq-bio-appoints-dr-elaine-thomas-as-head-of-r-d-to-advance-lead-programme-rqb01-into-clinical-development-for-flu-prevention.html",
-      "image_url": "https://ml-eu.globenewswire.com/Resource/Download/2b717219-1f2d-43b2-8ad0-fee2ffa21b1f",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "AZN",
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8218
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ed4ce9889dfd5a83d2a3b35c029ad44ba5779ad5cf7ed297d3801cdbb6d351dd",
-      "published_at": "2026-12-01T06:32:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Abercrombie & Fitch and YETI have been highlighted as Zacks Bull and Bear of the Day",
-      "summary": "Zacks Equity Research named Abercrombie & Fitch its Bull of the Day, citing a third-quarter earnings and revenue beat, raised full-year guidance, large buybacks, and rising estimates. It named YETI its Bear of the Day after a revenue miss, cut guidance, rising inventory, and falling estimates. The article also covers Oklo's nuclear fuel recycling strategy, Entergy's nuclear and power-demand expansion, and NextEra Energy's nuclear restart and proposed Dominion merger.",
-      "url": "https://www.zacks.com/stock/news/3037656/abercrombie-fitch-and-yeti-have-been-highlighted-as-zacks-bull-and-bear-of-the-day?cid=CS-ZC-FT-press_releases-3037656",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/0b/417.jpg",
-      "raw_tickers": [
-        "NEE"
-      ],
-      "all_tickers": [
-        "ANF",
-        "ETR",
-        "NEE",
-        "NEEpN",
-        "NEEpS",
-        "NEEpT",
-        "NEEpU",
-        "NEEpV",
-        "NEEpW",
-        "OKLO",
-        "YETI"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NEE"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9244
       },
       "sentiment_model": "ProsusAI/finbert"
     }
