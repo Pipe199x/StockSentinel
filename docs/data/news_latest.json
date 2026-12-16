@@ -1,7 +1,79 @@
 {
-  "as_of": "2026-12-16T00:07:14.839327+00:00",
+  "as_of": "2026-12-16T05:56:23.487212+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-145358967",
+      "published_at": "2026-12-16T03:01:42Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure",
+      "summary": "Microsoft President Brad Smith has cautioned that AI-related cyber incidents could disrupt essential services, such as water and electricity, within the next 60 days.",
+      "url": "https://goachronicle.com/microsoft-warns-ai-could-disrupt-water-food-and-power-systems-within-60-days/",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9498
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145355837",
+      "published_at": "2026-12-16T01:01:40Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Names Savannah Technical College 2026 Neighborhood Builders Awardee",
+      "summary": "Bank of America selected Savannah Technical College as its 2026 Neighborhood Builders awardee in Savannah, providing a $100,000 grant to support workforce development.",
+      "url": "https://savannahceo.com/news/2026/12/bank-america-invests-workforce-development-savannah-tech-2026-neighborhood-builders-award/",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8818
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145355833",
+      "published_at": "2026-12-16T01:01:31Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Releases Security Update for Internet Information Services (IIS)",
+      "summary": "Microsoft has issued a security update to address a vulnerability in its Internet Information Services (IIS) web server software.",
+      "url": "https://www.barchart.com/story/news/9297266/microsoft-releases-update-to-address-its-second-security-flaw-in-a-week-what-all-the-issues-mean-for-msft-stock",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5403
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-145355418",
       "published_at": "2026-12-16T00:02:00Z",
