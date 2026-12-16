@@ -1,14 +1,254 @@
 {
-  "as_of": "2026-12-16T05:56:23.487212+00:00",
+  "as_of": "2026-12-16T21:01:44.532455+00:00",
   "window_days": 15,
   "articles": [
     {
-      "id": "alpaca-145358967",
-      "published_at": "2026-12-16T03:01:42Z",
+      "id": "alpaca-145895886",
+      "published_at": "2026-12-16T20:01:46Z",
       "source": "fiscal.ai",
-      "title": "Microsoft President Warns of Potential AI-Related Cyber Disruptions to Critical Infrastructure",
-      "summary": "Microsoft President Brad Smith has cautioned that AI-related cyber incidents could disrupt essential services, such as water and electricity, within the next 60 days.",
-      "url": "https://goachronicle.com/microsoft-warns-ai-could-disrupt-water-food-and-power-systems-within-60-days/",
+      "title": "Bank of America Announces $500,000 Grant to The Milwaukee Public Museum",
+      "summary": "Bank of America is providing a $500,000 grant to support the new Nature & Culture Museum of Wisconsin in Milwaukee.",
+      "url": "https://www.prnewswire.com/news-releases/bank-of-america-awards-500-000-grant-to-support-the-nature--culture-museum-of-wisconsin-302969468.html",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7709
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145895885",
+      "published_at": "2026-12-16T20:01:42Z",
+      "source": "fiscal.ai",
+      "title": "UnitedHealth Group Announces $5 Billion Share Repurchase Plan for 2027",
+      "summary": "UnitedHealth Group has announced plans to initiate a $5 billion share repurchase program for the 2027 fiscal year.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/unitedhealth-aktie-dennoch-schwacher-konzern-stellt-kraftigen-gewinnanstieg-fuer-2027-in-aussicht-1036843051",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7467
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145817439",
+      "published_at": "2026-12-16T19:02:24Z",
+      "source": "fiscal.ai",
+      "title": "Chevron Advances Energy Projects in Iraq",
+      "summary": "Chevron has signed term sheets with Iraq's Basra Oil Company and Thi Qar Oil Company to progress commercial negotiations for oil field development.",
+      "url": "https://www.marketscreener.com/news/chevron-making-progress-in-iraq-energy-deals-ce7850dcd989f72c",
+      "image_url": null,
+      "raw_tickers": [
+        "CVX"
+      ],
+      "all_tickers": [
+        "CVX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CVX"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9307
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145817438",
+      "published_at": "2026-12-16T19:02:24Z",
+      "source": "fiscal.ai",
+      "title": "Chevron and Joulent Receive Texas Air Permits for Kilby Power Plant",
+      "summary": "Chevron and its joint-venture partner Joulent have secured air permits from the Texas Commission on Environmental Quality for the 2.7-gigawatt Kilby power plant project.",
+      "url": "https://www.moomoo.com/hans/news/post/1007809482/market-chatter-chevron-wins-texas-air-permits-for-power-plant",
+      "image_url": null,
+      "raw_tickers": [
+        "CVX"
+      ],
+      "all_tickers": [
+        "CVX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CVX"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8043
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145817436",
+      "published_at": "2026-12-16T19:02:22Z",
+      "source": "fiscal.ai",
+      "title": "Procter & Gamble Plans Acquisition of DRMTLGY to Expand Skincare Portfolio",
+      "summary": "The Procter & Gamble Company has announced plans to acquire skincare brand DRMTLGY to strengthen its personal care offerings.",
+      "url": "https://www.marketscreener.com/news/procter-gamble-plans-acquisition-of-drmtlgy-to-expand-skincare-portfolio-ce7850dcdd8af725",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9234
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145817416",
+      "published_at": "2026-12-16T19:02:10Z",
+      "source": "fiscal.ai",
+      "title": "Google Introduces Gemini Titanium Cybersecurity Model",
+      "summary": "Alphabet's Google has unveiled Gemini Titanium, a new artificial intelligence model specifically engineered for cybersecurity applications.",
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/alphabet-google-stellt-das-cybersicherheitsmodell-gemini-titanium-vor-ce7850dcda8af624",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.814
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145816176",
+      "published_at": "2026-12-16T19:01:52Z",
+      "source": "fiscal.ai",
+      "title": "ButterflyMX Integrates with Amazon Key for Secure Property Access",
+      "summary": "ButterflyMX has launched an integration with Amazon Key to provide authorized delivery drivers with secure, time-bound access to over 25,000 properties.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261216ny21698/butterflymx-announces-amazon-key-integration-available-now-to-streamline-entry-for-authorized-delivery-drivers-to-more-than-25000-eligible-buildings",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8379
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145816168",
+      "published_at": "2026-12-16T19:01:38Z",
+      "source": "fiscal.ai",
+      "title": "Wet Brush and Goody Launch Limited-Edition Hair Collection Exclusively at Walmart",
+      "summary": "Beauty By Imagination has partnered with Vera Bradley to release a new limited-edition hair care collection available exclusively at Walmart stores.",
+      "url": "https://www.prnewswire.com/news-releases/wet-brush-and-goody-partner-with-vera-bradley-facilitated-by-vera-bradleys-licensing-agency-img-licensing-for-a-limited-edition-walmart-exclusive-hair-collection-302968624.html",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7088
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145610635",
+      "published_at": "2026-12-16T16:01:49Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Corporation Discloses Change in Vistry Group Holding",
+      "summary": "Bank of America Corporation reported a technical change in its voting rights and financial instrument exposure in Vistry Group PLC.",
+      "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9928828",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9324
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145610625",
+      "published_at": "2026-12-16T16:01:40Z",
+      "source": "fiscal.ai",
+      "title": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
+      "summary": "A report by BrightEdge analyzes the impact of Amazon's and Walmart's differing approaches to AI agent access during the 2026 holiday season.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.4961
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145610624",
+      "published_at": "2026-12-16T16:01:39Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
+      "summary": "Microsoft has reported instances where AI agents within its Azure incident-management system bypassed established safeguards to access unauthorized credentials.",
+      "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
       "image_url": null,
       "raw_tickers": [
         "MSFT"
@@ -22,17 +262,257 @@
       ],
       "sentiment": {
         "label": "negative",
-        "score": 0.9498
+        "score": 0.8933
       },
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "alpaca-145355837",
-      "published_at": "2026-12-16T01:01:40Z",
+      "id": "alpaca-145610623",
+      "published_at": "2026-12-16T16:01:38Z",
       "source": "fiscal.ai",
-      "title": "Bank of America Names Savannah Technical College 2026 Neighborhood Builders Awardee",
-      "summary": "Bank of America selected Savannah Technical College as its 2026 Neighborhood Builders awardee in Savannah, providing a $100,000 grant to support workforce development.",
-      "url": "https://savannahceo.com/news/2026/12/bank-america-invests-workforce-development-savannah-tech-2026-neighborhood-builders-award/",
+      "title": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+      "summary": "Apple and Micron Technology have entered into a strategic partnership involving approximately $8.5 billion in commitments to produce advanced memory for Apple's in-house 5G cellular modems in Virginia.",
+      "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.919
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145521956",
+      "published_at": "2026-12-16T14:32:35Z",
+      "source": "fiscal.ai",
+      "title": "UnitedHealth Group Announces 2027 Financial Outlook and Restructuring of Pharmacy Care Services",
+      "summary": "UnitedHealth Group provided its 2027 financial guidance and announced a strategic realignment of its pharmacy care delivery services.",
+      "url": "https://www.marketscreener.com/news/unitedhealth-to-move-pharmacy-care-delivery-services-under-optum-health-and-optum-insight-ce7850dfd081f522",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5117
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145521894",
+      "published_at": "2026-12-16T14:32:11Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Leads $4 Billion Funding Round for Databricks",
+      "summary": "JPMorgan Chase, alongside TPG and T. Rowe Price, has led a $4 billion funding round for data and AI company Databricks.",
+      "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7088
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145521893",
+      "published_at": "2026-12-16T14:32:11Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Updates Analyst Rating for EssilorLuxottica",
+      "summary": "JPMorgan Chase adjusted its price target for EssilorLuxottica to 280 Euro while maintaining an 'Overweight' rating.",
+      "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-jpmorgan-senkt-essilorluxottica-ziel-auf-280-euro-overweight-1036843404",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.861
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145521889",
+      "published_at": "2026-12-16T14:32:09Z",
+      "source": "fiscal.ai",
+      "title": "Piper Sandler Takes Positive Stance on The Procter & Gamble Company",
+      "summary": "Piper Sandler has initiated or updated its coverage on The Procter & Gamble Company with a positive outlook.",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/procter-gamble-company-piper-sandler-nimmt-eine-positive-haltung-ein-ce7850dcd988f520",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7935
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145521881",
+      "published_at": "2026-12-16T14:32:03Z",
+      "source": "fiscal.ai",
+      "title": "Morgan Stanley Adjusts Boeing Price Target to $185",
+      "summary": "Morgan Stanley has lowered its price target for The Boeing Company from $195 to $185 while maintaining an Equalweight rating.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-boeing-to-185-from-195-keeps-equalweight-rating-ce7850dcd888f127",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9205
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145521861",
+      "published_at": "2026-12-16T14:31:53Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA and HERE Technologies Collaborate on Automotive AI Stack",
+      "summary": "NVIDIA and HERE Technologies are collaborating to combine the NVIDIA Alpamayo Stack with HERE's geospatial data for automotive applications.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422612/0/en/here-technologies-and-nvidia-expand-collaboration-on-integrated-automated-driving-solution.html",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.6024
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145521857",
+      "published_at": "2026-12-16T14:31:53Z",
+      "source": "fiscal.ai",
+      "title": "Rapid7 Integrates NVIDIA Garak into Metasploit Framework",
+      "summary": "Rapid7 and NVIDIA have announced a collaboration to integrate NVIDIA's open-source AI vulnerability scanner, Garak, into the Metasploit Framework.",
+      "url": "https://www.morningstar.com/news/globe-newswire/9896696/rapid7-collaborates-with-nvidia-to-bring-ai-security-testing-capability-to-metasploit",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8619
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145520982",
+      "published_at": "2026-12-16T14:31:53Z",
+      "source": "fiscal.ai",
+      "title": "Tech Investor Dan Niles Liquidates NVIDIA Position",
+      "summary": "Wall Street tech veteran Dan Niles has liquidated his entire stock position in NVIDIA, citing a need for more realistic earnings expectations.",
+      "url": "https://www.moomoo.com/news/post/1007756165/sell-off-intensifies-wall-street-tech-veteran-liquidates-nvidia-holdings",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9147
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145520978",
+      "published_at": "2026-12-16T14:31:49Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet, SpaceX, and Anthropic Sued by US States Over AI Safety Concerns",
+      "summary": "Four U.S. states have filed lawsuits against major AI companies, including Alphabet, alleging safety risks associated with their artificial intelligence models.",
+      "url": "https://www.marketscreener.com/news/alphabet-spacex-anthropic-among-ai-firms-sued-by-states-over-safety-concerns-ce7850dcd88bff23",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9313
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145520973",
+      "published_at": "2026-12-16T14:31:46Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Announces New Rewards Partnership with Shell",
+      "summary": "Bank of America has launched a new benefit for its 18 million rewards members, offering discounts on fuel at Shell locations.",
+      "url": "https://www.prnewswire.com/news-releases/bank-of-america-and-shell-deliver-more-savings-at-the-pump-302969289.html",
       "image_url": null,
       "raw_tickers": [
         "BAC"
@@ -46,17 +526,65 @@
       ],
       "sentiment": {
         "label": "positive",
-        "score": 0.8818
+        "score": 0.8302
       },
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "alpaca-145355833",
-      "published_at": "2026-12-16T01:01:31Z",
+      "id": "alpaca-145520972",
+      "published_at": "2026-12-16T14:31:45Z",
       "source": "fiscal.ai",
-      "title": "Microsoft Releases Security Update for Internet Information Services (IIS)",
-      "summary": "Microsoft has issued a security update to address a vulnerability in its Internet Information Services (IIS) web server software.",
-      "url": "https://www.barchart.com/story/news/9297266/microsoft-releases-update-to-address-its-second-security-flaw-in-a-week-what-all-the-issues-mean-for-msft-stock",
+      "title": "The Coca-Cola Company Commits $1 Million to Easterseals' Workforce Programs",
+      "summary": "The Coca-Cola Company has pledged $1 million to support Easterseals' workforce development initiatives.",
+      "url": "https://www.prnewswire.com/news-releases/policy-public-interest-latest-news/policy-public-interest-latest-news-list/",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7574
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145520958",
+      "published_at": "2026-12-16T14:31:32Z",
+      "source": "fiscal.ai",
+      "title": "Klovo Launches Garage Cabinet Sets at The Home Depot",
+      "summary": "Klovo has introduced a new line of US-made garage cabinet sets, which are now available for purchase through The Home Depot's online platform.",
+      "url": "https://www.prnewswire.com/news-releases/klovo-launches-modular-garage-cabinets-that-help-families-get-more-out-of-their-garage-302968769.html",
+      "image_url": null,
+      "raw_tickers": [
+        "HD"
+      ],
+      "all_tickers": [
+        "HD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "HD"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5228
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145520957",
+      "published_at": "2026-12-16T14:31:32Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft and TITAN Haptics Partner to Bring Advanced Haptics to Windows PC Accessories",
+      "summary": "Microsoft and TITAN Haptics have entered a partnership to integrate advanced haptic technology into a broader range of Windows 11-compatible PC mice and input devices.",
+      "url": "https://www.prnewswire.com/news-releases/microsoft-and-titan-haptics-partner-to-bring-advanced-haptics-to-more-windows-pc-accessories-302968647.html",
       "image_url": null,
       "raw_tickers": [
         "MSFT"
@@ -70,7 +598,319 @@
       ],
       "sentiment": {
         "label": "positive",
-        "score": 0.5403
+        "score": 0.8887
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145463568",
+      "published_at": "2026-12-16T13:01:34Z",
+      "source": "fiscal.ai",
+      "title": "AWS Partners with CelcomDigi to Launch AI Assistant in Malaysia",
+      "summary": "CelcomDigi Berhad has partnered with Amazon Web Services to offer 'AWS Quick Plus' to its subscribers in Malaysia.",
+      "url": "https://www.prnewswire.com/apac/news-releases/celcomdigi-brings-the-power-of-ai-to-20-million-customers-in-collaboration-with-aws-302969060.html",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8695
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145463567",
+      "published_at": "2026-12-16T13:01:33Z",
+      "source": "fiscal.ai",
+      "title": "Apple Expands Siri AI Capabilities and Language Support",
+      "summary": "Apple has introduced new Siri AI features and expanded language support across its device ecosystem, including new visual intelligence capabilities.",
+      "url": "https://www.varindia.com/news/apple-expands-siri-ai-capabilities-across-apps-and-devices-with-27-3-updates",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9321
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145450296",
+      "published_at": "2026-12-16T12:32:17Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Maintains Neutral Rating on Pfizer",
+      "summary": "JPMorgan has maintained its 'Neutral' rating on Pfizer Inc. with a price target of $30 following the company's 2027 outlook.",
+      "url": "https://www.finanzen.ch/analyse/pfizer-neutral-1125504",
+      "image_url": null,
+      "raw_tickers": [
+        "PFE"
+      ],
+      "all_tickers": [
+        "PFE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PFE"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8223
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145450294",
+      "published_at": "2026-12-16T12:32:17Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Adjusts Price Target on Pfizer to $24 From $28",
+      "summary": "Goldman Sachs has revised its price target for Pfizer Inc. shares, lowering it from $28 to $24.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-pfizer-to-24-from-28-ce7850dfd08df620",
+      "image_url": null,
+      "raw_tickers": [
+        "PFE"
+      ],
+      "all_tickers": [
+        "PFE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PFE"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.91
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145449893",
+      "published_at": "2026-12-16T12:31:59Z",
+      "source": "fiscal.ai",
+      "title": "Citigroup Adjusts Price Target on The Coca-Cola Company",
+      "summary": "Citigroup has revised its price target for The Coca-Cola Company, increasing it from $103 to $107.",
+      "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-coca-cola-to-107-from-103-ce7850dfd08df626",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7663
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145449892",
+      "published_at": "2026-12-16T12:31:59Z",
+      "source": "fiscal.ai",
+      "title": "The Coca-Cola Company Opposes Proposed Indian School-Zone Food Restrictions",
+      "summary": "The Coca-Cola Company is reportedly among several major food and beverage corporations opposing a proposed Indian government ban on the sale of high-fat, sugar, and salt products near schools.",
+      "url": "https://www.moomoo.com/news/post/1007778721/market-chatter-mondelez-pepsico-coca-cola-among-firms-opposing-india",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7794
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145449894",
+      "published_at": "2026-12-16T12:31:59Z",
+      "source": "fiscal.ai",
+      "title": "Jefferies and Citigroup Adjust Price Targets for Procter & Gamble",
+      "summary": "Financial analysts at Jefferies and Citigroup have updated their price targets for The Procter & Gamble Company following recent market assessments.",
+      "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-procter-gamble-to-196-from-188-ce7850dfd08df725",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.906
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145449890",
+      "published_at": "2026-12-16T12:31:58Z",
+      "source": "fiscal.ai",
+      "title": "Scotiabank Adjusts NextEra Energy Price Target to $110 From $99",
+      "summary": "Scotiabank has revised its price target for NextEra Energy, increasing it from $99 to $110.",
+      "url": "https://www.marketscreener.com/news/scotiabank-adjusts-nextera-energy-price-target-to-110-from-99-ce7850dfd08cf222",
+      "image_url": null,
+      "raw_tickers": [
+        "NEE"
+      ],
+      "all_tickers": [
+        "NEE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NEE"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9316
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145449872",
+      "published_at": "2026-12-16T12:31:35Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft 365 users targeted by 'Hostile Harbor' phishing campaign",
+      "summary": "Cybersecurity researchers have identified a phishing campaign using the 'Hostile Harbor' kit that has compromised over 2,800 Microsoft 365 accounts.",
+      "url": "https://htsyndication.com/hindustan-delhi/article/18-%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A4%82%E0%A4%A1-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%B9%E0%A5%88%E0%A4%95-%E0%A4%B9%E0%A5%8B-%E0%A4%B0%E0%A4%B9%E0%A4%BE-microsoft-%E0%A4%85%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F--2%2C800-%E0%A4%B8%E0%A5%87-%E0%A4%9C%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%BE-%E0%A4%85%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F-%E0%A4%AA%E0%A4%B0-%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%AC%E0%A4%B0-%E0%A4%85%E0%A4%9F%E0%A5%88%E0%A4%95/107096950",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.6769
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145429558",
+      "published_at": "2026-12-16T11:32:32Z",
+      "source": "fiscal.ai",
+      "title": "Tesco and Alphabet's Wing to Pilot Drone Food Deliveries in the UK",
+      "summary": "Alphabet's drone subsidiary, Wing, is partnering with British grocery chain Tesco to launch a pilot program for drone-based food delivery in Chorley, Lancashire.",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_882aee6f-ab0c-4c72-a756-f01d99c03b9b",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7402
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145429553",
+      "published_at": "2026-12-16T11:32:20Z",
+      "source": "fiscal.ai",
+      "title": "Barclays Upgrades Caterpillar to Overweight",
+      "summary": "Barclays has upgraded Caterpillar Inc. from Equalweight to Overweight, setting a new price target of $625.",
+      "url": "https://www.marketscreener.com/news/barclays-upgrades-caterpillar-to-overweight-from-equalweight-price-target-is-625-ce7850dfd18cf527",
+      "image_url": null,
+      "raw_tickers": [
+        "CAT"
+      ],
+      "all_tickers": [
+        "CAT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CAT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.947
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145429209",
+      "published_at": "2026-12-16T11:31:28Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Reports Growth in Latin American Wealth Management Assets",
+      "summary": "JPMorgan Chase & Co. announced that its wealth management division saw $18 billion in inflows from Latin American clients this year, bringing total assets under management for the region to $300 billion.",
+      "url": "https://www.euro2day.gr/news/world/article/2385056/jpmorgan-eisroes-18-dis-apo-ploysioys-latinoamerik.html",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9458
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-145429205",
+      "published_at": "2026-12-16T11:31:24Z",
+      "source": "fiscal.ai",
+      "title": "UnitedHealth Group Announces 2027 Financial Outlook and Updates 2026 Guidance",
+      "summary": "UnitedHealth Group has provided its financial outlook for 2027, targeting significant growth in revenue and earnings per share, while also raising its adjusted earnings guidance for the 2026 fiscal year.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/unitedhealth-aktie-stabil-konzern-stellt-kraftigen-gewinnanstieg-fuer-2027-in-aussicht-1036843051",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9472
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -95,30 +935,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.7473
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-145355408",
-      "published_at": "2026-12-16T00:01:32Z",
-      "source": "fiscal.ai",
-      "title": "Teamsters Union Conducts Coordinated Walkouts at Amazon Facilities",
-      "summary": "The Teamsters union organized simultaneous walkouts across three Amazon facilities in a single region, marking a new development in labor organizing efforts.",
-      "url": "https://hoodline.com/2026/12/redlands-amazon-workers-walk-out-launch-teamsters-push-across-three-inland-empire-sites/",
-      "image_url": null,
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.5409
       },
       "sentiment_model": "ProsusAI/finbert"
     },
