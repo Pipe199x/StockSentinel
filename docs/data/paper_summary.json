@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "started": "2026-11-11",
   "config_hash": "96cc134804aa",
   "counts": {
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.005767294318588578,
+  "total_return": -0.006022997931292018,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -72,39 +72,43 @@
     },
     {
       "date": "2026-12-03",
-      "equity": 0.994902793137662
+      "equity": 0.995081162461353
     },
     {
       "date": "2026-12-04",
-      "equity": 0.9953145289315202
+      "equity": 0.9954928982552113
     },
     {
       "date": "2026-12-07",
-      "equity": 0.994790299921642
+      "equity": 0.9949686692453331
     },
     {
       "date": "2026-12-08",
-      "equity": 0.9939457369959059
+      "equity": 0.9941241063195971
     },
     {
       "date": "2026-12-09",
-      "equity": 0.9942214041017254
+      "equity": 0.9943997734254166
     },
     {
       "date": "2026-12-10",
-      "equity": 0.9933167993761425
+      "equity": 0.9934948877600964
     },
     {
       "date": "2026-12-11",
-      "equity": 0.9933172101271242
+      "equity": 0.9934952985847204
     },
     {
       "date": "2026-12-14",
-      "equity": 0.9941243020731009
+      "equity": 0.9943025352314617
     },
     {
       "date": "2026-12-15",
-      "equity": 0.9942327056814114
+      "equity": 0.9944109582750859
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 0.993977002068708
     }
   ],
   "recent_closed": [
@@ -147,12 +151,12 @@
       "exit_date": "2026-12-10",
       "exit_price": 345.15,
       "exit_reason": "time",
-      "ret_gross": -0.0279381730914847,
-      "ret_net": -0.0289381730914847,
+      "ret_gross": -0.021376086877673894,
+      "ret_net": -0.022376086877673895,
       "published_utc": null,
       "config_hash": "f71882e35e28",
       "strategy_label": "V4",
-      "div_cash": 0.0
+      "div_cash": 2.33
     },
     {
       "ticker": "JPM",
@@ -278,7 +282,7 @@
       "closed": 5,
       "open": 0,
       "missed": 0,
-      "expected_value": -0.05816534187858176,
+      "expected_value": -0.05685292463581959,
       "win_rate": 0.2
     },
     {
@@ -308,35 +312,56 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.06131947440018932,
-    "backtest_expected_value": 0.0027997041621271833,
+    "backtest_sr_per_trade": 0.02531578015570211,
+    "backtest_expected_value": 7.34603615170186e-05,
     "backtest_cpcv_range": [
-      0.04180729965862937,
-      0.08752277886847452
+      0.027566225239746656,
+      0.09454505183349703
     ],
-    "backtest_cpcv_median": 0.05784874290878442,
+    "backtest_cpcv_median": 0.047769105802902875,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
     "reason": "0 of 30 closed trades needed before judging"
   },
   "ledger_integrity": {
-    "revised_rows": [],
+    "revised_rows": [
+      {
+        "ticker": "HD",
+        "signal_date": "2026-11-11",
+        "old": {
+          "exit_date": "2026-12-10",
+          "exit_price": 345.15,
+          "exit_reason": "time",
+          "ret_gross": -0.0279381730914847,
+          "ret_net": -0.0289381730914847,
+          "div_cash": 0.0
+        },
+        "new": {
+          "exit_date": "2026-12-10",
+          "exit_price": 345.15,
+          "exit_reason": "time",
+          "ret_gross": -0.021376086877673894,
+          "ret_net": -0.022376086877673895,
+          "div_cash": 2.33
+        }
+      }
+    ],
     "rebased_for_splits": []
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.517336233934543,
-    "p_backtest": 0.542910447761194,
-    "trades_required": 2991,
+    "p_breakeven": 0.5242826276832135,
+    "p_backtest": 0.5249537892791127,
+    "trades_required": 4345610,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 43.80475746268656,
+    "years_to_go": 63055.52402957486,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.0027997041621271833,
+    "backtest_ev": 7.34603615170186e-05,
     "points": [],
     "status": "collecting"
   },

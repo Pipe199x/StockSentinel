@@ -40,6 +40,14 @@
       "n": 0,
       "fingerprint": "95126ad713022de2f150dc6a63ba6490b34ccb0785830ea4ca075e141c905b08",
       "reveal_after": "2027-01-19"
+    },
+    {
+      "signal_date": "2026-12-16",
+      "seq": 1,
+      "committed_utc": "2026-12-17T07:42:54.857000+00:00",
+      "n": 0,
+      "fingerprint": "7f4aecf77836489ff36f2edd0f1237cd7e1e08d8915cabcff465f5204aaa2c5b",
+      "reveal_after": "2027-01-20"
     }
   ],
   "reveals": []
