@@ -1,7 +1,583 @@
 {
-  "as_of": "2026-12-18T07:03:31.206794+00:00",
+  "as_of": "2026-12-18T17:42:43.921195+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-147574804",
+      "published_at": "2026-12-18T16:02:03Z",
+      "source": "fiscal.ai",
+      "title": "BofA Securities Raises Procter & Gamble Price Target to $205",
+      "summary": "BofA Securities increased its price target for The Procter & Gamble Company from $190 to $205 while maintaining a Buy rating.",
+      "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-procter-gamble-price-target-to-205-from-190-maintains-buy-rating-ce7850d2d880ff25",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9513
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147573840",
+      "published_at": "2026-12-18T16:01:26Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Identified as Key Contributor to Cloud-Native Application Protection Platform Market Growth",
+      "summary": "Microsoft, alongside Google and CrowdStrike, accounted for nearly all net year-over-year revenue growth in the worldwide Cloud-Native Application Protection Platform (CNAPP) market during the third quarter of 2026.",
+      "url": "https://www.prnewswire.com/news-releases/ai-systems-security-set-to-boom-as-enterprise-ai-agents-go-mainstream-according-to-delloro-group-302971388.html",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7935
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147573839",
+      "published_at": "2026-12-18T16:01:17Z",
+      "source": "fiscal.ai",
+      "title": "Amazon MGM Studios and IO Interactive Announce Sequel to 007 First Light",
+      "summary": "IO Interactive has officially announced a sequel to the James Bond video game '007 First Light' in collaboration with Amazon MGM Studios.",
+      "url": "https://www.cgmagonline.com/news/007-first-light-sequel-game-io-amazon/",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6173
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147490934",
+      "published_at": "2026-12-18T14:32:34Z",
+      "source": "fiscal.ai",
+      "title": "Bernstein Adjusts Caterpillar Price Target to $575 From $664",
+      "summary": "Bernstein has revised its price target for Caterpillar Inc. (CAT), lowering it from $664 to $575.",
+      "url": "https://www.marketscreener.com/news/bernstein-adjusts-caterpillar-price-target-to-575-from-664-ce7850d2d981fe25",
+      "image_url": null,
+      "raw_tickers": [
+        "CAT"
+      ],
+      "all_tickers": [
+        "CAT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CAT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8503
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147490907",
+      "published_at": "2026-12-18T14:32:25Z",
+      "source": "fiscal.ai",
+      "title": "Rothschild & Co Redburn Adjusts Pfizer Price Target",
+      "summary": "Rothschild & Co Redburn has revised its price target for Pfizer Inc. shares, lowering the target from $27 to $23.",
+      "url": "https://www.marketscreener.com/news/rothschild-co-redburn-adjusts-pfizer-price-target-to-23-from-27-ce7850d2d889f127",
+      "image_url": null,
+      "raw_tickers": [
+        "PFE"
+      ],
+      "all_tickers": [
+        "PFE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PFE"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7805
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147490876",
+      "published_at": "2026-12-18T14:32:09Z",
+      "source": "fiscal.ai",
+      "title": "Mizuho Securities Upgrades Exxon Mobil to Outperform",
+      "summary": "Mizuho Securities has upgraded Exxon Mobil Corporation from Neutral to Outperform, setting a price target of $192.",
+      "url": "https://www.marketscreener.com/news/mizuho-securities-upgrades-exxon-mobil-to-outperform-from-neutral-192-price-target-ce7850d2d88aff27",
+      "image_url": null,
+      "raw_tickers": [
+        "XOM"
+      ],
+      "all_tickers": [
+        "XOM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "XOM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9447
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147490045",
+      "published_at": "2026-12-18T14:31:48Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA Implements New Export Control Reporting Requirements for Cloud Providers",
+      "summary": "NVIDIA has reportedly requested that cloud service providers report any known or suspected violations of U.S. export controls to the company.",
+      "url": "https://www.marketscreener.com/news/nvidia-asks-neoclouds-to-report-suspected-violations-of-us-export-controls-cnbc-reports-ce7850d2d88cf321",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.4455
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147490043",
+      "published_at": "2026-12-18T14:31:47Z",
+      "source": "fiscal.ai",
+      "title": "US Banks Face Heightened Cybersecurity Concerns Amid AI-Driven Threats",
+      "summary": "Major US lenders, including Bank of America, are increasing cybersecurity defenses in response to sophisticated AI-driven attacks suspected to be linked to state actors.",
+      "url": "https://www.moomoo.com/news/post/1008030842/market-chatter-us-banks-suspect-china-other-state-actors-behind",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.5716
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147490040",
+      "published_at": "2026-12-18T14:31:43Z",
+      "source": "fiscal.ai",
+      "title": "Luigi Mangione Sentenced for Killing of UnitedHealthcare CEO Brian Thompson",
+      "summary": "Luigi Mangione is being sentenced in federal court for the 2024 killing of Brian Thompson, the former CEO of UnitedHealthcare.",
+      "url": "https://wjno.iheart.com/content/2026-12-18-mangione-faces-sentencing-for-ceos-death/",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.779
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147490036",
+      "published_at": "2026-12-18T14:31:37Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Securities Raises Price Target for The Coca-Cola Company",
+      "summary": "Bank of America Securities analyst Peter Galbo maintained a Buy rating on The Coca-Cola Company and increased the price target to $107.",
+      "url": "https://www.moomoo.com/ja/news/post/1008043984/bofa-securities-maintains-coca-cola-kous-with-buy-rating-raises",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8325
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147490035",
+      "published_at": "2026-12-18T14:31:34Z",
+      "source": "fiscal.ai",
+      "title": "Reddit Extends Data-Licensing Agreement with Google",
+      "summary": "Reddit has extended its existing data-licensing agreement with Alphabet's Google by 120 days while the companies negotiate a longer-term partnership.",
+      "url": "https://www.moomoo.com/news/post/1008047578/reddit-s-expiring-google-deal-could-pave-the-way-for",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9314
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147435442",
+      "published_at": "2026-12-18T13:01:50Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Revises 2027 Oil Spread Forecast",
+      "summary": "Goldman Sachs released a research report lowering its 2027 average spread forecast for Brent and WTI crude oil.",
+      "url": "https://www.moomoo.com/ja/news/post/1008016785/overseas-research-daily-digest-1218-goldman-sachs-maintains-price-target",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9595
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147435424",
+      "published_at": "2026-12-18T13:01:25Z",
+      "source": "fiscal.ai",
+      "title": "Procter & Gamble Announces Second Quarter Earnings Webcast Date",
+      "summary": "The Procter & Gamble Company has scheduled a webcast to discuss its second quarter fiscal year 2026/2027 earnings results for January 22, 2027.",
+      "url": "https://finviz.com/news/435133/pg-to-webcast-discussion-of-second-quarter-fy-2627-earnings-results-on-january-22",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9214
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147435423",
+      "published_at": "2026-12-18T13:01:22Z",
+      "source": "fiscal.ai",
+      "title": "Apple Inc. Legal Proceedings Regarding iOS 26 Leaks",
+      "summary": "Apple is involved in a legal dispute regarding the unauthorized disclosure of information related to iOS 26, with recent filings addressing the timeline for evidence collection.",
+      "url": "https://digitalmore.co/jon-prosser-delay-apple-ios-26-leak-lawsuit/",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8735
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147422798",
+      "published_at": "2026-12-18T12:32:23Z",
+      "source": "fiscal.ai",
+      "title": "Oppenheimer Upgrades Goldman Sachs to Market Perform",
+      "summary": "Oppenheimer has upgraded The Goldman Sachs Group, Inc. from Underperform to Market Perform.",
+      "url": "https://www.marketscreener.com/news/oppenheimer-upgrades-goldman-sachs-to-market-perform-from-underperform-ce7850d2d98bf224",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9309
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147422782",
+      "published_at": "2026-12-18T12:32:08Z",
+      "source": "fiscal.ai",
+      "title": "US Justice Department Seeks to Question Commerce Official in NVIDIA-China Probe",
+      "summary": "The US Department of Justice is reportedly seeking to question a senior Commerce official as part of its ongoing investigation into NVIDIA's export practices with China.",
+      "url": "https://www.marketscreener.com/news/us-justice-department-sought-to-question-senior-commerce-official-over-nvidia-china-probe-ce7850d2d98df02c",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5693
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147422385",
+      "published_at": "2026-12-18T12:31:30Z",
+      "source": "fiscal.ai",
+      "title": "00x Expands Research Farm Using Apple Mac mini M4 Computers",
+      "summary": "Trading technology platform 00x has scaled its in-house research farm by adding hundreds of Apple Mac mini M4 computers to increase its daily AI-driven strategy backtesting capacity.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424238/0/en/00x-expands-its-mac-mini-research-farm-to-hundreds-of-machines.html",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9238
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147402898",
+      "published_at": "2026-12-18T11:32:33Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase and Bank of America to Finance GlobalFoundries Chip Project",
+      "summary": "JPMorgan Chase and Bank of America are participating in a $21 billion financing deal for a Japan-backed chip manufacturing project involving GlobalFoundries.",
+      "url": "https://www.marketscreener.com/news/jpmorgan-chase-bank-of-america-join-japan-bank-in-financing-globalfoundries-chip-project-ce7850ddd089f527",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8171
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147402897",
+      "published_at": "2026-12-18T11:32:33Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Targeting July 2027 for Post-Quantum Encryption",
+      "summary": "JPMorgan Chase is aiming to implement post-quantum encryption across its systems and external suppliers by July 2027.",
+      "url": "https://www.marketscreener.com/news/jpmorgan-chase-aiming-for-post-quantum-encryption-by-mid-2027-ce7850ddd089f626",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7601
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147402888",
+      "published_at": "2026-12-18T11:32:17Z",
+      "source": "fiscal.ai",
+      "title": "Boeing and Airbus Aircraft Deliveries to VietJet to Resume Following Settlement",
+      "summary": "Boeing and Airbus are set to resume aircraft deliveries to VietJet after the airline reached a settlement agreement with lessor FW Aviation.",
+      "url": "https://www.marketscreener.com/news/boeing-airbus-aircraft-deliveries-to-vietjet-set-to-resume-amid-settlement-deal-with-fw-aviation-ce7850ddd08aff2c",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5251
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147402885",
+      "published_at": "2026-12-18T11:32:14Z",
+      "source": "fiscal.ai",
+      "title": "BTIG Initiates Coverage of The Coca-Cola Company",
+      "summary": "Investment firm BTIG has initiated coverage of The Coca-Cola Company with a neutral rating.",
+      "url": "https://www.marketscreener.com/news/btig-initiates-coca-cola-company-at-neutral-ce7850d2d989f422",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9235
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147402571",
+      "published_at": "2026-12-18T11:31:48Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Discloses Major Holdings in Delivery Hero SE",
+      "summary": "The Goldman Sachs Group, Inc. filed a regulatory notification regarding a change in its voting rights and holdings in Delivery Hero SE.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-delivery-hero-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036847039",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8108
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147402565",
+      "published_at": "2026-12-18T11:31:38Z",
+      "source": "fiscal.ai",
+      "title": "Delay in Phase 3 Clinical Trial for Head and Neck Cancer",
+      "summary": "Johnson & Johnson's partner, Nanobiotix, has announced a delay in the timeline for a Phase 3 clinical trial evaluating a treatment for head and neck cancer.",
+      "url": "https://www.abcbourse.com/marches/nanobiotix-chute-en-bourse-apres-le-decalage-de-la-fin-d-un-essai-mene-avec-jj_707880",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9252
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-147402564",
+      "published_at": "2026-12-18T11:31:18Z",
+      "source": "fiscal.ai",
+      "title": "Amazon Pay India CEO Vikas Bansal Resigns",
+      "summary": "Vikas Bansal, the CEO of Amazon Pay India, has resigned from his position after approximately 11 years with the company.",
+      "url": "https://www.varindia.com/news/amazon-pay-india-ceo-vikas-bansal-quits",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7698
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-147333581",
       "published_at": "2026-12-18T03:01:23Z",
