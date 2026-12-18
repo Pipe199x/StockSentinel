@@ -1,50 +1,50 @@
 {
-  "generated_utc": "2026-12-17T07:42:54.857000+00:00",
-  "as_of": "2026-12-16",
+  "generated_utc": "2026-12-18T07:03:32.242357+00:00",
+  "as_of": "2026-12-17",
   "config_hash": "96cc134804aa",
   "regime": {
     "current": "stress",
-    "age_sessions": 18,
+    "age_sessions": 19,
     "expected_duration_sessions": {
-      "calm": 52.102827773289604,
-      "normal": 31.30812161654494,
-      "stress": 34.60848695667758
+      "calm": 52.102827772861325,
+      "normal": 31.3081216166357,
+      "stress": 34.60848695682771
     },
-    "p_stay_next_session": 0.9711053533992461,
+    "p_stay_next_session": 0.9711053533993714,
     "p_still_in_regime": {
-      "10": 0.7458705891598453,
-      "20": 0.5563229357736547,
-      "50": 0.23084337378038872,
-      "100": 0.05328866321831225
+      "10": 0.745870589160808,
+      "20": 0.5563229357750908,
+      "50": 0.2308433737818785,
+      "100": 0.05328866321900007
     },
-    "p_stress_within_5": 0.9983732603482205,
-    "p_stress_within_10": 0.9984334308259314,
+    "p_stress_within_5": 0.9999928116517302,
+    "p_stress_within_10": 0.9999930775371463,
     "transition_matrix": {
       "calm": {
-        "calm": 0.9808071837415195,
-        "normal": 0.018851695768868977,
-        "stress": 0.0003411204896114528
+        "calm": 0.9808071837413618,
+        "normal": 0.018851695769032586,
+        "stress": 0.0003411204896054847
       },
       "normal": {
-        "calm": 0.02319638950894328,
-        "normal": 0.9680594060465274,
-        "stress": 0.008744204444529296
+        "calm": 0.023196389508863078,
+        "normal": 0.96805940604662,
+        "stress": 0.00874420444451696
       },
       "stress": {
-        "calm": 2.527473407832603e-46,
-        "normal": 0.028894646600754026,
-        "stress": 0.9711053533992461
+        "calm": 2.5274734078592385e-46,
+        "normal": 0.02889464660062855,
+        "stress": 0.9711053533993714
       }
     }
   },
   "training_mix": {
     "trades_by_regime": {
-      "normal": 313,
-      "calm": 228
+      "normal": 311,
+      "calm": 224
     },
     "share": {
-      "normal": 0.5785582255083179,
-      "calm": 0.4214417744916821
+      "normal": 0.5813084112149532,
+      "calm": 0.41869158878504675
     },
     "current_regime": "stress",
     "current_regime_rare_in_training": false
@@ -54,167 +54,167 @@
       "persistence": 1.0,
       "stationary": false,
       "nu": 5.430860145029319,
-      "vol_now_annual": 0.22876648355724524,
-      "vol_long_run_annual": 0.1805079224668386,
+      "vol_now_annual": 0.29210842987429525,
+      "vol_long_run_annual": 0.1807576056847764,
       "long_run_source": "sample (GARCH persistence ~1: long-run variance not identified)",
-      "ratio_to_long_run": 1.2673487148425426,
-      "critical_level_annual": 0.2707618837002579,
-      "alert": false,
+      "ratio_to_long_run": 1.6160228985534575,
+      "critical_level_annual": 0.2711364085271646,
+      "alert": true,
       "shock_half_life_sessions": null
     },
     "tickers": {
       "AAPL": {
-        "persistence": 0.9831767333201077,
+        "persistence": 0.9831768482160663,
         "stationary": true,
-        "nu": 4.391759854835393,
-        "vol_now_annual": 0.25346904813223026,
-        "vol_long_run_annual": 0.35752211146793245,
+        "nu": 4.391754062292184,
+        "vol_now_annual": 0.2437057868205151,
+        "vol_long_run_annual": 0.3575230461846632,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.7089604810497571,
-        "critical_level_annual": 0.5362831672018986,
+        "ratio_to_long_run": 0.6816505660858555,
+        "critical_level_annual": 0.5362845692769947,
         "alert": false,
-        "shock_half_life_sessions": 40.85414602874722
+        "shock_half_life_sessions": 40.85442742799961
       },
       "AMZN": {
         "persistence": 0.9840602563467048,
         "stationary": true,
         "nu": 4.775750444527841,
-        "vol_now_annual": 0.30036796472217914,
+        "vol_now_annual": 0.33641232126862175,
         "vol_long_run_annual": 0.3968009483570603,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.7569739083685199,
+        "ratio_to_long_run": 0.8478112833689652,
         "critical_level_annual": 0.5952014225355905,
         "alert": false,
         "shock_half_life_sessions": 43.13796427332072
       },
       "BA": {
-        "persistence": 0.9961654684662543,
+        "persistence": 0.9961654978316897,
         "stationary": true,
-        "nu": 4.042434556617838,
-        "vol_now_annual": 0.39145257160421687,
-        "vol_long_run_annual": 0.42577056400405694,
+        "nu": 4.042436725286797,
+        "vol_now_annual": 0.37855396911634753,
+        "vol_long_run_annual": 0.4257001979882166,
         "long_run_source": "sample (GARCH persistence ~1: long-run variance not identified)",
-        "ratio_to_long_run": 0.9193979215540296,
-        "critical_level_annual": 0.6386558460060854,
+        "ratio_to_long_run": 0.8892501598667941,
+        "critical_level_annual": 0.6385502969823249,
         "alert": false,
-        "shock_half_life_sessions": 180.41770583016776
+        "shock_half_life_sessions": 180.41909016497468
       },
       "BAC": {
         "persistence": 0.9453882223190769,
         "stationary": true,
         "nu": 4.73170606196548,
-        "vol_now_annual": 0.25083044300120716,
+        "vol_now_annual": 0.2820165464334547,
         "vol_long_run_annual": 0.2974253652743494,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.8433391105356384,
+        "ratio_to_long_run": 0.9481926538892157,
         "critical_level_annual": 0.44613804791152406,
         "alert": false,
         "shock_half_life_sessions": 12.342448151599207
       },
       "CAT": {
-        "persistence": 0.9580568492343597,
+        "persistence": 0.9580570070624349,
         "stationary": true,
-        "nu": 4.259016633604503,
-        "vol_now_annual": 0.4490819052102489,
-        "vol_long_run_annual": 0.3208481855256673,
+        "nu": 4.259014177845383,
+        "vol_now_annual": 0.46674794714352547,
+        "vol_long_run_annual": 0.32084835358928626,
         "long_run_source": "garch",
-        "ratio_to_long_run": 1.3996710141105757,
-        "critical_level_annual": 0.48127227828850094,
+        "ratio_to_long_run": 1.4547306910634903,
+        "critical_level_annual": 0.48127253038392936,
         "alert": false,
-        "shock_half_life_sessions": 16.176824425848
+        "shock_half_life_sessions": 16.17688662088016
       },
       "CVX": {
-        "persistence": 0.989066744979959,
+        "persistence": 0.9890667963257269,
         "stationary": true,
-        "nu": 4.580070693549945,
-        "vol_now_annual": 0.30890066480211026,
-        "vol_long_run_annual": 0.3012606773210209,
+        "nu": 4.580063432036534,
+        "vol_now_annual": 0.30894931737193204,
+        "vol_long_run_annual": 0.30126135908617074,
         "long_run_source": "garch",
-        "ratio_to_long_run": 1.025360055447755,
-        "critical_level_annual": 0.45189101598153136,
+        "ratio_to_long_run": 1.0255192312385548,
+        "critical_level_annual": 0.4518920386292561,
         "alert": false,
-        "shock_half_life_sessions": 63.05085348947026
+        "shock_half_life_sessions": 63.051151229736256
       },
       "GLD": {
-        "persistence": 0.979457024049657,
+        "persistence": 0.9794569972050259,
         "stationary": true,
-        "nu": 5.891529945669417,
-        "vol_now_annual": 0.27057536711833946,
-        "vol_long_run_annual": 0.15241465344535146,
+        "nu": 5.891534840869654,
+        "vol_now_annual": 0.26407106736543623,
+        "vol_long_run_annual": 0.15241463516391449,
         "long_run_source": "garch",
-        "ratio_to_long_run": 1.7752582248619206,
-        "critical_level_annual": 0.2286219801680272,
+        "ratio_to_long_run": 1.7325834036963754,
+        "critical_level_annual": 0.22862195274587171,
         "alert": true,
-        "shock_half_life_sessions": 33.39355014204993
+        "shock_half_life_sessions": 33.393506048891304
       },
       "GOOGL": {
-        "persistence": 0.9991719550863433,
+        "persistence": 0.9991718719363802,
         "stationary": true,
-        "nu": 3.9042452701122508,
-        "vol_now_annual": 0.4276774084104399,
-        "vol_long_run_annual": 0.3022386673376072,
+        "nu": 3.9042523508580578,
+        "vol_now_annual": 0.4594384202619143,
+        "vol_long_run_annual": 0.30259815127544215,
         "long_run_source": "sample (GARCH persistence ~1: long-run variance not identified)",
-        "ratio_to_long_run": 1.4150320744126195,
-        "critical_level_annual": 0.45335800100641077,
-        "alert": false,
-        "shock_half_life_sessions": 836.7422479294942
+        "ratio_to_long_run": 1.518312052883982,
+        "critical_level_annual": 0.45389722691316325,
+        "alert": true,
+        "shock_half_life_sessions": 836.6581982328637
       },
       "GS": {
-        "persistence": 0.9196509725406469,
+        "persistence": 0.9196507736245633,
         "stationary": true,
-        "nu": 5.282186200042384,
-        "vol_now_annual": 0.2976032588681183,
-        "vol_long_run_annual": 0.280127172435529,
+        "nu": 5.2821896100456485,
+        "vol_now_annual": 0.31033740321493647,
+        "vol_long_run_annual": 0.2801271373219956,
         "long_run_source": "garch",
-        "ratio_to_long_run": 1.0623862593572975,
-        "critical_level_annual": 0.4201907586532935,
+        "ratio_to_long_run": 1.1078448385320672,
+        "critical_level_annual": 0.42019070598299346,
         "alert": false,
-        "shock_half_life_sessions": 8.27529155186842
+        "shock_half_life_sessions": 8.275270182733696
       },
       "HD": {
-        "persistence": 0.9762116154117144,
+        "persistence": 0.976211600178304,
         "stationary": true,
-        "nu": 5.211687096639317,
-        "vol_now_annual": 0.2459675935904734,
-        "vol_long_run_annual": 0.2478510921130175,
+        "nu": 5.2116891819980475,
+        "vol_now_annual": 0.2360803089901799,
+        "vol_long_run_annual": 0.24785101508227517,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.9924006849980501,
-        "critical_level_annual": 0.3717766381695263,
+        "ratio_to_long_run": 0.9525089453912952,
+        "critical_level_annual": 0.37177652262341276,
         "alert": false,
-        "shock_half_life_sessions": 28.790087468646114
+        "shock_half_life_sessions": 28.79006880857039
       },
       "JNJ": {
         "persistence": 0.9341762301342749,
         "stationary": true,
         "nu": 4.155449358889778,
-        "vol_now_annual": 0.20807632361081557,
+        "vol_now_annual": 0.19841747168949594,
         "vol_long_run_annual": 0.1804834489559685,
         "long_run_source": "garch",
-        "ratio_to_long_run": 1.1528831303616032,
+        "ratio_to_long_run": 1.0993665781392659,
         "critical_level_annual": 0.27072517343395275,
         "alert": false,
         "shock_half_life_sessions": 10.179841324493387
       },
       "JPM": {
-        "persistence": 0.954736870480551,
+        "persistence": 0.9547368520907312,
         "stationary": true,
-        "nu": 4.683255123377761,
-        "vol_now_annual": 0.2640806035457699,
-        "vol_long_run_annual": 0.26926967875497815,
+        "nu": 4.683258720412785,
+        "vol_now_annual": 0.2952862141851849,
+        "vol_long_run_annual": 0.26926955037099476,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.9807290771348599,
-        "critical_level_annual": 0.4039045181324672,
+        "ratio_to_long_run": 1.0966194052700904,
+        "critical_level_annual": 0.40390432555649214,
         "alert": false,
-        "shock_half_life_sessions": 14.964477365801326
+        "shock_half_life_sessions": 14.964471142923875
       },
       "KO": {
         "persistence": 0.9759911529773958,
         "stationary": true,
         "nu": 4.789384421149533,
-        "vol_now_annual": 0.15690986915075852,
+        "vol_now_annual": 0.1524124821313524,
         "vol_long_run_annual": 0.1763402135318953,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.8898133103506629,
+        "ratio_to_long_run": 0.8643092751148619,
         "critical_level_annual": 0.26451032029784294,
         "alert": false,
         "shock_half_life_sessions": 28.522512810719306
@@ -223,70 +223,70 @@
         "persistence": 0.9635538865388129,
         "stationary": true,
         "nu": 4.4222966104899415,
-        "vol_now_annual": 0.1980804408830424,
+        "vol_now_annual": 0.18987508593297345,
         "vol_long_run_annual": 0.19422806582586374,
         "long_run_source": "garch",
-        "ratio_to_long_run": 1.0198342862592913,
+        "ratio_to_long_run": 0.9775883064356261,
         "critical_level_annual": 0.29134209873879563,
         "alert": false,
         "shock_half_life_sessions": 18.669693349790617
       },
       "MSFT": {
-        "persistence": 0.986837519191754,
+        "persistence": 0.9868374702975687,
         "stationary": true,
-        "nu": 4.9888010990320195,
-        "vol_now_annual": 0.37895431406755775,
-        "vol_long_run_annual": 0.34368911245151884,
+        "nu": 4.9888088520918,
+        "vol_now_annual": 0.4106399017615598,
+        "vol_long_run_annual": 0.34368818585956495,
         "long_run_source": "garch",
-        "ratio_to_long_run": 1.1026078520919498,
-        "critical_level_annual": 0.5155336686772782,
+        "ratio_to_long_run": 1.1948036582478052,
+        "critical_level_annual": 0.5155322787893475,
         "alert": false,
-        "shock_half_life_sessions": 52.313492310530734
+        "shock_half_life_sessions": 52.313296691134894
       },
       "NEE": {
-        "persistence": 0.9885780735908559,
+        "persistence": 0.9885780540533671,
         "stationary": true,
-        "nu": 4.766400056179738,
-        "vol_now_annual": 0.24545264950006104,
-        "vol_long_run_annual": 0.2851971710896814,
+        "nu": 4.766402055447277,
+        "vol_now_annual": 0.2445421653600217,
+        "vol_long_run_annual": 0.28519696499274455,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.8606419501365863,
-        "critical_level_annual": 0.4277957566345221,
+        "ratio_to_long_run": 0.8574500972205048,
+        "critical_level_annual": 0.4277954474891168,
         "alert": false,
-        "shock_half_life_sessions": 60.3384261805784
+        "shock_half_life_sessions": 60.33832237527982
       },
       "NVDA": {
-        "persistence": 0.9703437706048013,
+        "persistence": 0.970343748385667,
         "stationary": true,
-        "nu": 5.201390868490725,
-        "vol_now_annual": 0.7832698247383408,
-        "vol_long_run_annual": 0.5319426332288468,
+        "nu": 5.201382521441335,
+        "vol_now_annual": 0.9124546631114758,
+        "vol_long_run_annual": 0.5319430265924424,
         "long_run_source": "garch",
-        "ratio_to_long_run": 1.472470480480121,
-        "critical_level_annual": 0.7979139498432702,
-        "alert": false,
-        "shock_half_life_sessions": 23.02442216693191
+        "ratio_to_long_run": 1.7153240431715804,
+        "critical_level_annual": 0.7979145398886636,
+        "alert": true,
+        "shock_half_life_sessions": 23.024404654228
       },
       "PFE": {
-        "persistence": 0.9999999999999999,
-        "stationary": true,
-        "nu": 4.473622781128002,
-        "vol_now_annual": 0.37271608557562275,
-        "vol_long_run_annual": 0.2433664552911443,
+        "persistence": 1.0,
+        "stationary": false,
+        "nu": 4.47362139033624,
+        "vol_now_annual": 0.36810106651734886,
+        "vol_long_run_annual": 0.24339967726304623,
         "long_run_source": "sample (GARCH persistence ~1: long-run variance not identified)",
-        "ratio_to_long_run": 1.5315014763630213,
-        "critical_level_annual": 0.36504968293671647,
+        "ratio_to_long_run": 1.5123317773323737,
+        "critical_level_annual": 0.36509951589456935,
         "alert": true,
-        "shock_half_life_sessions": 6243314768165359.0
+        "shock_half_life_sessions": null
       },
       "PG": {
         "persistence": 0.9599885020011172,
         "stationary": true,
         "nu": 4.297999086067618,
-        "vol_now_annual": 0.14502805264928487,
+        "vol_now_annual": 0.14296126178284035,
         "vol_long_run_annual": 0.19386232329632055,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.7480981873285816,
+        "ratio_to_long_run": 0.7374370602395113,
         "critical_level_annual": 0.2907934849444808,
         "alert": false,
         "shock_half_life_sessions": 16.97476762954052
@@ -295,71 +295,71 @@
         "persistence": 1.0,
         "stationary": false,
         "nu": 5.430282998026668,
-        "vol_now_annual": 0.3218181965106898,
-        "vol_long_run_annual": 0.23104178443655904,
+        "vol_now_annual": 0.38958459130270284,
+        "vol_long_run_annual": 0.23139575515359626,
         "long_run_source": "sample (GARCH persistence ~1: long-run variance not identified)",
-        "ratio_to_long_run": 1.392900411046889,
-        "critical_level_annual": 0.34656267665483853,
-        "alert": false,
+        "ratio_to_long_run": 1.6836289457604947,
+        "critical_level_annual": 0.3470936327303944,
+        "alert": true,
         "shock_half_life_sessions": null
       },
       "SPY": {
         "persistence": 1.0,
         "stationary": false,
         "nu": 5.430860145029319,
-        "vol_now_annual": 0.22876648355724524,
-        "vol_long_run_annual": 0.1805079224668386,
+        "vol_now_annual": 0.29210842987429525,
+        "vol_long_run_annual": 0.1807576056847764,
         "long_run_source": "sample (GARCH persistence ~1: long-run variance not identified)",
-        "ratio_to_long_run": 1.2673487148425426,
-        "critical_level_annual": 0.2707618837002579,
-        "alert": false,
+        "ratio_to_long_run": 1.6160228985534575,
+        "critical_level_annual": 0.2711364085271646,
+        "alert": true,
         "shock_half_life_sessions": null
       },
       "TLT": {
-        "persistence": 0.9871149460012718,
+        "persistence": 0.9871143988724598,
         "stationary": true,
-        "nu": 15.799710612383018,
-        "vol_now_annual": 0.12039816122406301,
-        "vol_long_run_annual": 0.1480797333025399,
+        "nu": 15.804225497939996,
+        "vol_now_annual": 0.12844075156714446,
+        "vol_long_run_annual": 0.14807360664437558,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.8130630609529732,
-        "critical_level_annual": 0.22211959995380987,
+        "ratio_to_long_run": 0.8674115156498969,
+        "critical_level_annual": 0.22211040996656337,
         "alert": false,
-        "shock_half_life_sessions": 53.447343639562
+        "shock_half_life_sessions": 53.44505946017953
       },
       "UNH": {
-        "persistence": 0.9709520082187924,
+        "persistence": 0.9709520814305621,
         "stationary": true,
-        "nu": 3.5174906515181603,
-        "vol_now_annual": 0.3155107750723669,
-        "vol_long_run_annual": 0.3208786410287028,
+        "nu": 3.5174850222619307,
+        "vol_now_annual": 0.33282395709921,
+        "vol_long_run_annual": 0.3208794774068745,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.9832713516264995,
-        "critical_level_annual": 0.4813179615430542,
+        "ratio_to_long_run": 1.03722419329794,
+        "critical_level_annual": 0.48131921611031175,
         "alert": false,
-        "shock_half_life_sessions": 23.51386143108915
+        "shock_half_life_sessions": 23.51392157707994
       },
       "WMT": {
-        "persistence": 0.8783838665640653,
+        "persistence": 0.8783839288477775,
         "stationary": true,
-        "nu": 3.8629409355490734,
-        "vol_now_annual": 0.20034502182993372,
-        "vol_long_run_annual": 0.20767109615612264,
+        "nu": 3.8629387137180733,
+        "vol_now_annual": 0.1897471041309941,
+        "vol_long_run_annual": 0.2076711839029427,
         "long_run_source": "garch",
-        "ratio_to_long_run": 0.9647227059432414,
-        "critical_level_annual": 0.31150664423418395,
+        "ratio_to_long_run": 0.9136900968392148,
+        "critical_level_annual": 0.31150677585441405,
         "alert": false,
-        "shock_half_life_sessions": 5.345405724257486
+        "shock_half_life_sessions": 5.345408647240211
       },
       "XOM": {
         "persistence": 0.9993994961177908,
         "stationary": true,
         "nu": 8.057517828809958,
-        "vol_now_annual": 0.31087229005589584,
-        "vol_long_run_annual": 0.28595815447958917,
+        "vol_now_annual": 0.31327381732456533,
+        "vol_long_run_annual": 0.28598277626982316,
         "long_run_source": "sample (GARCH persistence ~1: long-run variance not identified)",
-        "ratio_to_long_run": 1.0871251096918273,
-        "critical_level_annual": 0.42893723171938375,
+        "ratio_to_long_run": 1.0954289674738775,
+        "critical_level_annual": 0.42897416440473474,
         "alert": false,
         "shock_half_life_sessions": 1153.929327465143
       }
@@ -367,7 +367,11 @@
   },
   "garch_alerts": [
     "GLD",
-    "PFE"
+    "GOOGL",
+    "NVDA",
+    "PFE",
+    "QQQ",
+    "SPY"
   ],
   "post_shock": {
     "active": false,
@@ -382,67 +386,52 @@
     "max_loss_limit": 0.1,
     "ruin_level": 0.3,
     "bootstrap": {
-      "p_profit": 0.5562,
+      "p_profit": 0.643,
       "p_breach_max_loss": 0.0,
       "p_ruin": 0.0,
-      "drawdown_p50": 0.023763105057789946,
-      "drawdown_p95": 0.04780985835323695,
-      "drawdown_p99": 0.06167374864590431,
-      "return_p05": -0.036006046388387294,
-      "return_p50": 0.0036486879431552044,
-      "return_p95": 0.047101169116275605,
-      "var95": 0.036006046388387294,
-      "cvar95": 0.04491342819545729
+      "drawdown_p50": 0.022111284360616434,
+      "drawdown_p95": 0.045617609918985204,
+      "drawdown_p99": 0.05813969072130686,
+      "return_p05": -0.031000003527396063,
+      "return_p50": 0.009457541753188248,
+      "return_p95": 0.055754058574768686,
+      "var95": 0.031000003527396063,
+      "cvar95": 0.04078059804688789
     },
     "student_t": {
-      "p_profit": 0.5638,
+      "p_profit": 0.673,
       "p_breach_max_loss": 0.0002,
       "p_ruin": 0.0,
-      "drawdown_p50": 0.023283221327836612,
-      "drawdown_p95": 0.048129347478761735,
-      "drawdown_p99": 0.0629121149077342,
-      "return_p05": -0.034943642518530015,
-      "return_p50": 0.004253970144824426,
-      "return_p95": 0.04576563752214741,
-      "var95": 0.034943642518530015,
-      "cvar95": 0.0448989369328546
+      "drawdown_p50": 0.021254396835911904,
+      "drawdown_p95": 0.044258657859607524,
+      "drawdown_p99": 0.05931581035793859,
+      "return_p05": -0.028945683425526236,
+      "return_p50": 0.01054689066738157,
+      "return_p95": 0.052373220439451106,
+      "var95": 0.028945683425526236,
+      "cvar95": 0.038975759169317926
     },
     "losing_streak_1y": {
-      "trades_per_year": 69,
+      "trades_per_year": 68,
       "p50": 5.0,
       "p95": 8.0,
-      "max": 16
+      "max": 14
     },
-    "analytic_ruin": 0.001349749049670408
+    "analytic_ruin": 3.8094437995288694e-08
   },
   "book": {
-    "positions": 1,
-    "gross": 0.0379,
-    "net": -0.0379,
-    "by_bucket": {
-      "Finanzas": 0.0379
-    },
-    "es99_1d_stressed_corr": 0.002098054093600758,
-    "es99_1d_all_fall_together": 0.0020980540936007585,
-    "worst_day_book": {
-      "date": "2020-03-24",
-      "return": -0.006183904867256645
-    },
-    "worst_day_by_position": [
-      {
-        "ticker": "BAC",
-        "date": "2020-03-24",
-        "loss_pct_equity": -0.006183904867256645
-      }
-    ]
+    "positions": 0,
+    "gross": 0.0,
+    "net": 0.0,
+    "by_bucket": {}
   },
   "review_horizon": {
     "p_positive_after": {
-      "30": 0.555140680219491,
-      "100": 0.5999268629951214,
-      "250": 0.6555239788376227,
-      "500": 0.7143296391403706
+      "30": 0.6400091340769156,
+      "100": 0.7436044276432177,
+      "250": 0.8496309559396669,
+      "500": 0.9283349077819686
     },
-    "trades_for_95pct": 4221.787503683459
+    "trades_for_95pct": 631.6298127699573
   }
 }
