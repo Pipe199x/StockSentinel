@@ -1,7 +1,31 @@
 {
-  "as_of": "2026-12-19T06:51:31.316224+00:00",
+  "as_of": "2026-12-19T17:01:48.168215+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-148282785",
+      "published_at": "2026-12-19T14:01:50Z",
+      "source": "fiscal.ai",
+      "title": "McDonald's Launches Limited-Time 'Home Alone' Themed Adult Meal",
+      "summary": "McDonald's introduced a holiday-themed 'Home Alone' meal, continuing its series of limited-time 'adult Happy Meals' featuring collectible items.",
+      "url": "https://www.mashed.com/2351287/best-holiday-themed-fast-food-items-2026/",
+      "image_url": null,
+      "raw_tickers": [
+        "MCD"
+      ],
+      "all_tickers": [
+        "MCD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MCD"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7948
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-148160728",
       "published_at": "2026-12-19T01:01:42Z",
