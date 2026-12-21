@@ -1,7 +1,679 @@
 {
-  "as_of": "2026-12-20T17:19:32.846383+00:00",
+  "as_of": "2026-12-21T21:02:43.301644+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-149093129",
+      "published_at": "2026-12-21T20:02:32Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Adjusts Price Target on Carnival Corporation",
+      "summary": "Goldman Sachs has updated its price target for Carnival Corporation, increasing it from $35 to $40.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-carnival-to-40-from-35-ce7850d3d98aff2d",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5619
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149092245",
+      "published_at": "2026-12-21T20:01:42Z",
+      "source": "fiscal.ai",
+      "title": "Chevron Secures Contract Area 106 in Libya's Sirte Basin",
+      "summary": "Chevron has been awarded exploration rights for Contract Area 106 in Libya's Sirte Basin as part of the country's recent international licensing efforts.",
+      "url": "https://africa.com/apo/libyas-highway-to-2-million-barrels-per-day-bpd-opens-new-frontiers-for-oil-and-gas-investment",
+      "image_url": null,
+      "raw_tickers": [
+        "CVX"
+      ],
+      "all_tickers": [
+        "CVX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CVX"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8933
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149092241",
+      "published_at": "2026-12-21T20:01:32Z",
+      "source": "fiscal.ai",
+      "title": "Apple Expands AirPods Hearing Aid Support to Mexico",
+      "summary": "Apple has announced the expansion of its Hearing Aid feature for AirPods Pro 2 and AirPods Pro 3 to users in Mexico.",
+      "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9308
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149040554",
+      "published_at": "2026-12-21T19:02:26Z",
+      "source": "fiscal.ai",
+      "title": "Boeing 777-9 Flight Testing Progress",
+      "summary": "Boeing reports that 75% of the flight tests required for 777-9 certification have been completed.",
+      "url": "https://www.marketscreener.com/news/boeing-says-777-9-flight-testing-continues-as-ge-aerospace-works-on-ge9x-redesign-ce7850d3da8df420",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.559
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149040538",
+      "published_at": "2026-12-21T19:02:11Z",
+      "source": "fiscal.ai",
+      "title": "BofA Global Research Issues 2027 Macroeconomic Outlook",
+      "summary": "BofA Global Research released its 2027 economic forecasts, projecting potential recessionary risks in France and slow growth for Italy.",
+      "url": "https://www.milanofinanza.it/news/l-allarme-di-bofa-sara-un-inverno-difficile-per-l-economia-italiana-e-la-francia-rischia-la-202612211545344801",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7229
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149040533",
+      "published_at": "2026-12-21T19:02:06Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase Provides $559 Million Loan for Brooklyn Waterfront Project",
+      "summary": "JPMorgan Chase has extended a $559 million loan to support a real estate development project located on the Brooklyn waterfront.",
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/jpmorgan-stellt-kredit-ueber-559-mio-usd-fuer-waterfront-projekt-in-brooklyn-bereit-ce7850d3db8df52c",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9104
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149039713",
+      "published_at": "2026-12-21T19:01:49Z",
+      "source": "fiscal.ai",
+      "title": "ExxonMobil and partners win Brazilian oil cargo auction",
+      "summary": "ExxonMobil, alongside Prio, PetroChina, and TotalEnergies, successfully bid for government-owned oil cargoes in a recent auction held by Brazil's state-run Pré-Sal Petróleo (PPSA).",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
+      "image_url": null,
+      "raw_tickers": [
+        "XOM"
+      ],
+      "all_tickers": [
+        "XOM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "XOM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9148
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149039709",
+      "published_at": "2026-12-21T19:01:40Z",
+      "source": "fiscal.ai",
+      "title": "Amazon Reaches $8.25 Million Settlement in D.C. Prime Delivery Lawsuit",
+      "summary": "Amazon has agreed to an $8.25 million settlement with the District of Columbia to resolve allegations that it failed to disclose safety-based delivery exclusions that slowed Prime shipping speeds in certain D.C. ZIP codes.",
+      "url": "https://www.classaction.org/news/amazon-prime-settlement-8.25m-deal-ends-lawsuit-over-alleged-delivery-exclusions-in-washington-d.c",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6313
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149039708",
+      "published_at": "2026-12-21T19:01:40Z",
+      "source": "fiscal.ai",
+      "title": "NLRB Complaint Alleges Amazon is Joint Employer of Delivery Drivers",
+      "summary": "The National Labor Relations Board (NLRB) issued a complaint alleging Amazon is a joint employer of delivery drivers at a Skokie, Illinois facility and must bargain with the Teamsters Union.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261221ph24980/nlrb-amazon-is-employer-of-dsp-drivers-must-bargain-with-teamsters-union",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.937
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148903373",
+      "published_at": "2026-12-21T16:01:41Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Institute Releases 2026 Year in Review",
+      "summary": "The Bank of America Institute published its '2026 Year in Review,' highlighting key factors contributing to profitability growth among mid-sized businesses.",
+      "url": "https://tickernews.co/mid-sized-businesses-see-biggest-lift-as-profits-grow-in-november/",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5316
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148903368",
+      "published_at": "2026-12-21T16:01:36Z",
+      "source": "fiscal.ai",
+      "title": "GROWNSY Expands Baby-Care Lineup to Walmart Stores",
+      "summary": "Baby-care brand GROWNSY has launched three feeding and hygiene products at Walmart, including two Walmart-exclusive items.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425182/0/en/grownsy-debuts-three-walmart-exclusive-feeding-products-to-walmart-with-bottle-washer-in-813-stores.html",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.6369
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148903367",
+      "published_at": "2026-12-21T16:01:36Z",
+      "source": "fiscal.ai",
+      "title": "FCL-X Fire & Safety Inc. Expands Online Distribution to Walmart Marketplace",
+      "summary": "FCL-X Fire & Safety Inc. has launched its lithium-ion battery fire extinguishing products on Walmart Marketplace to reach a broader consumer base.",
+      "url": "https://www.prnewswire.com/news-releases/fcl-x-fire--safety-now-selling-its-proprietary-lithium-ion-battery-fire-extinguisher-line-on-walmart-marketplace-302972750.html",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8926
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148845681",
+      "published_at": "2026-12-21T14:31:41Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Trading Desk Predicts Potential Year-End Market Rally",
+      "summary": "Goldman Sachs analysts suggest that technical support and systematic buying could drive further gains in the stock market through the end of the year.",
+      "url": "https://www.moomoo.com/hans/news/post/1008175560/is-santa-real-goldman-sachs-says-market-forces-could-drive",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9458
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148845679",
+      "published_at": "2026-12-21T14:31:38Z",
+      "source": "fiscal.ai",
+      "title": "Instinct Partners with Amazon for AI Product Recommendations",
+      "summary": "The AI agent Instinct has partnered with Amazon to integrate Amazon's product listings into its AI-driven recommendations.",
+      "url": "https://www.techflowpost.com/en-US/newsletter/150714/instinct-partners-with-amazon-to-include-products-in-ai-recommendations",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6888
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148845674",
+      "published_at": "2026-12-21T14:31:33Z",
+      "source": "fiscal.ai",
+      "title": "SellCord Announces Partnership with Vibe.co for Walmart Connect CTV Advertising",
+      "summary": "SellCord has integrated its Dashna platform with Vibe.co to enable brands to manage connected TV (CTV) advertising campaigns targeting Walmart audiences.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425087/0/en/sellcord-partners-with-vibe-co-to-bring-connected-tv-advertising-to-walmart-brands-of-all-sizes.html",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7825
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148809739",
+      "published_at": "2026-12-21T13:03:27Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA Tightens Partner Vetting Following Reports of Indirect Sales to China",
+      "summary": "NVIDIA has removed several Southeast Asian customers from its partner list following reports that some chips were being used to provide remote computing power to Chinese firms.",
+      "url": "https://finimize.com/content/wsj-says-nvidias-southeast-asia-sales-raised-china-questions",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9691
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148809370",
+      "published_at": "2026-12-21T13:02:11Z",
+      "source": "fiscal.ai",
+      "title": "Veraxa Biotech Enters T-Cell Engager Collaboration with Johnson & Johnson",
+      "summary": "Veraxa Biotech has entered into a strategic collaboration with Johnson & Johnson to develop T-cell engagers, with potential milestone payments reaching up to $1.112 billion.",
+      "url": "https://www.marketscreener.com/news/veraxa-biotech-enters-up-to-1-11-billion-t-cell-engager-deal-with-johnson-johnson-ce7850d3d88af622",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9132
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148809063",
+      "published_at": "2026-12-21T13:01:43Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Announces Upcoming Security Exposure Management and Perception Tools",
+      "summary": "Microsoft plans to launch new security tools in early 2027 to assist businesses in cataloging digital certificates and identifying software vulnerabilities.",
+      "url": "https://www.varindia.com/news/microsoft-advances-post-quantum-cryptography-deadline-to-2027-amid-rising-ai-risks",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7759
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148801366",
+      "published_at": "2026-12-21T12:32:07Z",
+      "source": "fiscal.ai",
+      "title": "US State Department Announces $3.2 Billion Guided Munitions Sale to Israel Involving Boeing",
+      "summary": "The US State Department has announced a $3.2 billion weapons package for Israel that includes guided munitions manufactured by Boeing.",
+      "url": "https://www.commondreams.org/news/congress-trump-arms-sale-israel",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6877
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148801365",
+      "published_at": "2026-12-21T12:32:07Z",
+      "source": "fiscal.ai",
+      "title": "Atlas Air and Nippon Cargo Airlines Expand Partnership with Two Additional Boeing 747-400 Freighters",
+      "summary": "Atlas Air Worldwide and Nippon Cargo Airlines have extended their service agreement, adding two Boeing 747-400 freighters to their existing partnership.",
+      "url": "https://cargonewswire.com/atlas-air-worldwide-and-nippon-cargo-airlines-expand-strategic-partnership-with-two-additional-boeing-747-400-freighters-2/",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9505
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148801359",
+      "published_at": "2026-12-21T12:32:02Z",
+      "source": "fiscal.ai",
+      "title": "Activist Investors Propose Board Changes at NVIDIA",
+      "summary": "Activist investors have introduced new proposals aimed at increasing board accountability at NVIDIA.",
+      "url": "https://www.marketscreener.com/news/activists-target-nvidia-board-accountability-with-new-proposals-reuters-reports-ce7850d3d888f725",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7801
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148801171",
+      "published_at": "2026-12-21T12:31:43Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Strategists Warn of Risks to S&P 500 Index Fund Strategy",
+      "summary": "Bank of America strategists have issued a report warning that the popular strategy of investing in S&P 500 index funds faces new challenges due to demographic and economic shifts.",
+      "url": "https://www.moomoo.com/news/post/1008181180/a-1-6-trillion-retirement-wave-is-coming-for-your",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9496
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148801168",
+      "published_at": "2026-12-21T12:31:30Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft CEO Satya Nadella Calls for Cybersecurity Reset and Priority Access to AI Models",
+      "summary": "Microsoft CEO Satya Nadella has urged the technology industry to provide cybersecurity experts with priority access to powerful AI models at lower costs to combat the rising threat of AI-powered cyberattacks.",
+      "url": "https://www.newsnow.co.uk/h/Technology/Cyber+Security/AI+Security",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7507
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148791212",
+      "published_at": "2026-12-21T11:32:12Z",
+      "source": "fiscal.ai",
+      "title": "European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face",
+      "summary": "The European Commission has announced it will assess NVIDIA's proposed acquisition of AI platform Hugging Face.",
+      "url": "https://www.marketscreener.com/news/eu-to-evaluate-nvidia-s-planned-acquisition-of-hugging-face-ce7850d3d98af223",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8141
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148791206",
+      "published_at": "2026-12-21T11:32:06Z",
+      "source": "fiscal.ai",
+      "title": "Jefferies Adjusts Price Target on JPMorgan Chase to $315 From $360",
+      "summary": "Investment firm Jefferies has lowered its price target for JPMorgan Chase & Co. while maintaining a 'Hold' rating.",
+      "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-jpmorgan-chase-to-315-from-360-ce7850d2d080f126",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8869
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148791052",
+      "published_at": "2026-12-21T11:31:55Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet Reports 2025 Tax Payments in European Union",
+      "summary": "Alphabet Inc. disclosed its 2025 tax payments and financial performance for its operations within the European Union, specifically detailing figures for regions outside of Ireland.",
+      "url": "https://www.marketscreener.com/news/alphabet-reports-362-million-in-paid-taxes-across-european-union-outside-ireland-in-2025-ce7850d3d98af020",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8946
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148791050",
+      "published_at": "2026-12-21T11:31:46Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Expands Latin American Operations",
+      "summary": "Goldman Sachs is strengthening its financial activities in Latin America as part of a broader regional expansion strategy.",
+      "url": "https://www.euro2day.gr/news/world/article/2385774/h-goldman-sachs-dieyrynei-ton-daneismo-sth-latinik.html",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9464
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-148791048",
+      "published_at": "2026-12-21T11:31:40Z",
+      "source": "fiscal.ai",
+      "title": "P&G's Pepto-Bismol Hosts Festive Marketing Activation in London",
+      "summary": "Procter & Gamble's Pepto-Bismol brand conducted a festive \"Pepto Parade\" in London, featuring a flashmob to promote the brand's iconic jingle.",
+      "url": "https://www.prnewswire.co.uk/news-releases/pepto-bismol-brings-pink-cheer-and-digestive-relief-to-christmas-revellers-with-its-pepto-parade-302972218.html",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8482
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-148631405",
       "published_at": "2026-12-20T02:01:38Z",
@@ -9334,470 +10006,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.8037
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "64edc41539455cb51259d48d438d6fe663227fec74b7952609b7014ebd13099e",
-      "published_at": "2026-12-06T19:55:47Z",
-      "source": "The Motley Fool",
-      "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
-      "summary": "Semafor reported that Nvidia is expected to delay its Form 10-Q for the quarter ended Oct. 25, and the stock fell about 7% on Friday. No reason has been given yet. In 2006, Nvidia missed a 10-Q deadline during a review of its stock option grants; that episode lasted about 11 weeks, ended with restated financials, and included no finding against management. The author notes today's situation differs because investors don't yet know the cause, which reportedly involves export-control investigations and a CEO who resigned and returned within two weeks. He is waiting to learn the explanation before considering a purchase.",
-      "url": "https://www.fool.com/investing/2026/12/06/nvidia-is-expected-to-miss-its-10-q-deadline-here-s-what-happened-the-last-time-in-2006/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9617
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "25771c8250dd0183aef13392d763dea094d9884868b20639e96f709f080436aa",
-      "published_at": "2026-12-06T19:35:02Z",
-      "source": "The Motley Fool",
-      "title": "Warren Buffett Turned $1.3 Billion Into More Than $37 Billion With 1 Stock You Already Know",
-      "summary": "Berkshire Hathaway has held its 400 million Coca-Cola shares since buying them for about $1.3 billion, and the stake is now worth roughly $37.8 billion, about 29 times cost. Coca-Cola paid $816 million in dividends in 2025 alone, equal to 63% of the original cost. Greg Abel, Berkshire's new CEO, named Coca-Cola as a company expected to compound for decades. However, after a roughly 35% rally in 2026, Coca-Cola trades near 28 times earnings with a dividend yield of only about 2.2%, so new buyers face a much less compelling entry point than Berkshire did, though the stock may still be attractive.",
-      "url": "https://www.fool.com/investing/2026/12/06/warren-buffett-turn-usd1-3-billion-into-usd37-billion-with-stock-you-already-know-ko/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fba68a2d7f45455d4435557fffbbb4894b329bc4d-3600x2396.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "BRK.A",
-        "BRK.B",
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.6961
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7c0de871b2fc4ba3b2320fd3bf5ff36c7d758bda181c44474184c5b1fb8d1b2b",
-      "published_at": "2026-12-06T18:46:34Z",
-      "source": "The Motley Fool",
-      "title": "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
-      "summary": "Elon Musk posted on X that Google has expressed interest in renting more computing power from SpaceX, but no contract has been signed and Musk gave no details on size or timing. Google already pays SpaceX about $920 million per month for roughly 110,000 Nvidia chips under a deal running from October 2026 through June 2029, and SpaceX's AI segment now generates over half its revenue, with Anthropic accounting for 34.5% of sales. Google has described its current deal as short-term bridge capacity, and either side can cancel after Dec. 31 with 90 days' notice. With a $1.8 trillion market cap and about 54 times trailing sales, the author considers SpaceX expensive and would prefer a lower price, recommending investors watch whether Google commits to more compute and whether customer concentration falls.",
-      "url": "https://www.fool.com/investing/2026/12/06/elon-musk-says-google-wants-more-spacex-compute-here-s-what-he-didn-t-say/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6b417004f6f88493a9efe0aaabf03a1d914ee525-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "ANT",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "NVDA",
-        "SPCX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7422
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "d18003e729715edba8fbe8138546f2023ed554e6ce1316760e813715013022df",
-      "published_at": "2026-12-06T18:30:02Z",
-      "source": "The Motley Fool",
-      "title": "2 Top Cloud Stocks to Buy for 2027 and Beyond",
-      "summary": "The article argues that cloud computing still has substantial growth ahead, since Andy Jassy says 85% of IT spending remains on-premises. It recommends Amazon, whose AWS segment grew 39% year over year to $46 billion in Q3 with a $578 billion backlog and drives most of the company's operating income despite heavy AI-related spending. It also recommends Alphabet, whose Google Cloud revenue rose 103% to $30.7 billion in Q3 with a $561 billion backlog, while noting the stock has lagged the market this year due to AI spending and negative free cash flow.",
-      "url": "https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa2d6e2dcd13f25cd4145724525e89299d40855cd-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8433
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "86291786cd925f8f8b9ce4a72f9dd86650269eb302061a575f179c8edcfe4c5e",
-      "published_at": "2026-12-06T17:51:02Z",
-      "source": "The Motley Fool",
-      "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
-      "summary": "Motley Fool analyst Matt DiLallo compares Anthropic (around $121, near its record high) and Nvidia (around $139, about 42% below its October record). Anthropic's revenue is growing extraordinarily fast, reaching $17 billion in Q3 2026, but it posts large operating losses, has committed to $895.4 billion in computing spending, and trades at a valuation that already assumes enormous success. Nvidia is highly profitable, with Q3 fiscal 2027 revenue up 103% to $115.8 billion and a forward valuation under 15 times trailing earnings. Based on his five-year scenario models, DiLallo would buy Nvidia first and watch Anthropic for a price below $70, while noting risks for both, including slowing AI infrastructure spending for Nvidia and leadership challenges.",
-      "url": "https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F73fbd05091fd99a4bb6d995f0e43a8782bf43b6f-1280x854.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "ANT",
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7541
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "f6df3e653200acf84c99ff90ecbe67324412b614fd91d00a60045538db6c8949",
-      "published_at": "2026-12-06T17:38:02Z",
-      "source": "The Motley Fool",
-      "title": "Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now?",
-      "summary": "AI stocks sold off in November as investors grew concerned about the high cost of AI infrastructure, uncertain returns on data center spending, and the cost and availability of financing. The article advises investors not to abandon AI stocks but to be more selective. It recommends favoring established firms with strong balance sheets and positive cash flow over speculative companies that rely on external financing, tracking the actual returns on AI spending through metrics like capital expenditures, margins, and free cash flow, and not buying a stock just because its price has fallen, since valuation may have risen as earnings expectations drop. Dollar-cost averaging can help, but averaging down into a deteriorating business can make losses worse.",
-      "url": "https://www.fool.com/investing/2026/12/06/artificial-intelligence-stocks-are-crashing-what-should-investors-do-now/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23e2dbc24ee49a9a8d4caa807f00da12556948ac-8256x5504.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8398
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ade815c09dffca0c667a0d5f51411f50bd10bc8db8dbe88bffdb54c16ad9e9a3",
-      "published_at": "2026-12-06T17:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Bank of America Corporation (NYSE: BAC) — Investors Who Suffered Losses Are Encouraged to Contact the Firm",
-      "summary": "Bronstein, Gewirtz & Grossman, LLC announced a securities class action against Bank of America on behalf of investors who bought BAC securities between August 1, 2025 and October 13, 2026. The complaint alleges Bank of America's Bank Secrecy Act and anti-money laundering compliance program had systemic weaknesses, failed to adequately remediate deficiencies after the 2024 Consent Order, had sanctions compliance gaps, and that the company's statements about these issues and related costs and penalties were misleading. The lead plaintiff deadline is December 15, 2026. The announcement is a law firm solicitation, and the allegations are unproven.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/06/3415995/9788/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-bank-of-america-corporation-nyse-bac-investors-who-suffered-losses-are-encouraged-to-contact-the-fir.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/60f856c5-87a3-4ed5-8a7e-c79d51a4afea",
-      "raw_tickers": [
-        "BAC"
-      ],
-      "all_tickers": [
-        "BAC",
-        "BACpB",
-        "BACpE",
-        "BACpK",
-        "BACpL",
-        "BACpM",
-        "BACpN",
-        "BACpO",
-        "BACpP",
-        "BACpQ",
-        "BACpS",
-        "BMLpG",
-        "BMLpH",
-        "BMLpJ",
-        "BMLpL",
-        "MERpK"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9173
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "249a0f18cc61934ef39f588ca452666fda7f54405770c6b68a848785fbfa30a7",
-      "published_at": "2026-12-06T17:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Build-A-Bear Workshop, Inc. (NYSE: BBW) — Investors Who Suffered Losses Are Encouraged to Contact the Firm",
-      "summary": "A class action lawsuit has been filed against Build-A-Bear Workshop, Inc. on behalf of investors who bought or acquired its securities between May 28, 2026 and August 26, 2026. The complaint alleges the company continued to provide overstated guidance after reducing its 2026 outlook and misled investors about the strength of its relationship with Walmart. Affected investors have until January 19, 2027, to seek appointment as lead plaintiff, though they can share in any recovery without serving in that role.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/06/3415994/9788/en/shareholder-alert-bronstein-gewirtz-grossman-llc-announces-class-action-against-build-a-bear-workshop-inc-nyse-bbw-investors-who-suffered-losses-are-encouraged-to-contact-the-firm.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/60f856c5-87a3-4ed5-8a7e-c79d51a4afea",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "BBW",
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9188
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "b1e7d9a546dc8aa0428b82b5e1a71b541fe96e56d6916c03a6af96ab86c3291e",
-      "published_at": "2026-12-06T14:30:02Z",
-      "source": "The Motley Fool",
-      "title": "Tech Sell-Off: The 1 \"Magnificent Seven\" Stock Most Likely to Double by 2030",
-      "summary": "Brett Schafer argues Amazon is undervalued despite shares trailing the S&P 500 over five years and a tech sell-off. He points to AWS growing 39% year over year to $46 billion in quarterly revenue, fueled by a large AI-driven backlog, and to steady North American e-commerce growth with improving margins. Projecting AWS ARR growth of 30% a year and e-commerce margin expansion to 10%, he estimates 2030 operating earnings near $248 billion. Assuming a multiple of about 20 times earnings, he concludes Amazon's market cap could double to $5.5 trillion, with its stock price doubling as well.",
-      "url": "https://www.fool.com/investing/2026/12/06/tech-sell-off-the-1-magnificent-seven-stock-most-likely-to-double-by-2030/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc2ac81e49a60bcf94bc1093d77d47ac08c19d46b-1865x1294.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9523
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "9f39daaea8479905d0f852d987b883a977f8b75c598777f2b43d4a6807adeea0",
-      "published_at": "2026-12-06T13:19:02Z",
-      "source": "The Motley Fool",
-      "title": "C3.ai Just Delivered More Bad News for Investors",
-      "summary": "C3.ai reported a 29% year-over-year revenue decline to $53.2 million for its fiscal 2027 second quarter and guided to as little as $47 million for the third quarter, signaling further weakness. Revenue has shrunk since founder Thomas Siebel stepped away for health reasons in September 2025, and although he has returned, the decline continues. The company lost $176.9 million on a GAAP basis in the first half of fiscal 2027 and holds $636.9 million in cash, enough to cover near-term losses but limiting its ability to raise funds at a low share price. The stock, near an all-time low, trades at a P/S ratio of about 4.5, which the author considers slightly more expensive on a forward basis given expected revenue declines through fiscal 2028. The author sees C3.ai as not a buy until revenue growth resumes, amid intense competition from Anthropic, OpenAI, and cloud providers.",
-      "url": "https://www.fool.com/investing/2026/12/06/c3-ai-just-delivered-more-bad-news-investors/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb1ecf048dffd7a835b749e7a059ebf7b09861067-2000x1333.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "all_tickers": [
-        "AI",
-        "AMZN",
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.974
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "6e777a5099d40b7df1b41013bab2996a1727d2618a9d2ea2d0cd77d77f7d60dd",
-      "published_at": "2026-12-06T09:02:02Z",
-      "source": "The Motley Fool",
-      "title": "Warren Buffett's Legacy: This Investment Is a Key Part of It and Is One He Recommended for All Investors",
-      "summary": "Following Warren Buffett's death on Dec. 1 at age 96, the article highlights his recommendation that all investors hold a low-cost S&P 500 index fund alongside stock picking. Buffett praised American business and said a low-cost S&P 500 index fund achieves the goal of owning a cross-section of companies likely to do well. He also instructed that 90% of his cash go into an S&P 500 index fund for his wife after his death. The article points to the Vanguard S&P 500 ETF (VOO) as a low-cost option with a 0.03% expense ratio.",
-      "url": "https://www.fool.com/investing/2026/12/06/warren-buffett-s-legacy-this-investment-is-a-key-part-of-it-and-is-one-he-recommended-for-all-investors/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff02a2f3bf4ae18595979874dc2ffefd81d68ed79-5580x3720.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "BRK.A",
-        "BRK.B",
-        "KO",
-        "VOO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8208
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "289caa473133334dd24a636c483a2bd860f27c89f6aaae55fa0086c81a6528eb",
-      "published_at": "2026-12-06T06:44:23Z",
-      "source": "The Motley Fool",
-      "title": "QUALCOMM: 3 Key Takeaways for Long-Term Investors",
-      "summary": "Qualcomm's fourth-quarter fiscal 2026 earnings call (Nov. 4, 2026) showed the chipmaker diversifying beyond smartphones. Custom accelerator shipments to Amazon Web Services began in October, with a target of $15 billion in data center revenue by fiscal 2029. Automotive revenue reached an annualized run rate of about $8 billion, above the $7 billion management expected, with fourth-quarter automotive revenue up nearly 90% year over year. Multiyear licensing renewals with Apple, Huawei, and Transsion stabilize its high-margin QTL licensing revenue. Management expects nonhandset chip sales to exceed 50% of chip sales in fiscal 2027, though investments in data center growth are pressuring near-term gross margins.",
-      "url": "https://www.fool.com/earnings/takeaways/2026/12/06/qualcomm-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "QCOM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9586
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "20feb4ff2d1de0c2f4da37b0630fb9b6b17911257bb71f9cde568f9ac2764e30",
-      "published_at": "2026-12-06T03:35:02Z",
-      "source": "The Motley Fool",
-      "title": "Elon Musk and Jensen Huang Agree on AI's Biggest Bottleneck. 2 Industrial Stocks That Sell the Fix.",
-      "summary": "Elon Musk and Jensen Huang have both highlighted electricity as AI's key bottleneck, as data centers strain grids and draw public and political pushback over power costs. The article suggests three ways to invest in the power theme: NextEra Energy, a large utility leaning into AI demand through its regulated and clean energy businesses and its planned Dominion Energy acquisition; Bloom Energy, whose fuel cells let AI companies bring their own power and whose sales rose 138% year over year, though it is highly volatile; and Caterpillar, whose generators and construction equipment serve data center buildouts, with more diversified and conservative appeal. The author notes that AI spending slowdowns are a risk for all three, and that NextEra may suit investors preferring a steadier option.",
-      "url": "https://www.fool.com/investing/2026/12/05/elon-musk-and-jensen-huang-agree-on-ais-biggest-bottleneck-2-industrial-stocks-that-sell-the-fix/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F966e6b7238dec442a1dc1e6e4cae342d4c3c8928-1285x734.png&w=1200&op=resize",
-      "raw_tickers": [
-        "CAT",
-        "NEE"
-      ],
-      "all_tickers": [
-        "BE",
-        "CAT",
-        "NEE",
-        "NEEpN",
-        "NEEpS",
-        "NEEpT",
-        "NEEpU",
-        "NEEpV",
-        "NEEpW"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CAT",
-        "NEE"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7868
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "2731685df0d1a1064023b313eb1b0a2317e47fe10cf042b032fcde30209791a1",
-      "published_at": "2026-12-06T00:30:02Z",
-      "source": "The Motley Fool",
-      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
-      "summary": "The S&P 500 fell about 11.6% from its October 6 record high to November 20, then regained about 6% by December 4. A CNBC analysis found that since 1946, only 8 of 13 S&P 500 bear markets overlapped with recessions, because stock prices are forward-looking and don't always track the current economy. Forecasters, including S&P Global, Goldman Sachs, and Fidelity, expect solid U.S. growth in 2027, partly due to AI data center investment. The author argues that a bear market in 2027 would not necessarily mean a recession, and that long-term investors should keep buying and holding diversified, low-cost index funds like the Vanguard S&P 500 ETF.",
-      "url": "https://www.fool.com/investing/2026/12/05/history-shows-since-1946-8-of-13-s-and-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F05581ecd8eeb90200c290f88773766d23b0e72a2-1280x853.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS",
-        "GSpA",
-        "GSpC",
-        "GSpD",
-        "SPGI",
-        "VOO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8969
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "98aa385272c504d317cb979d85ab2c1ed5f77607e6dc7754f90441828d7de16b",
-      "published_at": "2026-12-06T00:05:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "BAC DEADLINE ALERT: ROSEN, NATIONAL TRIAL COUNSEL, Encourages Bank of America Corporation Investors to Secure Counsel Before Important December 15 Deadline in Securities Class Action - BAC",
-      "summary": "Rosen Law Firm reminds investors who bought Bank of America (NYSE: BAC) common stock between August 1, 2025 and October 13, 2026 that the lead plaintiff deadline is December 15, 2026. A securities class action alleges that Bank of America and its subsidiary BANA made false or misleading statements by failing to disclose weaknesses in its anti-money laundering and sanctions compliance programs, inadequate remediation under a 2024 Consent Order, and expected costs and penalties. No class has been certified, and investors may join or remain absent class members. The release also includes separate notices for CVRx, Inc. and Build-A-Bear Workshop, Inc. securities class actions.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/06/3415968/673/en/bac-deadline-alert-rosen-national-trial-counsel-encourages-bank-of-america-corporation-investors-to-secure-counsel-before-important-december-15-deadline-in-securities-class-action-.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/745335af-3a3a-4fb5-84c0-fdedc9adf092",
-      "raw_tickers": [
-        "BAC"
-      ],
-      "all_tickers": [
-        "BAC",
-        "BACpB",
-        "BACpE",
-        "BACpK",
-        "BACpL",
-        "BACpM",
-        "BACpN",
-        "BACpO",
-        "BACpP",
-        "BACpQ",
-        "BACpS",
-        "BBW",
-        "BMLpG",
-        "BMLpH",
-        "BMLpJ",
-        "BMLpL",
-        "CVRX",
-        "MERpK"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8247
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "bb59090996f96dd932678cbb23836ab9948c450b49df200a0ffbd82e7743bd53",
-      "published_at": "2026-12-06T00:04:51Z",
-      "source": "The Motley Fool",
-      "title": "Kimberly-Clark vs. Starbucks: Which Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Kimberly-Clark, a steady consumer staples maker of Huggies, Kleenex and Cottonelle, with Starbucks, the global coffee chain. Kimberly-Clark has lower valuation (forward P/E 15.1x vs. 34.1x), a higher dividend yield and beat profit estimates six quarters in a row, but its sales fell about 8.3%, its diaper sales in China slipped and the Kenvue acquisition is expected to weigh on 2027 profit per share. Starbucks has higher revenue (about $37.9B, up 1.9%), a strong comeback with U.S. comparable sales up nearly 8%, and rising profit, though it has a thinner net margin (about 6.7%) and a high P/E. The author picks Starbucks as the better buy for 2027.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/05/kimberly-clark-vs-starbucks-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F497213577468110e4ae04f3160ed91a99378c474-1280x853.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "KMB",
-        "NSRGY",
-        "SBUX",
-        "SUZ",
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6773
       },
       "sentiment_model": "ProsusAI/finbert"
     }
