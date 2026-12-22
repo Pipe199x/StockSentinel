@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "market_regime": "stress",
-  "market_p_stress": 0.9998193458500275,
+  "market_p_stress": 0.9924994311127519,
   "n_assets": 25,
   "n_idle": 25,
   "picks": []

@@ -1,7 +1,247 @@
 {
-  "as_of": "2026-12-21T21:02:43.301644+00:00",
+  "as_of": "2026-12-22T07:53:34.845489+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-149324732",
+      "published_at": "2026-12-22T03:01:52Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase and Bank of America Avoid Higher Capital Surcharges",
+      "summary": "JPMorgan Chase and Bank of America will not face increased capital surcharges next year under the Federal Reserve's current cap.",
+      "url": "https://www.marketscreener.com/news/jpmorgan-chase-co-bank-of-america-avoid-higher-capital-surcharges-next-year-under-fed-cap-ce7850d3dd8eff2c",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7083
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149324724",
+      "published_at": "2026-12-22T03:01:22Z",
+      "source": "fiscal.ai",
+      "title": "Apple Releases Security Updates for watchOS, visionOS, and tvOS",
+      "summary": "Apple has rolled out security-focused software updates for watchOS, visionOS, and tvOS devices.",
+      "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-watchos-27-3-1-visionos-27-3-1-tvos-27-3-1-and-more-to-the-public/",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5785
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149320154",
+      "published_at": "2026-12-22T01:01:33Z",
+      "source": "fiscal.ai",
+      "title": "Apple Siri Settlement Claims Open for iPhone Owners",
+      "summary": "iPhone owners are now eligible to file claims as part of a $250 million settlement related to Apple's Siri voice assistant.",
+      "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8362
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149320153",
+      "published_at": "2026-12-22T01:01:33Z",
+      "source": "fiscal.ai",
+      "title": "Apple Releases macOS Security Updates",
+      "summary": "Apple has rolled out several macOS updates, including versions 27.3.1, 26.7.5, and 15.8.5, to address security vulnerabilities.",
+      "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-macos-27-3-1-macos-26-7-5-macos-15-8-5-and-more/",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.712
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149320148",
+      "published_at": "2026-12-22T01:01:27Z",
+      "source": "fiscal.ai",
+      "title": "Kreate Launches New Storage Products for The Home Depot's HDX and Husky Brands",
+      "summary": "Manufacturing partner Kreate has introduced four new storage products for The Home Depot's private-label HDX and Husky lines, alongside new colorway options.",
+      "url": "https://www.prnewswire.com/news-releases/kreate-debuts-new-storage-products-for-winter-2026-302973124.html",
+      "image_url": null,
+      "raw_tickers": [
+        "HD"
+      ],
+      "all_tickers": [
+        "HD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "HD"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5208
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149319240",
+      "published_at": "2026-12-22T00:01:43Z",
+      "source": "fiscal.ai",
+      "title": "Federal Reserve Informs Bank of America and JPMorgan Chase of Unchanged Capital Requirements for 2027",
+      "summary": "The Federal Reserve has notified Bank of America and JPMorgan Chase that they will not be required to increase capital holdings in 2027 ahead of new bank capital rules taking effect in 2028.",
+      "url": "https://www.marketscreener.com/news/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-ce7850d3dd8df52d",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.4762
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149319239",
+      "published_at": "2026-12-22T00:01:43Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
+      "summary": "Law firms are investigating NVIDIA's use of extended payment terms and potential disclosure issues following a federal securities class action filing.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425622/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny.html",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9127
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149227566",
+      "published_at": "2026-12-21T22:32:34Z",
+      "source": "fiscal.ai",
+      "title": "Enanta and Pfizer Settle Paxlovid Patent Disputes",
+      "summary": "Pfizer and Enanta Pharmaceuticals have reached a settlement to resolve their ongoing patent disputes regarding the COVID-19 treatment Paxlovid.",
+      "url": "https://www.marketscreener.com/news/enanta-pfizer-settle-paxlovid-patent-disputes-with-no-payment-ce7850d3dd8df421",
+      "image_url": null,
+      "raw_tickers": [
+        "PFE"
+      ],
+      "all_tickers": [
+        "PFE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PFE"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.89
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149226578",
+      "published_at": "2026-12-21T22:31:51Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan to Open Blockchain Payment Platform to Japanese Banks",
+      "summary": "JPMorgan Chase is reportedly planning to expand its blockchain-based payment platform to include Japanese financial institutions.",
+      "url": "https://www.moomoo.com/stock/JPM-US?chain_id=Name1K9-3FXPhg.1liitpg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FV-US%2Fcommunity%22%7D",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8347
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149226553",
+      "published_at": "2026-12-21T22:31:34Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA CEO Jensen Huang Issues Year-End Letter Addressing Controversies and Future Projects",
+      "summary": "NVIDIA CEO Jensen Huang sent an end-of-year letter to employees, addressing recent controversies and outlining future initiatives for 2027, including space-based AI computing.",
+      "url": "https://www.moomoo.com/news/post/1008212610/jensen-huang-s-year-end-letter-nvidia-to-expand-from",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5657
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-149093129",
       "published_at": "2026-12-21T20:02:32Z",
@@ -551,30 +791,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.7507
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-148791212",
-      "published_at": "2026-12-21T11:32:12Z",
-      "source": "fiscal.ai",
-      "title": "European Commission to Evaluate NVIDIA's Planned Acquisition of Hugging Face",
-      "summary": "The European Commission has announced it will assess NVIDIA's proposed acquisition of AI platform Hugging Face.",
-      "url": "https://www.marketscreener.com/news/eu-to-evaluate-nvidia-s-planned-acquisition-of-hugging-face-ce7850d3d98af223",
-      "image_url": null,
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8141
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -9148,864 +9364,6 @@
       "sentiment": {
         "label": "positive",
         "score": 0.5318
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "16c437206caabecd496bc56e6e539928e8e7f01b0ff6e39b89772c163b111d50",
-      "published_at": "2026-12-07T23:07:08Z",
-      "source": "The Motley Fool",
-      "title": "Why GE Vernova Stock Got Mashed on Monday",
-      "summary": "GE Vernova (GEV) fell nearly 7% on Monday after J.P. Morgan downgraded the stock from buy to neutral and cut its price target to $950 from $1,000. The downgrade was part of a broader reassessment of electrical equipment and multi-industrial stocks, which followed a recent bounce in AI-related shares, and GE Vernova is a key supplier of power for AI data centers. A new deal to supply three aeroderivative units, adding about 150 megawatts of backup power to a Newfoundland and Labrador Hydro plant in Canada by 2029, did not offset the selloff. The author calls the stock a good buy for investors with a mid-to-long-term horizon who can tolerate volatility.",
-      "url": "https://www.fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F17593b1cb5f940fce09d5c95e64348633ca98c33-5400x3600.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "GEV",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9556
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "196a59cde377cb5284b3ef72b15396952da994a5b5a23fc82c5eaecd39038d0a",
-      "published_at": "2026-12-07T22:50:00Z",
-      "source": "Zacks Investment Research",
-      "title": "2 AI Stocks to Buy After Earnings: MRVL, NTAP",
-      "summary": "A pullback in AI stocks sent the Nasdaq down nearly 4% over two sessions, led by Nvidia's selloff after it delayed its quarterly Form 10-Q filing. The article highlights Marvell Technology and NetApp as attractive revisits after both beat quarterly earnings expectations and issued stronger-than-expected guidance. Marvell's fiscal Q3 revenue hit a record $3.15 billion with data center revenue up 75%, and its Q4 outlook topped estimates, while NetApp's fiscal Q2 revenue rose 35% to a record $2.3 billion on strong all-flash storage sales and it raised its FY27 outlook. The article suggests NetApp trades at a more attractive valuation (about 17X forward earnings versus Marvell's 23X), and gives NetApp a Zacks Rank #1 (Strong Buy) and Marvell a Zacks Rank #2 (Buy).",
-      "url": "https://www.zacks.com/commentary/3041326/2-ai-stocks-to-buy-after-earnings-mrvl-ntap?cid=CS-ZC-FT-investment_ideas-3041326",
-      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default217.jpg",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "MRVL",
-        "NTAP",
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6769
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "2ae461c98790537c70f37e7dc0bf3b7f8f7d855337fe9ce51bca1e0f022974fa",
-      "published_at": "2026-12-07T22:43:00Z",
-      "source": "Zacks Investment Research",
-      "title": "How to Invest Like Warren Buffett: 5 Timeless Lessons",
-      "summary": "This ETF Spotlight podcast episode, hosted with Zacks Senior Equity Strategist Tracey Ryniec, draws investing lessons from Warren Buffett, who stepped down as Berkshire Hathaway CEO at the end of 2025. Key takeaways include the value of long-term holding, the evolution from deep-value 'cigar butt' investing to buying wonderful companies at fair prices, the idea that it's never too late to buy value stocks (citing Berkshire's Apple and Japanese trading house stakes), and the importance of adapting to change. Buffett favored low-cost S&P 500 index funds for most investors, and the article highlights SPYM, VOO, and IVV as low-fee options, plus OPPJ, a Japan-focused fund with a Buffett basket allocation.",
-      "url": "https://www.zacks.com/stock/news/3041317/how-to-invest-like-warren-buffett-5-timeless-lessons?cid=CS-ZC-FT-etf_spotlight-3041317",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/ec/1250.jpg",
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "BRK.A",
-        "BRK.B",
-        "IVV",
-        "OPPJ",
-        "SPYM",
-        "VOO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.9132
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "1d9dbdd8b69717925dc59ab02aa5c0bdebf9feb9f8a035923cb3075dcef4a804",
-      "published_at": "2026-12-07T22:33:28Z",
-      "source": "The Motley Fool",
-      "title": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
-      "summary": "On Dec. 7, 2026, Nvidia shares fell 5.72% to $130.87 after the chipmaker delayed its quarterly 10-Q filing and disclosed material weaknesses in internal financial controls. The company said past financials are not expected to require restatement, but investors are weighing regulatory scrutiny tied to CEO Jensen Huang's congressional testimony about a relationship with a suspected Chinese spy, possible export controls, and multiple price-target cuts, including Citigroup's cut to $190 from $240. Peers AMD and Broadcom also fell amid broader concerns about AI spending, while the S&P 500 and Nasdaq declined about 1% and 1.5%. Nvidia's 10-Q is due by Dec. 9.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AMD",
-        "AVGO",
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.975
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "593753fc2862c035bc284bad99cfd05b51350b7d0ccd9a7c8b75296870dd34a1",
-      "published_at": "2026-12-07T21:37:02Z",
-      "source": "The Motley Fool",
-      "title": "My Top 3 Stocks to Buy Before 2026 Ends",
-      "summary": "Anders Bylund argues that year-end volatility has pushed several AI-linked tech stocks to discounted levels, making them attractive long-term buys. He highlights Taiwan Semiconductor Manufacturing, which controls about 73% of global contract chipmaking and saw third-quarter net income rise 68.7%, with U.S. expansion mitigating tariff risk. He also favors Alphabet, trading below 20 times trailing earnings as its ad and cloud businesses boom, and SoundHound AI, a beaten-down voice AI company with record revenue growth that targets adjusted EBITDA profitability in the second half of 2027 despite not yet being profitable.",
-      "url": "https://www.fool.com/investing/2026/12/07/my-top-3-stocks-to-buy-before-2026-ends/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F704a433b15a6c8b0f36bf1b59e85fb698bbfb77a-3653x2033.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "SOUN",
-        "SOUNW",
-        "TSM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6041
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "5474436ecf0ea593899fc0eb4a5df73136c8db757c413e6c3eb6ad0c96332d9f",
-      "published_at": "2026-12-07T21:30:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Deadline Alert: Build-A-Bear Workshop, Inc. Investors Have Until January 19, 2027 to Seek Lead Plaintiff Role in Securities Fraud Class Action, Glancy Prongay Wolke & Rotter LLP Reminds Investors",
-      "summary": "Glancy Prongay Wolke & Rotter LLP reminds investors that Build-A-Bear Workshop shareholders who bought securities between May 28 and August 26, 2026 have until January 19, 2027 to move for lead plaintiff status in a securities fraud class action (Davis v. Build-A-Bear Workshop, Inc., filed November 17, 2026, in the U.S. District Court for the Eastern District of Missouri). The complaint alleges the company overstated its guidance after a single cut and overstated its relationship with Walmart. After Build-A-Bear reported a $8.9 million revenue decrease, a 15.6% drop in e-commerce demand, and the termination of its Chief Growth Officer on August 27, 2026, the stock fell 27.26% to $28.44. The firm is offering contingency-fee representation, and no class has been certified yet.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416859/34548/en/deadline-alert-build-a-bear-workshop-inc-investors-have-until-january-19-2027-to-seek-lead-plaintiff-role-in-securities-fraud-class-action-glancy-prongay-wolke-rotter-llp-reminds-i.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/a67368e9-bc06-4c5b-a902-dd2d9af3e4f0",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "BBW",
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9702
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "4ddc79f04977c69de7078f4e3bf97b3d10b73904e711448444ad9732fbb9b506",
-      "published_at": "2026-12-07T21:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Deadline Alert: Millrose Properties, Inc. Investors Have Until December 8, 2026 to Seek Lead Plaintiff Role in Securities Fraud Class Action, Glancy Prongay Wolke & Rotter LLP Reminds Investors",
-      "summary": "Glancy Prongay Wolke & Rotter LLP reminds investors that they have until December 8, 2026 to move for lead plaintiff status in a securities fraud class action against Millrose Properties, Inc. (NYSE: MRP). The class covers anyone who bought or acquired Millrose securities from February 7, 2025 to October 2, 2026. The complaint, filed October 9, 2026 in the U.S. District Court for the Southern District of Florida, alleges Millrose hid that its business extended beyond land and development deals for Lennar into leasing, that it bought about $200 million of Lennar homes, and that it leased them out at a loss. The suit follows an October 2, 2026 Hunterbrook report, after which Millrose stock fell 8.53% to $22.51 on October 5, 2026. No class has been certified, and the allegations are unproven.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416830/34548/en/deadline-alert-millrose-properties-inc-investors-have-until-december-8-2026-to-seek-lead-plaintiff-role-in-securities-fraud-class-action-glancy-prongay-wolke-rotter-llp-reminds-inv.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/a67368e9-bc06-4c5b-a902-dd2d9af3e4f0",
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "BA",
-        "BApA",
-        "FRVO",
-        "LEN",
-        "LEN.B",
-        "MDGL",
-        "MRP"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9497
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "0a506d29f172c721b7dc53a4a5715f5d801801525bdc70977778198f5897fcaf",
-      "published_at": "2026-12-07T21:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "SGRY ALERT: Levi & Korsinsky, LLP Notifies Stockholders of an Investigation into the Fairness of the Acquisition of Surgery Partners, Inc. (SGRY)",
-      "summary": "Levi & Korsinsky, LLP announced an investigation into whether the Surgery Partners board harmed stockholders by agreeing to be acquired by HealthSpan Partners, whether all material facts were disclosed, and whether the $23.50-per-share cash price is sufficient. The firm issued similar investigation notices for Varonis Systems (VRNS) and The Baldwin Insurance Group (BWIN). A separate Faruqi & Faruqi reminder notes a securities class action deadline of February 2, 2027 for Boeing (BA) investors.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416831/3080/en/sgry-alert-levi-korsinsky-llp-notifies-stockholders-of-an-investigation-into-the-fairness-of-the-acquisition-of-surgery-partners-inc-sgry.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/d91bd4e6-7d18-43f7-a479-4f992242a82a",
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "BA",
-        "BApA",
-        "BWIN",
-        "SGRY",
-        "VRNS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8558
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "39c45bd873b50b40cf22ca90c35cb39be4ead9029a2f3bbd1c1efcaab502281e",
-      "published_at": "2026-12-07T20:58:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "BWIN ALERT: Levi & Korsinsky, LLP Notifies Stockholders of an Investigation into the Fairness of the Acquisition of The Baldwin Insurance Group, Inc. (BWIN)",
-      "summary": "Levi & Korsinsky, LLP has opened an investigation into whether The Baldwin Insurance Group's board harmed stockholders by agreeing to its September 14, 2026 acquisition by Sequence Holdings and DFO Management, which offers $32.50 per share in cash. The probe also examines whether material facts were fully disclosed and whether the cash consideration is sufficient. The firm is soliciting stockholders for information at no cost. The article also lists similar investigation notices for Varonis Systems (VRNS) and Surgery Partners (SGRY), and a Faruqi & Faruqi reminder about a Boeing (BA) securities class action deadline.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416827/3080/en/bwin-alert-levi-korsinsky-llp-notifies-stockholders-of-an-investigation-into-the-fairness-of-the-acquisition-of-the-baldwin-insurance-group-inc-bwin.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/d91bd4e6-7d18-43f7-a479-4f992242a82a",
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "BA",
-        "BApA",
-        "BWIN",
-        "SGRY",
-        "VRNS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8684
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "b6cbe1be07c77254119fd6d91c7f7ad43e2f67ca351f1b61e9fc8acb3f1894db",
-      "published_at": "2026-12-07T20:44:02Z",
-      "source": "The Motley Fool",
-      "title": "The Best Stock to Invest $1,000 in Right Now",
-      "summary": "Coca-Cola (KO) is up nearly 40% this year, outpacing the S&P 500's 5% gain, and trades near its all-time high. Its high-margin concentrate and syrup business generates strong cash flow that supports dividends raised for 64 consecutive years. The company expects at least 5% organic growth and over 11% comparable EPS growth for the year, with free cash flow projected to rise to $13.0 billion in 2026. Although it is unlikely to repeat those gains over the next 12 months, the author considers it a safe, reasonably valued stock to buy, hold, and forget for a few years.",
-      "url": "https://www.fool.com/investing/2026/12/07/the-best-stock-to-invest-1000-in-right-now/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffae10dd2ae97d7cb5e1f0320edf9cea22405ca0c-6016x4016.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9096
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "4b6d97e6200781c19e9182fb0c5a7822af39d426ceb3645d3642ac91ecced3c0",
-      "published_at": "2026-12-07T20:41:01Z",
-      "source": "The Motley Fool",
-      "title": "Prediction: This Is How Nvidia Stock Will Do in 2027",
-      "summary": "Nvidia shares are down about 30% in 2026, their worst year since 2022, amid rising interest rate concerns and uncertainty over CEO Jensen Huang's China-related scrutiny and leadership future. The author expects 2027 to be another tough year for Nvidia and the broader tech sector, with possible Fed rate hikes and heightened political scrutiny from a Democratic Congress. He predicts the stock could fall below $100 but believes it will eventually recover, making it a potentially attractive buy for patient long-term investors.",
-      "url": "https://www.fool.com/investing/2026/12/07/prediction-this-is-how-nvidia-stock-will-do-in-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9c63cb0351a5e55dde53f4b7b467d84f74484359-2000x1264.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9714
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "4ca23b94ad7b1fb77ce381d6cdd9a269c63a5edd2be14db35b47c14ff64fb857",
-      "published_at": "2026-12-07T19:37:53Z",
-      "source": "The Motley Fool",
-      "title": "BigBear.ai vs. Nebius: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-      "summary": "The article compares BigBear.ai, an AI decision-intelligence software provider mostly serving U.S. defense and intelligence agencies, with Nebius Group, a full-stack AI cloud infrastructure provider. BigBear.ai has almost no debt and deep defense ties, but its revenue fell about 1.5% over the trailing twelve months to $142.1 million, it posted a $180.2 million net loss, and it depends heavily on government contracts and a few major customers. Nebius grew revenue over 500% year over year, reaching $2.2 billion over the trailing twelve months, but it carries heavy negative free cash flow, relies on outside funding, and faces chip supply and competition risks. Although Nebius trades at a higher price-to-sales multiple (12.4x versus 6.3x), the author prefers Nebius as the better 2027 investment because of the multiyear growth runway in AI infrastructure.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/07/bigbear-ai-vs-nebius-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F8634a1a9d06a7300d1c5f6bf0c03827831108221-1291x726.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "BBAI",
-        "NBIS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9657
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "94265cd40fae20ee61ee3dd906aaa7d446a1b2445b3ad9289ba3361cd3d98500",
-      "published_at": "2026-12-07T19:30:02Z",
-      "source": "The Motley Fool",
-      "title": "The 2 Best Dividend Stocks to Buy Now and Hold Forever",
-      "summary": "With the Fed expected to raise rates and the 10-Year Treasury near 5%, Leo Sun argues investors should favor blue chip stocks offering both growth and income over high-yield dividend stocks. He recommends Procter & Gamble, a Dividend King with 70 years of dividend increases, a 67% FCF payout ratio, and a stock at 25x forward earnings. He also recommends Costco, which has raised its dividend for 23 years, grew FCF at a 30.7% CAGR from fiscal 2016 to 2026, and benefits from membership-driven profits, though its 48x forward earnings valuation is high.",
-      "url": "https://www.fool.com/investing/2026/12/07/the-2-best-dividend-stocks-to-buy-now-and-hold-forever/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F850b1d473e72e51500d46173e074550cb1b41a83-2085x1438.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "COST",
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5151
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "3767052eeba6767b1c399b77bc96ff344738a0e47ae1dd44b2ceed22af92f31e",
-      "published_at": "2026-12-07T18:36:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Seattle woman’s medical malpractice suit one of first to test a key legal question, according to Luvera Law Firm: Are corporate clinics accountable for patient safety?",
-      "summary": "Heidi Kirk, 59, was misdiagnosed with cancer she never had and given chemotherapy with a known heart-damage risk, leading to heart failure and a transplant in 2024. Her suit against oncologist Dr. Henry Li, who admitted his diagnosis and prescription fell below the standard of care, and The Polyclinic (now Optum Care Washington, owned by UnitedHealth Group) tests whether corporate negligence, previously limited to hospitals, applies to outpatient clinic systems. A King County judge dismissed the claim against Optum Care as an institution in March 2026, but the Washington Court of Appeals' June 2026 ruling in Zhong v. Matrix Anesthesia held such claims are not limited to hospitals. On December 1, 2026, the Washington Supreme Court denied review, allowing Kirk's case to proceed.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416793/0/en/seattle-woman-s-medical-malpractice-suit-one-of-first-to-test-a-key-legal-question-according-to-luvera-law-firm-are-corporate-clinics-accountable-for-patient-safety.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/6b2a8d22-5db3-4a89-b7de-3fae8c18e623",
-      "raw_tickers": [
-        "UNH"
-      ],
-      "all_tickers": [
-        "UNH"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "UNH"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.6477
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "5422c9491ebde42f07c9ea099345d6d1c0b447049ab7b9b89d5b0f10cbe3eac8",
-      "published_at": "2026-12-07T18:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Intra-tumoral Cancer Therapies Market to Grow at 40% CAGR Through 2036, Driven by Emerging Therapies and Pipeline Innovation | DelveInsight",
-      "summary": "DelveInsight projects the 7MM intra-tumoral cancer therapies market, valued at USD 145 million in 2025 with the US holding about 65% share, to grow at a 40% CAGR from 2026 to 2036. Growth is driven by immunotherapy advances, combinations with checkpoint inhibitors, and a expanding pipeline. Approved products include IMLYGIC, DELYTACT, OBP-301, and TUDRIQEV (FDA accelerated approval August 2026). Key pipeline candidates include NBTXR3 (JNJ-1900) in Phase III for head and neck cancer, INT230-6, NIDLEGY, and CAN-2409, though late-stage attrition and administration challenges remain.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416780/0/en/intra-tumoral-cancer-therapies-market-to-grow-at-40-cagr-through-2036-driven-by-emerging-therapies-and-pipeline-innovation-delveinsight.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/dbcddd65-71dd-4559-8875-ae89ac4f96db",
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "AMGN",
-        "CADL",
-        "CVM",
-        "DSNKY",
-        "INTS",
-        "JNJ",
-        "REPL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6137
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "e9a2fc3db8024a276375ed785d57266dbb0922847f1f289cf582d04cd8f56cba",
-      "published_at": "2026-12-07T17:55:45Z",
-      "source": "The Motley Fool",
-      "title": "Billionaire Michael Saylor Just Pushed Back on Concerns That Quantum Computing or Artificial Intelligence Could Break Bitcoin's Cryptography",
-      "summary": "Bitcoin has fallen sharply, with the token down over 37% in the past month, on fears that quantum computing or AI could someday break the cryptography protecting it. Michael Saylor, executive chair of Strategy, argues Bitcoin is safe today because no one has publicly shown either technology can forge its signatures, and that holders should prepare now through quantum-resistant options. Developers are working on post-quantum signature proposals, and the NSA and major tech firms have urged a faster shift to post-quantum cryptography. The author sees Bitcoin as still viable long term but advises keeping it a small part of a portfolio and monitoring developer progress and any evidence of forged signatures.",
-      "url": "https://www.fool.com/investing/2026/12/07/billionaire-michael-saylor-just-pushed-back-on-concerns-that-quantum-computing-or-artificial-intelligence-could-break-bitcoin-s-cryptography/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F011146d714d26c09329b3be7d157674101421501-2128x1409.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.962
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ddb9bf783a94f10f7dd2bb1126be868352a8ad8ac4b1aacda0b5d6bf056b2987",
-      "published_at": "2026-12-07T17:55:02Z",
-      "source": "The Motley Fool",
-      "title": "Prediction: This Will Be Amazon's Stock Price at the End of 2027",
-      "summary": "Amazon's stock closed at an all-time high of $284.02 on Aug. 3 but has pulled back to about $257. AWS revenue growth accelerated for six straight quarters to 39.3% in Q3 2026, driven by AI workloads, while retail growth slowed and the advertising business showed a recent slowdown. Analysts expect revenue growth of 16% in both 2026 and 2027, with EPS growth slowing from 34% to 14%, as heavy spending on data centers and chips may compress near-term earnings. Amazon's stake in Anthropic and its AWS customer relationship could cushion that pressure. At 24 times forward earnings the stock looks reasonably valued but not undervalued, so the author expects it to trade in the $250s to $260s through year-end 2027, well below its highs, with stronger long-term upside.",
-      "url": "https://www.fool.com/investing/2026/12/07/prediction-this-will-be-amazon-s-stock-price-at-the-end-of-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F604f9a26c01d6d1527a115f2193025b25fec0ecf-2119x1415.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "ANT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9314
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "086c9c2d741535f6351758a3aee0328d7d4bb942b79a0993b7ed69cedbf68245",
-      "published_at": "2026-12-07T17:41:02Z",
-      "source": "The Motley Fool",
-      "title": "Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next.",
-      "summary": "Microsoft shares fell 8.7% in the week ended Dec. 4, 2026, while the S&P 500 was roughly flat, leaving the stock about 19% below its Nov. 4 record. Historically, Microsoft has usually risen a year after similarly steep solo drops, though the two exceptions came during the 2000 antitrust case. The author sees the recent drop as more like a one-time 2013-style setback from a Microsoft 365 outage than a 2000-style breakup threat. The bigger concern is AI competition and OpenAI's slowing revenue, which could hurt what customers pay Microsoft. The author would want to see Microsoft 365 results before buying.",
-      "url": "https://www.fool.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-while-the-market-barely-moved-history-says-what-usually-comes-next/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7084cf4a377dda42a4e2dbbe8bf8c931273f675e-1290x860.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.964
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "b98af7d1ca98d5239ace0bc0585ccdcbdc65787347e76cb95f9973f263d970a0",
-      "published_at": "2026-12-07T17:22:00Z",
-      "source": "Zacks Investment Research",
-      "title": "SOFI Joins FICO's Preferred Program: Can It Boost Mortgage Lending?",
-      "summary": "SoFi Bank has joined FICO's Preferred Program, gaining access to Classic FICO Scores and FICO Score 10T, which incorporates trended credit and rental payment data, to strengthen its mortgage underwriting. The move comes as SoFi's home loan originations rose 44% year over year to $1.4 billion in Q3 2026 and total loan originations hit a record $16.9 billion. Competitors PennyMac Financial Services and JPMorgan Chase also use FICO models in mortgage lending. SoFi shares have fallen 28.1% over three months and trade at a forward P/E of 14.82X versus the industry's 12.14X, though full-year 2026 EPS estimates have risen to 61 cents and the stock carries a Zacks Rank #2 (Buy).",
-      "url": "https://www.zacks.com/stock/news/3041299/sofi-joins-fico-s-preferred-program-can-it-boost-mortgage-lending?cid=CS-ZC-FT-analyst_blog|quick_take-3041299",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/d4/708.jpg",
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "FICO",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "PFSI",
-        "SOFI",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9058
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "cac1cd93a70d8c17a316c7c4b0dd968944629f94c75bf4d7698707dff56c53ba",
-      "published_at": "2026-12-07T16:45:02Z",
-      "source": "The Motley Fool",
-      "title": "Berkshire Hathaway Is Sitting on Over $350 Billion in Cash. What That Could Mean for the Stock Market in 2027",
-      "summary": "Berkshire Hathaway held $352 billion in cash, cash equivalents, and Treasury bills as of Sept. 30. CEO Greg Abel has made moves this year, including acquiring homebuilder Taylor Morrison (total enterprise value $8.5 billion) and buying $10 billion of Alphabet stock, yet the company keeps a large cash pile. The article reads this as a sign that Abel finds few wonderful companies at fair prices, possibly because valuations are high, with the S&P 500 hitting its 28th record high of the year on Oct. 6. It does not signal an imminent crash, and the author argues investors should avoid market timing, instead maintaining a watchlist of quality companies and spare cash to buy during downturns.",
-      "url": "https://www.fool.com/investing/2026/12/07/berkshire-hathaway-is-sitting-on-over-350-billion-in-cash-what-that-could-mean-for-the-stock-market-in-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F944e0431cf34787d4c109a930544ffe9cccff265-2560x1707.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "BRK.A",
-        "BRK.B",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.705
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "64ac174279f2847fd63e6a5d0a69bfec12f6598367b2c896120fe3ab575b17b2",
-      "published_at": "2026-12-07T15:23:02Z",
-      "source": "The Motley Fool",
-      "title": "JPMorgan Chase Raised Its Dividend 10% in September. Should You Buy the Stock 13% Below Its High?",
-      "summary": "JPMorgan Chase raised its quarterly dividend 10% to $1.65 per share, its 16th straight year of increases, supported by a low 27% payout ratio and strong capital. Shares have fallen about 13% from their August all-time closing high of $365 to roughly $317, weighed down by Q3 earnings that missed estimates on higher expenses, raised expense guidance, and a broader bank sell-off over rising rates and inflation concerns. The author calls JPMorgan the best big bank and a solid long-term dividend holding, but suggests waiting for a better entry point given a likely Fed rate hike on Dec. 9.",
-      "url": "https://www.fool.com/investing/2026/12/07/jpmorgan-chase-raised-its-dividend-10-in-september-should-you-buy-the-stock-13-below-its-high/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb873269b43468a5dd014148b574f6f76e46117b7-2000x1200.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9666
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "707ae8839222a88ffa052aa8c89496c7444bb982d88a9a01a23454bcc4d4bf93",
-      "published_at": "2026-12-07T15:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Circana Appoints Lindsey Allen as Chief Product Officer and Mike Ng as Chief Revenue Officer to Accelerate AI-Powered Growth",
-      "summary": "Circana, LLC named Lindsey Allen, a former Microsoft data and AI product executive and most recently Chief Product Officer at Boson AI, as Chief Product Officer, and Mike Ng, previously Chief Revenue Officer at Epsilon, as Chief Revenue Officer, both effective immediately and reporting to CEO Stuart Aitken. The appointments support Circana's strategy to become the intelligence layer of consumer commerce by turning its consumer data and expertise into AI-powered products for clients.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416493/0/en/circana-appoints-lindsey-allen-as-chief-product-officer-and-mike-ng-as-chief-revenue-officer-to-accelerate-ai-powered-growth.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/b9476f6d-c2e7-4498-9e7b-d9cc61aaf0fb",
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.6578
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "c8f4dad0dbcd00fb171387152d87addccdf5571f7b92aee96b094100e955ffb6",
-      "published_at": "2026-12-07T14:45:02Z",
-      "source": "The Motley Fool",
-      "title": "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?",
-      "summary": "Coca-Cola shares have gained about 35.7% through Dec. 3, far outpacing the S&P 500's 8.2% return. The company continues to grow sales (up 8% organically in the first nine months, mostly from volume) and adjusted EPS (up 11%). Its P/E ratio has risen to 28 from 23 at the start of the year, but that matches its 10-year median and sits only modestly above the consumer staples sector's 25. With a 64-year dividend-increase streak and a 2.2% yield (double the S&P 500's), the author considers the stock still a good long-term investment despite the run-up.",
-      "url": "https://www.fool.com/investing/2026/12/07/coca-cola-is-up-36-making-it-one-of-the-best-performing-dow-jones-stocks-this-year-is-there-more-room-to-run/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1c1391dac27f219d90e921d1e00eb76d22990755-1836x1225.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9564
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "b8684819bb5e28fc28a1a90ab9ade01273708f0490d79a7aba35ab6bf12a5ccb",
-      "published_at": "2026-12-07T14:31:02Z",
-      "source": "The Motley Fool",
-      "title": "The 1 Dividend ETF I'm Buying in 2027 and Holding for Decades",
-      "summary": "Matt DiLallo says he will keep buying the Schwab U.S. Dividend Equity ETF (SCHD) in 2027 and hold it for decades despite its roughly 33% total return in 2026 and $125 billion in assets, which make it the largest U.S. dividend-focused ETF. The fund charges a 0.06% expense ratio and holds about 100 dividend payers that pass financial-strength screens. SCHD's payout more than doubled from 2017 to 2025, but its dividend growth stalled in 2026, with the first three quarterly payments up less than 1% year over year. DiLallo plans to raise SCHD to 6%-8% of his wife's IRA gradually, buying on pullbacks to $34-$34.50 rather than chasing the rally, and will watch 2027 payout growth and index reconstitution changes.",
-      "url": "https://www.fool.com/investing/2026/12/07/the-1-dividend-etf-i-m-buying-in-2027-and-holding-for-decades/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3e0174d614ec9c3e0367f10f77c758241c710647-1280x720.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "HD",
-        "PG"
-      ],
-      "all_tickers": [
-        "HD",
-        "PG",
-        "SCHD",
-        "TXN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "HD",
-        "PG"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5856
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "c6836017c78db8260fae1a86c530943dc51a2534415e9f7fe5e08cdc472ee818",
-      "published_at": "2026-12-07T13:00:05Z",
-      "source": "Zacks Investment Research",
-      "title": "Walmart Inc. (WMT) is Attracting Investor Attention: Here is What You Should Know",
-      "summary": "Walmart (WMT) has been heavily searched on Zacks.com. Over the past month its shares returned +1% versus a -5% change in the Zacks S&P 500 composite, while its Retail - Supermarkets industry fell 1.8%. Consensus estimates for the current quarter EPS ($0.77, +4.1% YoY) dipped slightly, while current fiscal year EPS ($2.89, +9.5%) rose 0.5% over 30 days and next fiscal year EPS ($3.22, +11.5%) was unchanged. Revenue estimates point to +4.8% growth this quarter and +5.7% for the current fiscal year, but -1.9% for next fiscal year. Walmart beat EPS and revenue consensus estimates in each of the trailing four quarters. It carries a Zacks Rank #3 (Hold), suggesting market-in-line near-term performance, and a Zacks Value grade of D, indicating a premium valuation versus peers.",
-      "url": "https://www.zacks.com/stock/news/3040823/walmart-inc-wmt-is-attracting-investor-attention-here-is-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3040823",
-      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default353.jpg",
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5005
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "b8f916d62b64cebbb5f683d6688b75e6de23842fd90c7d27b4bda1de7cbaa198",
-      "published_at": "2026-12-07T13:00:04Z",
-      "source": "Zacks Investment Research",
-      "title": "Is Trending Stock The Home Depot, Inc. (HD) a Buy Now?",
-      "summary": "Home Depot shares returned +3.9% over the past month, outperforming the Zacks S&P 500 composite's -5% decline, while its industry lost 0.6%. Zacks analysts note that consensus current-quarter EPS of $2.76 (+1.5% YoY) fell 2.1% over the last 30 days, and the current fiscal year estimate of $14.97 (+1.9%) slipped 0.2%. Next fiscal year EPS of $15.71 (+5%) dropped 1.8% in the past month. Revenue estimates point to growth of +4.3% this fiscal year and +3.3% next year. Home Depot beat revenue estimates in each of the last four quarters but met EPS consensus only three times. It holds a Zacks Rank #3 (Hold) and a Zacks Value Style Score of C, suggesting it may perform in line with the broader market near term.",
-      "url": "https://www.zacks.com/stock/news/3040829/is-trending-stock-the-home-depot-inc-hd-a-buy-now?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3040829",
-      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default355.jpg",
-      "raw_tickers": [
-        "HD"
-      ],
-      "all_tickers": [
-        "HD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "HD"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.952
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "99811b401836b8d8aa42980106a48be8fa16f7ed4f6fa4937f503f65cfc0ad35",
-      "published_at": "2026-12-07T12:58:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Take the Zacks Approach to Beat the Markets: GE, HD & APG",
-      "summary": "U.S. stocks ended lower last week as the Nasdaq fell 1.20%, the S&P 500 dropped 0.65% and the Dow slipped 0.12%, amid concerns over AI spending, persistent inflation, Middle East-driven oil price increases, and a market-implied 92.5% chance of a December Fed rate hike. Economic data was mixed but generally resilient, with ISM Manufacturing at 55.4, Services at 55.8, and 76,000 private jobs added in November. Zacks highlighted recent gains in several of its rated and model-portfolio stocks, including Consolidated Edison and GE Aerospace (upgraded to Zacks Rank #2 on October 6), Nucor and ZIM (upgraded to Outperform on October 13), GE HealthCare and Ulta Beauty (Focus List), Mettler-Toledo and Amgen (ECAP), ADP and Home Depot (ECDP), and APi Group (Top 10 for 2026).",
-      "url": "https://www.zacks.com/stock/news/3040815/take-the-zacks-approach-to-beat-the-markets-ge-hd-apg?cid=CS-ZC-FT-analyst_blog|investment_ideas-3040815",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/fa/77.jpg",
-      "raw_tickers": [
-        "HD"
-      ],
-      "all_tickers": [
-        "ADP",
-        "AMGN",
-        "APG",
-        "ED",
-        "GE",
-        "GEHC",
-        "HD",
-        "MTD",
-        "NOBL",
-        "NUE",
-        "ULTA",
-        "ZIM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "HD"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9469
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ed063e0814d1386599d1136a39dfdc35a2fe9914bc9fa5c347e1b6020ea3c47b",
-      "published_at": "2026-12-07T12:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Relay Therapeutics Completes FDA Meeting on Design of Phase 3 Trial of Zovegalisib Triplet Combination in Front-Line HR+/HER2-, PI3Kα-Mutated Breast Cancer",
-      "summary": "Relay Therapeutics said it completed an FDA meeting on a Phase 3 trial design testing zovegalisib plus atirmociclib and endocrine therapy in front-line HR+/HER2-, PI3Kα-mutated breast cancer, covering both endocrine-sensitive (640 patients, with an AI) and endocrine-resistant (360 patients, with fulvestrant) disease against CDK4/6 inhibitor-based controls. The trial is estimated to start in early 2027, the Phase 1/2 ReDiscover triplet data update is expected in 2027, and ReDiscover-2 enrollment is expected to complete in mid-2027. The company also plans an ASH 2026 presentation on zovegalisib in vascular anomalies on December 14, 2026.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416164/0/en/relay-therapeutics-completes-fda-meeting-on-design-of-phase-3-trial-of-zovegalisib-triplet-combination-in-front-line-hr-her2-pi3k%CE%B1-mutated-breast-cancer.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/079b6db5-ce81-4a81-9cde-d97f86c569ae",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "PFE",
-        "RLAY"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8641
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "583902f1bbe529608157e78369eabc9a93e368659ffbaf6b6d8a9a71f7ee397a",
-      "published_at": "2026-12-07T11:31:02Z",
-      "source": "The Motley Fool",
-      "title": "The Stock Market Just Flashed a Rare Warning for the 2nd Time This Century. Here's What History Says Is Coming in 2027.",
-      "summary": "The S&P 500's CAPE ratio has been above 40 for six straight months, a level seen only during the dot-com bubble from 1999 to 2000. Historically, paying such high valuations has led to weak long-term returns, as an investor who bought at the peak of that period would have lost about 36% of purchasing power after 10 years. Forecasts for 2027 diverge: Goldman Sachs expects continued gains, while BCA Research expects a tougher path tied to doubts about AI spending. The author suggests that dollar-cost averaging into high-quality companies could be a sound strategy, since a downturn could offer a chance to buy at lower prices.",
-      "url": "https://www.fool.com/investing/2026/12/07/the-stock-market-just-flashed-a-rare-warning-for-the-2nd-time-this-century-here-s-what-history-says-is-coming-in-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F54e446ace6e5f733cb602c4896cfee878a95acef-6667x5000.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS",
-        "GSpA",
-        "GSpC",
-        "GSpD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8932
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "d1187e9aec68e32e20e3424e83c683c58bd1c7c409cfe120efb36b97260ddc84",
-      "published_at": "2026-12-07T10:06:02Z",
-      "source": "The Motley Fool",
-      "title": "8 Standout Stocks Warren Buffett Wants His Successor, Greg Abel, to Hold \"Indefinitely\"",
-      "summary": "Following Warren Buffett's death at age 96 on Dec. 1, this article revisits the eight stocks he said in his 2023 shareholder letter Berkshire Hathaway should be maintained indefinitely. These include Coca-Cola and American Express, Berkshire's longest-held stakes with yields on cost of roughly 65% and 45%, Occidental Petroleum as an integrated energy holding, and Japan's five sogo shosha trading houses (Mitsubishi, Itochu, Mitsui, Marubeni, Sumitomo). Buffett's investing principles are expected to persist under successor Greg Abel, who likely will keep these holdings.",
-      "url": "https://www.fool.com/investing/2026/12/07/8-standout-stocks-warren-buffett-wants-his-successor-greg-abel-to-hold-indefinitely/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb63e4e97a272fc30783eace96bd84af3ff7f42e9-2048x1365.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "AXP",
-        "BRK.A",
-        "BRK.B",
-        "ITOCY",
-        "KO",
-        "MARUY",
-        "MITSY",
-        "MTSUY",
-        "OXY",
-        "OXY.WS",
-        "SSUMY"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.9507
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "1b54ebcdc691b7c7edbede3962518dbc58dfbec9e094ee6d411a7c42ccda861a",
-      "published_at": "2026-12-07T04:20:55Z",
-      "source": "The Motley Fool",
-      "title": "Cirrus Logic's 2027 Outlook: Diversification Into High-Performance Mixed-Signal Applications",
-      "summary": "Cirrus Logic (CRUS) designs energy-efficient mixed-signal chips for audio, haptics, and camera control. The article highlights its debt-free balance sheet, about $1.1 billion in cash and investments, and 23% non-GAAP operating margin, along with expansion into high-performance mixed-signal (HPMS) areas such as industrial imaging and PC audio. It also flags extreme customer concentration, with Apple accounting for roughly 90% of revenue, and limited AI exposure. The stock scored 81 on The Motley Fool's Hidden Gems Superscore (Strong), with a trailing P/E of 14.62 and a 28% decline over six months.",
-      "url": "https://www.fool.com/coverage/moneyball/2026/12/06/cirrus-logic-s-2027-outlook-diversification-into-high-performance-mixed-signal-applications/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F35150ea777bcc685558e37e0ba20b6632ecc94c1-2119x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "CRUS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8037
       },
       "sentiment_model": "ProsusAI/finbert"
     }
