@@ -1,7 +1,487 @@
 {
-  "as_of": "2026-12-22T07:53:34.845489+00:00",
+  "as_of": "2026-12-22T19:17:56.788953+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-149697001",
+      "published_at": "2026-12-22T19:01:56Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet's Google Voluntarily Dismisses Lawsuit Against SerpApi",
+      "summary": "Alphabet's Google has voluntarily dismissed its legal action against SerpApi.",
+      "url": "https://www.marketscreener.com/news/alphabet-s-google-voluntarily-dismisses-lawsuit-against-serpapi-ce7959dad981f621",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8814
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149696987",
+      "published_at": "2026-12-22T19:01:50Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America CEO Brian Moynihan Discusses Congressional Outlook for Banking",
+      "summary": "Bank of America CEO Brian Moynihan stated he expects the incoming Congress to increase its focus on the banking industry, particularly regarding affordability and consumer protection.",
+      "url": "https://www.marketscreener.com/news/bofa-s-moynihan-expects-congress-to-focus-more-on-banks-ce7959dad981f22d",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9002
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149696986",
+      "published_at": "2026-12-22T19:01:50Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Corporation Discloses Change in Holding of Workspace Group PLC",
+      "summary": "Bank of America Corporation reported a reduction in its total interest in Workspace Group PLC to 10.97% following a threshold crossing.",
+      "url": "https://www.investegate.co.uk/announcement/rns/workspace-group--wkp/holding-s-in-company/9939485",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9473
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149696983",
+      "published_at": "2026-12-22T19:01:48Z",
+      "source": "fiscal.ai",
+      "title": "Securities Class Action Lawsuit Filed Against Caterpillar Inc.",
+      "summary": "A securities class action lawsuit has been filed against Caterpillar Inc. alleging that the company made false and misleading statements regarding product demand and dealer inventory levels.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426294/10782/en/gainey-mckenna-egleston-announces-a-class-action-lawsuit-has-been-filed-against-caterpillar-inc-cat.html",
+      "image_url": null,
+      "raw_tickers": [
+        "CAT"
+      ],
+      "all_tickers": [
+        "CAT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CAT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9379
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149696966",
+      "published_at": "2026-12-22T19:01:38Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Files Regulatory Disclosure Regarding Permanent TSB Group Holdings",
+      "summary": "The Goldman Sachs Group, Inc. submitted a TR-1 notification disclosing its aggregate interest in Permanent TSB Group.",
+      "url": "https://www.investegate.co.uk/announcement/rns/permanent-tsb-group-holdings-cdi---ptsb/holding-s-in-company/9939496",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9182
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149696956",
+      "published_at": "2026-12-22T19:01:28Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Reports Ongoing Xbox Live Outage",
+      "summary": "Microsoft is experiencing an extended service outage affecting Xbox Live, with users reporting difficulties signing in and playing online.",
+      "url": "https://www.marketscreener.com/news/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-ce7959dad98ff426",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9712
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149696954",
+      "published_at": "2026-12-22T19:01:25Z",
+      "source": "fiscal.ai",
+      "title": "Apple Releases Security Updates for iOS and iPadOS",
+      "summary": "Apple has released software updates for its operating systems to address a critical security vulnerability that has been actively exploited.",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449287-angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-397.htm",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.6398
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149696952",
+      "published_at": "2026-12-22T19:01:25Z",
+      "source": "fiscal.ai",
+      "title": "J.P. Morgan Asset Management Announces Estimated December 2026 Cash Distributions for JPMorgan ETFs",
+      "summary": "J.P. Morgan Asset Management has announced the estimated cash distributions for its JPMorgan ETFs listed on the Toronto Stock Exchange for December 2026.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/en/jpmorgan-announces-estimated-cash-distributions-for-the-jpmorgan-etfs.html",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9254
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149535485",
+      "published_at": "2026-12-22T16:02:31Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Issues Sell Rating for SSP Group plc",
+      "summary": "Goldman Sachs downgraded its outlook on SSP Group plc, assigning the stock a 'Sell' rating and lowering its price target.",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/ssp-group-plc-goldman-sachs-gibt-eine-verkaufsbewertung-ab-ce7850d3d08cfe20",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9481
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149535481",
+      "published_at": "2026-12-22T16:02:03Z",
+      "source": "fiscal.ai",
+      "title": "Texas Appeals Court Rules in Favor of Johnson & Johnson in Tylenol-Autism Litigation",
+      "summary": "A Texas appeals court has ruled in favor of Johnson & Johnson and Kenvue Inc. regarding a lawsuit alleging links between Tylenol and autism.",
+      "url": "https://www.marketscreener.com/news/texas-appeals-court-sides-with-johnson-johnson-kenvue-inc-in-tylenol-autism-case-ce7959dad98bf227",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7816
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149534669",
+      "published_at": "2026-12-22T16:01:30Z",
+      "source": "fiscal.ai",
+      "title": "CEO Jensen Huang Confirms Succession Plan for NVIDIA",
+      "summary": "NVIDIA CEO Jensen Huang has confirmed that the company has established a formal succession plan.",
+      "url": "https://www.moomoo.com/news/post/1008313114/jensen-huang-says-nvidia-now-has-succession-plan-bloomberg-reports",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9344
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149465205",
+      "published_at": "2026-12-22T14:31:24Z",
+      "source": "fiscal.ai",
+      "title": "Walmart Expands Retail Distribution of AXIL Brands Products",
+      "summary": "Walmart is expanding its in-store selection of AXIL Brands' hearing protection and enhancement products to approximately 424 additional locations.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425895/0/en/axil-brands-expands-walmart-distribution-of-mx-lt-passive-mx-lt-pro-and-gs-all-in-one-ear-buds-to-approximately-424-additional-stores.html",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9256
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149419512",
+      "published_at": "2026-12-22T13:02:10Z",
+      "source": "fiscal.ai",
+      "title": "Stifel Nicolaus Adjusts Johnson & Johnson Price Target",
+      "summary": "Stifel Nicolaus has revised its price target for Johnson & Johnson, lowering it from $260 to $252.",
+      "url": "https://www.marketscreener.com/news/stifel-nicolaus-adjusts-johnson-johnson-price-target-to-252-from-260-ce7850d3d18ef423",
+      "image_url": null,
+      "raw_tickers": [
+        "JNJ"
+      ],
+      "all_tickers": [
+        "JNJ"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JNJ"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9378
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149419508",
+      "published_at": "2026-12-22T13:02:09Z",
+      "source": "fiscal.ai",
+      "title": "Procter & Gamble Using Retailer Sales Data to Keep Products in Stock",
+      "summary": "Procter & Gamble is leveraging real-time retailer sales data to optimize its supply chain and ensure product availability for consumers.",
+      "url": "https://www.marketscreener.com/news/procter-gamble-using-retailer-sales-data-to-keep-products-in-stock-ce7850d3d181ff2d",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.5824
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149407975",
+      "published_at": "2026-12-22T12:31:40Z",
+      "source": "fiscal.ai",
+      "title": "The Coca-Cola Bottling Company of Saudi Arabia Partners with Rooya for AI-Powered Fleet Safety",
+      "summary": "The Coca-Cola Bottling Company of Saudi Arabia (CCBCSA) has collaborated with Saudi technology firm Rooya to implement AI-enabled video telematics across its delivery fleet to enhance road safety and operational efficiency.",
+      "url": "https://www.prnewswire.com/news-releases/the-coca-cola-bottling-company-of-saudi-arabia-collabore-avec-rooya-pour-ameliorer-la-securite-de-son-parc-de-vehicules-grace-a-la-telematique-video-basee-sur-lia-302973160.html",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8868
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149390524",
+      "published_at": "2026-12-22T11:32:12Z",
+      "source": "fiscal.ai",
+      "title": "Korea Aerospace Industries Secures Additional Boeing 787 Supply Order",
+      "summary": "Korea Aerospace Industries has received an additional order from The Boeing Company to supply engine mounting structures for the B787 aircraft.",
+      "url": "https://www.marketscreener.com/news/korea-aerospace-industries-secures-krw233-92-billion-additional-boeing-b787-supply-order-ce7850d3df80f522",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9374
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149390523",
+      "published_at": "2026-12-22T11:32:11Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet, Spotify, and TikTok Under Investigation in Italy Over Unpaid VAT",
+      "summary": "Italian authorities have added Alphabet, Spotify, and TikTok to an ongoing investigation concerning unpaid value-added tax (VAT).",
+      "url": "https://www.marketscreener.com/news/spotify-google-tiktok-under-investigation-in-italy-over-unpaid-vat-ce7850d3d189f326",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9585
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149390519",
+      "published_at": "2026-12-22T11:32:04Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet and Microsoft Targeted by Italian Competition Authority Probe",
+      "summary": "The Italian Competition Authority has launched an investigation into Alphabet and Microsoft regarding their digital-services practices.",
+      "url": "https://www.marketscreener.com/news/alphabet-microsoft-face-italian-competition-authority-probe-ce7850d3de88f522",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8337
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149390233",
+      "published_at": "2026-12-22T11:31:44Z",
+      "source": "fiscal.ai",
+      "title": "The Goldman Sachs Group, Inc. Files Voting Rights Notification for LEG Immobilien SE",
+      "summary": "The Goldman Sachs Group, Inc. issued a regulatory notification regarding its voting rights holdings in German real estate company LEG Immobilien SE.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036850206",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8296
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149390229",
+      "published_at": "2026-12-22T11:31:30Z",
+      "source": "fiscal.ai",
+      "title": "US Congress Passes New Export Restrictions on Advanced Semiconductors",
+      "summary": "The US Congress has passed legislation imposing strict export controls on advanced microchips and production equipment to countries including China, impacting major semiconductor companies like NVIDIA.",
+      "url": "https://www.finanzen.net/nachricht/aktien/markt-usa-kongress-schickt-technologiewerte-auf-talfahrt-16128925",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9571
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-149324732",
       "published_at": "2026-12-22T03:01:52Z",
@@ -71,30 +551,6 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.8362
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-149320153",
-      "published_at": "2026-12-22T01:01:33Z",
-      "source": "fiscal.ai",
-      "title": "Apple Releases macOS Security Updates",
-      "summary": "Apple has rolled out several macOS updates, including versions 27.3.1, 26.7.5, and 15.8.5, to address security vulnerabilities.",
-      "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-macos-27-3-1-macos-26-7-5-macos-15-8-5-and-more/",
-      "image_url": null,
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.712
       },
       "sentiment_model": "ProsusAI/finbert"
     },
