@@ -1,7 +1,391 @@
 {
-  "as_of": "2026-12-22T19:17:56.788953+00:00",
+  "as_of": "2026-12-23T07:45:51.617974+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-150026207",
+      "published_at": "2026-12-23T03:02:03Z",
+      "source": "fiscal.ai",
+      "title": "BofA Securities Adjusts Price Target for The New York Times",
+      "summary": "BofA Securities raised its price target for The New York Times Company to $82 from $75 while maintaining a Neutral rating.",
+      "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-new-york-times-to-82-from-75-maintains-neutral-rating-ce7850d3d08df224",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9471
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-150026141",
+      "published_at": "2026-12-23T03:01:42Z",
+      "source": "fiscal.ai",
+      "title": "The Goldman Sachs Group, Inc. Increases Voting Rights Position in Nagarro SE",
+      "summary": "The Goldman Sachs Group, Inc. filed a regulatory notification disclosing an increase in its total voting rights position in Nagarro SE to 9.56%.",
+      "url": "https://www.investegate.co.uk/announcement/eqs/nagarro-se-n-ord-shs--0aa3/eqs-pvr-nagarro-se-release-according-to-art-/9939906",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9334
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-150026136",
+      "published_at": "2026-12-23T03:01:28Z",
+      "source": "fiscal.ai",
+      "title": "Senator Elizabeth Warren Calls for DOJ Scrutiny of NVIDIA's Hugging Face Acquisition",
+      "summary": "Senator Elizabeth Warren has urged the U.S. Department of Justice to closely examine NVIDIA's proposed $12.93 billion acquisition of Hugging Face, citing concerns over market dominance.",
+      "url": "https://www.manilatimes.net/2026/12/23/business/foreign-business/nvidias-13b-hugging-face-acquisition-under-fire/2496223",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.7573
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-150020898",
+      "published_at": "2026-12-23T01:02:52Z",
+      "source": "fiscal.ai",
+      "title": "Boeing Unit Awarded $913 Million US Special Operations Command Contract",
+      "summary": "A Boeing business unit has secured a $913 million contract from the U.S. Special Operations Command.",
+      "url": "https://www.marketscreener.com/news/boeing-unit-wins-913-million-us-special-operations-command-contract-ce7959dadb89f121",
+      "image_url": null,
+      "raw_tickers": [
+        "BA"
+      ],
+      "all_tickers": [
+        "BA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9433
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-150020167",
+      "published_at": "2026-12-23T00:01:33Z",
+      "source": "fiscal.ai",
+      "title": "Amazon Web Services Awards Additional Grant Funding to Change Agents Corporation",
+      "summary": "Amazon Web Services (AWS) has provided a second tranche of grant funding to Change Agents Corporation to support its development of agentic AI software.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425968/0/en/change-agents-awarded-additional-grant-funding-from-amazon-web-services-launches-catch-up-agentic-ai-video-studio.html",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8543
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-150020166",
+      "published_at": "2026-12-23T00:01:32Z",
+      "source": "fiscal.ai",
+      "title": "Abarta Coca-Cola Teamsters Ratify New Agreement",
+      "summary": "Members of Teamsters Local 110 at Abarta Coca-Cola facilities in Pennsylvania have ratified a new four-year contract, ending a strike that began in October.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261222ph25797/abarta-coca-cola-teamsters-win-strike-ratify-new-agreement",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5368
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149914452",
+      "published_at": "2026-12-22T22:31:47Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Economics Team Review of 2026 Forecasts",
+      "summary": "Goldman Sachs economists reviewed their 2026 economic outlook, noting successes in GDP growth predictions while acknowledging inaccuracies in inflation and interest-rate forecasts.",
+      "url": "https://www.moomoo.com/news/post/1008283773/goldman-s-economics-team-got-more-right-than-wrong-except",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.6657
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149914450",
+      "published_at": "2026-12-22T22:31:47Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs CISO Recognized in CI50 Research",
+      "summary": "The security chief at Goldman Sachs was named among the top 50 CISOs leading efforts to defend against AI-driven cyberattacks in new research from Mate Security and The Columbiae Group.",
+      "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/mate-securitys-ci50-names-the-50-cisos-leading-the-defense-agains-1563527",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7891
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149914443",
+      "published_at": "2026-12-22T22:31:41Z",
+      "source": "fiscal.ai",
+      "title": "Apple Posts Government-Mandated Notice on South Korean App Store Violations",
+      "summary": "Apple has published a government-mandated notice on its South Korean App Store regarding a corrective order for violating the Telecommunications Business Act.",
+      "url": "https://appleosophy.com/wire/snu06wi/",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9545
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149914436",
+      "published_at": "2026-12-22T22:31:36Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase & Co. Reports Increase in Voting Rights in Intertek Group",
+      "summary": "JPMorgan Chase & Co. disclosed an increase in its aggregate economic interest in Intertek Group to 8.035812%.",
+      "url": "https://www.investegate.co.uk/announcement/rns/intertek-group--itrk/holding-s-in-company/9939385",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9454
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149914435",
+      "published_at": "2026-12-22T22:31:35Z",
+      "source": "fiscal.ai",
+      "title": "Google DeepMind Develops Security Oversight Agent to Reduce Prompt Injections",
+      "summary": "Google DeepMind has introduced a security oversight agent that has demonstrated a nearly threefold reduction in prompt injections during testing.",
+      "url": "https://www.moomoo.com/news/post/1008310652/google-s-deepmind-says-ai-agent-cuts-prompt-injections-nearly",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9389
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149852267",
+      "published_at": "2026-12-22T21:32:03Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet's Waymo Triples Commercial Footprint in 2026",
+      "summary": "Alphabet's autonomous driving subsidiary, Waymo, significantly expanded its commercial operations throughout 2026.",
+      "url": "https://www.marketscreener.com/news/alphabet-s-waymo-triples-commercial-footprint-in-2026-ce7959dad88bf422",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9396
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149851216",
+      "published_at": "2026-12-22T21:31:44Z",
+      "source": "fiscal.ai",
+      "title": "Raymond James Analysts Comment on UnitedHealth Group Guidance",
+      "summary": "Raymond James analysts suggest UnitedHealth Group's initial adjusted EPS guidance of over $23.50 may be conservative.",
+      "url": "https://www.moomoo.com/hans/news/post/1008317735/health-care-roundup-market-talk",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.4967
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149759290",
+      "published_at": "2026-12-22T20:02:36Z",
+      "source": "fiscal.ai",
+      "title": "S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook",
+      "summary": "S&P Global Ratings has downgraded NVIDIA Corporation's credit rating from 'AA' to 'AA-', citing elevated management and governance risks.",
+      "url": "https://www.marketscreener.com/news/nvidia-downgraded-to-aa-by-s-p-outlook-negative-ce7959dad98ffe23",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9665
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149759289",
+      "published_at": "2026-12-22T20:02:34Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC",
+      "summary": "JPMorgan Chase & Co. reported crossing a 5% voting rights threshold in Burberry Group PLC as of December 17, 2026.",
+      "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9939759",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8359
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-149758261",
+      "published_at": "2026-12-22T20:01:36Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Resolves Xbox Service Outage",
+      "summary": "Microsoft experienced and subsequently resolved an outage affecting Xbox Live services caused by cloud servers falling out of sync.",
+      "url": "https://www.marketscreener.com/news/microsoft-resolves-xbox-outage-citing-server-issue-update-ce7959dad888f527",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9664
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-149697001",
       "published_at": "2026-12-22T19:01:56Z",
@@ -195,30 +579,6 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "alpaca-149535485",
-      "published_at": "2026-12-22T16:02:31Z",
-      "source": "fiscal.ai",
-      "title": "Goldman Sachs Issues Sell Rating for SSP Group plc",
-      "summary": "Goldman Sachs downgraded its outlook on SSP Group plc, assigning the stock a 'Sell' rating and lowering its price target.",
-      "url": "https://de.marketscreener.com/boerse-nachrichten/ssp-group-plc-goldman-sachs-gibt-eine-verkaufsbewertung-ab-ce7850d3d08cfe20",
-      "image_url": null,
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9481
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
       "id": "alpaca-149535481",
       "published_at": "2026-12-22T16:02:03Z",
       "source": "fiscal.ai",
@@ -387,30 +747,6 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "alpaca-149390523",
-      "published_at": "2026-12-22T11:32:11Z",
-      "source": "fiscal.ai",
-      "title": "Alphabet, Spotify, and TikTok Under Investigation in Italy Over Unpaid VAT",
-      "summary": "Italian authorities have added Alphabet, Spotify, and TikTok to an ongoing investigation concerning unpaid value-added tax (VAT).",
-      "url": "https://www.marketscreener.com/news/spotify-google-tiktok-under-investigation-in-italy-over-unpaid-vat-ce7850d3d189f326",
-      "image_url": null,
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOGL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9585
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
       "id": "alpaca-149390519",
       "published_at": "2026-12-22T11:32:04Z",
       "source": "fiscal.ai",
@@ -431,30 +767,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.8337
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-149390233",
-      "published_at": "2026-12-22T11:31:44Z",
-      "source": "fiscal.ai",
-      "title": "The Goldman Sachs Group, Inc. Files Voting Rights Notification for LEG Immobilien SE",
-      "summary": "The Goldman Sachs Group, Inc. issued a regulatory notification regarding its voting rights holdings in German real estate company LEG Immobilien SE.",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-leg-immobilien-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036850206",
-      "image_url": null,
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8296
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -483,30 +795,6 @@
       "sentiment_model": "ProsusAI/finbert"
     },
     {
-      "id": "alpaca-149324732",
-      "published_at": "2026-12-22T03:01:52Z",
-      "source": "fiscal.ai",
-      "title": "JPMorgan Chase and Bank of America Avoid Higher Capital Surcharges",
-      "summary": "JPMorgan Chase and Bank of America will not face increased capital surcharges next year under the Federal Reserve's current cap.",
-      "url": "https://www.marketscreener.com/news/jpmorgan-chase-co-bank-of-america-avoid-higher-capital-surcharges-next-year-under-fed-cap-ce7850d3dd8eff2c",
-      "image_url": null,
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "JPM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.7083
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
       "id": "alpaca-149324724",
       "published_at": "2026-12-22T03:01:22Z",
       "source": "fiscal.ai",
@@ -527,30 +815,6 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.5785
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-149320154",
-      "published_at": "2026-12-22T01:01:33Z",
-      "source": "fiscal.ai",
-      "title": "Apple Siri Settlement Claims Open for iPhone Owners",
-      "summary": "iPhone owners are now eligible to file claims as part of a $250 million settlement related to Apple's Siri voice assistant.",
-      "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm",
-      "image_url": null,
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8362
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -599,30 +863,6 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.4762
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-149319239",
-      "published_at": "2026-12-22T00:01:43Z",
-      "source": "fiscal.ai",
-      "title": "NVIDIA Faces Ongoing Securities Litigation and Investigations Regarding Payment Terms",
-      "summary": "Law firms are investigating NVIDIA's use of extended payment terms and potential disclosure issues following a federal securities class action filing.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425622/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny.html",
-      "image_url": null,
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9127
       },
       "sentiment_model": "ProsusAI/finbert"
     },
@@ -8995,831 +9235,6 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.7888
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "2338ff844b84d462049a9a63ff86f8a7ec07a50b4b7a34d5453f1d8dfe83ca24",
-      "published_at": "2026-12-08T23:39:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in NVIDIA Corporation of Class Action Lawsuit and Upcoming Deadlines – NVDA",
-      "summary": "Pomerantz LLP reminds investors who lost money on NVIDIA (NASDAQ: NVDA) that a class action lawsuit has been filed alleging securities fraud by the company and certain officers and directors. Investors have until January 8, 2027, to seek appointment as Lead Plaintiff. The suit follows a November 8, 2026, board announcement of an independent investigation after reports that CEO Jensen Huang was the target of a foreign intelligence effort, including a New York Times report that he was intimate with a business executive working for Chinese intelligence. NVIDIA's stock fell 4.27% to $178.67 on November 9, 2026. The remaining items are law firm promotional material and other investigation notices.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417901/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-nvidia-corporation-of-class-action-lawsuit-and-upcoming-deadlines-nvda.html",
-      "image_url": "https://www.globenewswire.com/news-release/2026/12/08/3417901/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-nvidia-corporation-of-class-action-lawsuit-and-upcoming-deadlines-nvda.html",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9696
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "ca850d5e5240a6ae3eb2fb07731127e4753b8fbc8d8d5069c58b931e013e17be",
-      "published_at": "2026-12-08T22:32:18Z",
-      "source": "The Motley Fool",
-      "title": "Why Super Micro Computer Stock Slumped Today",
-      "summary": "Super Micro Computer (SMCI) shares fell more than 3% on December 8, 2026, after federal prosecutors in the Southern District of New York unsealed a superseding indictment charging three individuals with planning to ship billions of dollars' worth of Supermicro servers containing Nvidia GPUs to China in violation of U.S. export-control laws. Two of the accused are former Supermicro employees: co-founder and board member Yih-Shyan \"Wally\" Liaw and Taiwan office general manager Ruei-Tsang \"Steven\" Chang. The third, Shuwei \"Sam\" Shao, allegedly acted as an intermediary for Singapore-based Megaspeed. Supermicro called the three \"rogue individuals,\" said Megaspeed was blocked in early 2025 and never a customer, and noted it has not been charged or targeted in the investigation. The author remains hesitant to invest until the company is clearly cleared.",
-      "url": "https://www.fool.com/investing/2026/12/08/why-super-micro-computer-stock-slumped-today/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2a6d1cab1ce003d5537854f068f56a5df19b286e-8416x5060.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA",
-        "SMCI",
-        "SMCIP"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9426
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "701abe2c1d98f928c884e1d9cbc306d09fcb981b94f206bed9d8ae184c691a84",
-      "published_at": "2026-12-08T22:30:01Z",
-      "source": "The Motley Fool",
-      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
-      "summary": "Micron Technology shares have fallen 46% from their all-time high of $1,255 amid political scrutiny of data centers, Nvidia governance concerns, and fears that memory chip pricing is nearing a cyclical peak. Micron reports fiscal first-quarter earnings on Dec. 17, with guidance calling for $61.5 billion in revenue and $38.15 adjusted EPS, up 351% and 698% year over year. The author points to accelerating AI capex (projected to rise 54% to about $1.44 trillion in 2027), multiyear customer agreements, and a buyback authorization of roughly $35.2 billion, while noting the stock trades at a forward P/E of just 3.8. The author argues these factors could spark a sharp rebound, though an earnings beat alone may not reverse the downward momentum.",
-      "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0d4a5762f212b75790c297031625dd04df102bb2-1280x853.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT",
-        "NVDA"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "META",
-        "METAM",
-        "MSFT",
-        "MU",
-        "NVDA",
-        "ORCL",
-        "ORCLpD",
-        "SPCX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT",
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9318
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "65edea7d185fe4e9af30fe09906ee95fcb9e31d195a97359c90ee913c8e39ba6",
-      "published_at": "2026-12-08T22:17:20Z",
-      "source": "The Motley Fool",
-      "title": "Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?",
-      "summary": "At a Tuesday analyst meeting, Johnson & Johnson laid out a plan through 2032 targeting 7% to 9% average annual operational growth, with operational sales growing at double digits in 2029 and free cash flow reaching $30 billion. Its drug business is expected to pass $100 billion in yearly sales by 2032, while the slower MedTech unit targets 5% to 7% growth and an orthopedics spin-off is planned. 2027 guidance is more modest, with 5% to 6% operational sales growth and adjusted EPS of $10.90 to $11.10, and the stock fell nearly 4% pre-market before closing roughly flat. The dividend, raised for 64 straight years, looks secure, but shares have risen about 29% in 2026 and trade at roughly 24 times next year's earnings, so the author suggests holding existing positions and building new ones gradually.",
-      "url": "https://www.fool.com/investing/2026/12/08/johnson-and-johnson-just-promised-double-digit-growth-is-the-dividend-king-a-buy/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4f96f306c3912d3646323c4d0e25bd1effb97991-6000x4008.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "JNJ"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6576
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "64bca1f828b90875fe58374db9cfaa6112031ef35177af25b4cef8152df17888",
-      "published_at": "2026-12-08T21:51:03Z",
-      "source": "The Motley Fool",
-      "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-      "summary": "Wall Street rebounded on Tuesday, Dec. 8, as technology stocks recovered after two sessions of losses. The Nasdaq Composite rose 0.84% to 24,026, the S&P 500 gained 0.43%, and the Dow advanced 0.63%. Microsoft gained nearly 4% after proposing an AI safety framework to Congress. Charter Communications surged 11.48% and Comcast jumped 8.55% as telecom stocks rallied. IBM climbed 6.76% on optimism about its hybrid cloud and enterprise AI businesses, while AutoZone fell 6.74% despite an earnings beat. Investors are now focused on the Federal Reserve's rate decision and its projections for 2027.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F154fe35425737a29776b2aa967ecbb47056f02eb-2121x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "AZO",
-        "CCZ",
-        "CHTR",
-        "CHTRP",
-        "CMCSA",
-        "IBM",
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7401
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "1881e07195766034eed21895c62379801c21387ae2fe697db7ef48848964adc0",
-      "published_at": "2026-12-08T21:45:03Z",
-      "source": "Zacks Investment Research",
-      "title": "NextEra Energy (NEE) Stock Slides as Market Rises: Facts to Know Before You Trade",
-      "summary": "NextEra Energy (NEE) closed at $85.39 on the latest session, down 2.34% and lagging the S&P 500's 0.48% gain, though it had gained 0.2% in the prior period. Upcoming earnings are expected with EPS of $0.59 (up 9.26% year over year) and revenue of $7.48 billion (up 15.01%). Full-year consensus calls for EPS of $4.01 (up 8.09%) and revenue of $30.39 billion (up 10.86%). The stock carries a Zacks Rank #3 (Hold), trades at a forward P/E of 21.68 versus an industry average of 17.5 (a premium), and has a PEG ratio of 2.69. The Utility - Electric Power industry holds a Zacks Industry Rank of 86, in the top 35% of industries.",
-      "url": "https://www.zacks.com/stock/news/3041920/nextera-energy-nee-stock-slides-as-market-rises-facts-to-know-before-you-trade?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6-3041920",
-      "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default129.jpg",
-      "raw_tickers": [
-        "NEE"
-      ],
-      "all_tickers": [
-        "NEE",
-        "NEEpN",
-        "NEEpS",
-        "NEEpT",
-        "NEEpU",
-        "NEEpV",
-        "NEEpW"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NEE"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.959
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "23531a57a42944d2eb0a85c50188936c87106fb3e14bc9265ce8071d21530660",
-      "published_at": "2026-12-08T21:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
-      "summary": "A ResearchAndMarkets report projects the global machine translation market will grow from $1.1 billion in 2025 to $2.5 billion by 2032, a 12.4% CAGR. Growth is driven by business globalization, rising multilingual digital content, and advances in neural machine translation and real-time speech translation across e-commerce, customer service, and media. Key challenges include translation quality for low-resource languages and specialized content, plus data privacy and integration concerns. Profiled companies include AWS, AppTek, DeepL, Google, IBM, Meta, Microsoft, RWS, SYSTRAN, Welocalize, and Yandex.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417755/28124/en/machine-translation-market-forecast-to-grow-from-1-1-billion-2025-to-2-5-billion-by-2032-profiling-google-microsoft-aws-deepl-other-key-players.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
-      "raw_tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "IBM",
-        "META",
-        "METAM",
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN",
-        "GOOGL",
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6539
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "bf3aab2caa8222b3e31f0994e331e5c25979f527472759661e94ca3eb6d2d242",
-      "published_at": "2026-12-08T20:33:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Do Options Traders Know Something About Apple Stock We Don't?",
-      "summary": "Options traders are pricing in a big move for Apple (AAPL), as the Dec. 18, 2026 $10 Put shows some of the highest implied volatility among equity options. Apple is rated Zacks Rank #3 (Hold) in an industry ranked in the top 11%. Over the last 60 days, five analysts raised earnings estimates for the upcoming quarter and two lowered them, moving the consensus from $2.93 to $2.94 per share. The high implied volatility could signal a developing trade, such as selling premium to capture time decay.",
-      "url": "https://www.zacks.com/stock/news/3041907/do-options-traders-know-something-about-apple-stock-we-don-t?cid=CS-ZC-FT-tale_of_the_tape|options-3041907",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b2/56.jpg",
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5499
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "0e6eb7da603f3539e2812b8b285aced54e01737331bf5cd1436e6f1bc6cc001d",
-      "published_at": "2026-12-08T20:26:01Z",
-      "source": "The Motley Fool",
-      "title": "AST SpaceMobile vs. Firefly Aerospace: Which Space Infrastructure Stock Is a Better Buy for 2027?",
-      "summary": "The article compares AST SpaceMobile (ASTS), which is building a satellite network that connects standard smartphones through partnerships with mobile carriers, and Firefly Aerospace (FLY), which offers launch vehicles and lunar landers with a large government and commercial backlog. Both are unprofitable and burning cash. ASTS has far higher revenue growth, a much higher price-to-sales ratio, and a lower forward P/E. FLY has a lower debt load and a more diversified business. The author favors ASTS for 2027 because its network should begin scaling that year, while FLY faces government budget dependence and launch-execution risk.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/08/ast-spacemobile-vs-firefly-aerospace-which-space-infrastructure-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F054d8df5314470c51c7d34934b40cf3dd2742cca-2048x1536.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "AMT",
-        "ASTS",
-        "FLY",
-        "GOOG",
-        "GOOGL",
-        "GOOGM",
-        "GOOGN",
-        "GSAT",
-        "IRDM",
-        "LMT",
-        "NOC",
-        "RKUNY",
-        "SPCX",
-        "T",
-        "TBB",
-        "TU",
-        "TpA",
-        "TpC",
-        "VOD",
-        "VZ"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.4871
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "d0731c6aa5eff602a1193c0f1ebbae0daff48e11e635a4c76403c6744e940acf",
-      "published_at": "2026-12-08T20:26:01Z",
-      "source": "The Motley Fool",
-      "title": "3 Non-AI Stocks That Look Like Good Buys Heading Into 2027",
-      "summary": "The article argues that Five Below, Royal Caribbean Cruises, and Pfizer are attractively valued, quality stocks with limited exposure to artificial intelligence, making them potentially safer long-term holdings as AI stocks face growing investor concern. Five Below posted 15.9% comparable sales growth and trades at about 16 times trailing earnings versus 21 for the S&P 500. Royal Caribbean reported roughly 9% revenue growth, is expanding into land-based experiences with a 50% Sandals Resorts stake, and trades at about 19 times trailing earnings. Pfizer has lagged over five years and trades at about 10 times forward earnings, with a dividend yielding around 6%, though restructuring and patent-cliff risks remain.",
-      "url": "https://www.fool.com/investing/2026/12/08/3-non-ai-stocks-that-look-like-good-buys-heading-into-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe6c466c398c7cace3fd7d2016b2613782d37680c-1280x853.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "FIVE",
-        "PFE",
-        "RCL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5173
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "d8c0108cdea0bb779ed84a0238034722dc741a91ce2de22c87113c367e07f77e",
-      "published_at": "2026-12-08T19:45:01Z",
-      "source": "The Motley Fool",
-      "title": "Boeing vs. GE Aerospace: Which Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Boeing and GE Aerospace as possible 2027 investments. Boeing has a massive order backlog and strong revenue growth, but it faces production and certification problems, heavy debt relative to equity, negative free cash flow, and a projected net loss for the current year. GE Aerospace leads the aircraft engine market with a large installed base, grows revenue and profit steadily, has a more conservative balance sheet, and generates solid free cash flow. The author concludes that GE Aerospace is the better buy because its forward P/E is much lower than Boeing's.",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/08/boeing-vs-ge-aerospace-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F00a6054eddef617c007569672e4b33235d404c7b-5682x3026.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "ACHR",
-        "BA",
-        "BApA",
-        "GE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.7804
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "4df2858880ad01cf9106c9ce90f86759b5176412d193b79147e7286be123bd15",
-      "published_at": "2026-12-08T19:43:02Z",
-      "source": "The Motley Fool",
-      "title": "How Much Do You Need in Dividend Stocks to Earn $3,000 a Month in Retirement in 2027?",
-      "summary": "The article estimates how much capital is needed to generate $3,000 a month (about $36,000 a year) from dividends. At SCHD's roughly 3% yield, about $1.2 million is needed; PepsiCo (4.3% yield) requires roughly $840,000, Realty Income (5.4% monthly payer) about $667,000, and Pfizer (nearly 6%) about $600,000. The author favors a blended portfolio of 70% SCHD and 10% each in PepsiCo, Realty Income, and Pfizer, which needs about $992,000 and offers a 3.63% weighted yield with lower risk than high-yield stocks alone, while noting that higher yields carry added company-specific risks.",
-      "url": "https://www.fool.com/investing/2026/12/08/how-much-do-you-need-in-dividend-stocks-to-earn-usd3-000-a-month-in-retirement-in-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F18ec40c8a5c5587e81113cf74ee4ab544413cece-2121x1414.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "O",
-        "PEP",
-        "PFE",
-        "SCHD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.889
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "25f54b61be483a3a5e09edeb3eb12fbaa105bc4851f497070d7271f5c1019516",
-      "published_at": "2026-12-08T18:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Logic-gated Therapies Clinical Trial Landscape Shows Potential with Active Contributions from 12+ Key Companies | DelveInsight",
-      "summary": "A DelveInsight market report finds the logic-gated therapies field is active, with 12+ companies developing 15+ pipeline candidates, about 95% still in early development. These multi-antigen engineered cell therapies aim to improve tumor selectivity and reduce off-tumor toxicity, especially in solid tumors. Highlights include Lyell's Ronde-cel (91% overall response rate, 77% complete response rate in 44 patients, BLA planned for 2H 2027), Senti Biosciences' SENTI-202 (50% overall response rate in AML), A2 Biotherapeutics' A2B543 (FDA Fast Track designation), and Link Cell Therapies' LNK001 (Phase I dosing started in renal cell carcinoma).",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417672/0/en/logic-gated-therapies-clinical-trial-landscape-shows-potential-with-active-contributions-from-12-key-companies-delveinsight.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/dbcddd65-71dd-4559-8875-ae89ac4f96db",
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "ABBV",
-        "AMGN",
-        "BMY",
-        "CELGr",
-        "JNJ",
-        "LYEL",
-        "SNTI"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6943
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "7f2f3be9fb73cf2722fc21c90a0ce3e1163071b60eecd0fa5103eba6be7165a7",
-      "published_at": "2026-12-08T17:47:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Can Innovation Help Procter & Gamble Navigate Slower Category Growth?",
-      "summary": "Procter & Gamble's first-quarter fiscal 2027 organic sales rose 4%, driven mainly by a 2.4-point volume gain, with innovations like Pantene, Pampers AMORE and Fabric Care products supporting share gains; however, management guides to 1-3% FY27 organic growth amid rising raw material, energy and transportation costs. Church & Dwight and Colgate-Palmolive are also leaning on premium innovation and brand investment: Church & Dwight's Q3 2026 organic sales rose 5.1% on 4.6% volume growth, and Colgate's organic sales rose 3.6% with volume improving for a fourth straight quarter. PG trades at a higher forward P/E (24.64X) than the industry average (21.53X) and carries a Zacks Rank #3 (Hold).",
-      "url": "https://www.zacks.com/stock/news/3041883/can-innovation-help-procter-gamble-navigate-slower-category-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3041883",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3d/451.jpg",
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "CHD",
-        "CL",
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9572
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "f51c9f0368a82aeeb28bfb86b9c45a079ebe7ae9663783760b27df3131a2f563",
-      "published_at": "2026-12-08T17:32:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Can Wendy's Breakfast Reset Unlock $200M in Restaurant EBITDA?",
-      "summary": "Wendy's is adopting a location-specific breakfast strategy, making breakfast optional across its U.S. system to target up to $200 million in restaurant-level EBITDA. Prior breakfast exits recovered sales later in the day and improved labor efficiency, though Q3 U.S. comps fell 5.7% on an 11.9% traffic decline and company-operated restaurant margins narrowed to 11.7%. Peers McDonald's and Starbucks are also focusing on daypart demand and operating productivity, with McDonald's using value offers and Starbucks expanding its morning peak and improving staffing alignment.",
-      "url": "https://www.zacks.com/stock/news/3041877/can-wendy-s-breakfast-reset-unlock-200m-in-restaurant-ebitda?cid=CS-ZC-FT-analyst_blog|quick_take-3041877",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/d7/2861.jpg",
-      "raw_tickers": [
-        "MCD"
-      ],
-      "all_tickers": [
-        "MCD",
-        "SBUX",
-        "WEN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MCD"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5935
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "945a9f3622edea758d413842e8c5b16945b0f89eadeb4cd6be3aafcfbc86d87f",
-      "published_at": "2026-12-08T17:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Intel Corporation (NASDAQ: INTC) Investors: Bronstein, Gewirtz & Grossman Files Class Action Lawsuit – Lead Plaintiff Deadline January 12, 2027",
-      "summary": "Bronstein, Gewirtz & Grossman, LLC announced a securities class action against Intel and CEO Lip-Bu Tan and CFO David Zinsner in the U.S. District Court for the Northern District of California, covering investors who bought Intel securities from July 23 to October 29, 2026. The suit alleges Intel overstated PC demand resilience despite rising memory prices, while it had already shifted CPU supply away from the PC business. After Intel warned on October 29, 2026 that PC units could fall over 20% in the second half and that Client Computing revenue could drop more than 20% sequentially in Q4, its stock fell 28.6% to $65.76. Investors seeking lead plaintiff status must act by January 12, 2027. The article is largely a law firm solicitation and includes promotional material for other unrelated announcements.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417636/9788/en/intel-corporation-nasdaq-intc-investors-bronstein-gewirtz-grossman-files-class-action-lawsuit-lead-plaintiff-deadline-january-12-2027.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/60f856c5-87a3-4ed5-8a7e-c79d51a4afea",
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "BA",
-        "BApA",
-        "FMC",
-        "INTC"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9688
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "130d1858f4e38057eb7f0c7f4a2d24b5aa1274574f75c6c6a0e9a624c790e0dc",
-      "published_at": "2026-12-08T16:11:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Top Investing Lessons Learned from Warren Buffett",
-      "summary": "This episode of the Value Investor Podcast marks Warren Buffett's death at age 96 and reviews his legacy. Berkshire Hathaway's shares compounded at 19.7% annually over 61 years, nearly double the S&P 500's 10.5%. The article draws three lessons: be patient, since Berkshire lagged the market in some years but rewarded long-term holders; it is never too late for value stocks, as shown by Berkshire's 2016 purchase of Apple, which became its largest holding; and compounding is powerful, since Buffett started investing at age 11 and his wealth grew substantially over decades.",
-      "url": "https://www.zacks.com/stock/news/3041825/top-investing-lessons-learned-from-warren-buffett?cid=CS-ZC-FT-value_investor-3041825",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/72/1912.jpg",
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "BRK.A",
-        "BRK.B"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7585
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "30e28268ee830a3e666960631676a0d7389a5d15d0b126afb03ae6d3f6f6a14d",
-      "published_at": "2026-12-08T16:04:00Z",
-      "source": "Zacks Investment Research",
-      "title": "Palo Alto Networks: A Top Play on Rising AI Cyber Risks",
-      "summary": "AI-driven cyberattacks and quantum encryption risks are making cybersecurity a mission-critical expense rather than a discretionary IT cost. The article cites recent incidents, including a reported $6.3 billion Binance hack, a Principal Financial Group systems shutdown, and an alleged JPMorgan data sale, and notes that AI and autonomous agents expand attack surfaces. It argues Palo Alto Networks is well positioned due to its unified security platform, 20 consecutive quarters of earnings beats, projected double-digit growth through 2028, and shares hitting record highs. The piece also includes promotional content for Zacks products, which is excluded here.",
-      "url": "https://www.zacks.com/commentary/3041801/palo-alto-networks-a-top-play-on-rising-ai-cyber-risks?cid=CS-ZC-FT-investment_ideas-3041801",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/99/173071.webp",
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "PANW",
-        "PFG",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.733
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "d23dd2779ebeb26a7ad79c95cd231cac9fe06cb3af30e31fe37dace9f4aea46c",
-      "published_at": "2026-12-08T16:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "AI Visibility for Janitorial & Sanitation Supply Distributors Led by a National Industrial Distributor",
-      "summary": "Zen Media's report on 1,000 janitorial and sanitation buyer prompts and 3,000 responses from ChatGPT, Gemini and Grok finds national industrial distributor Grainger named in 72% of responses, ahead of specialized jan-san distributor Imperial Dade at 45%. Manufacturers Ecolab (44%) and Diversey (32%) rank third and fourth, ahead of most top-10 distributors and marketplaces. Visibility drops from 72% at the top to 22% at 10th place and 13% at 20th, and the figures measure how often engines name a company, not product quality or service.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417597/0/en/ai-visibility-for-janitorial-sanitation-supply-distributors-led-by-a-national-industrial-distributor.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/b926b927-a2dd-41f1-a2b0-c576b3c74ade",
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN",
-        "BRC",
-        "ECL",
-        "FAST",
-        "GWW",
-        "MSM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9661
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "00b369f2460841c67316266c3661a7c7cb6d70ff89717ae33e6c3611225b2848",
-      "published_at": "2026-12-08T15:52:01Z",
-      "source": "The Motley Fool",
-      "title": "Goldman Sachs vs. JPMorgan Chase: Which Financial Stock Is a Better Buy for 2027?",
-      "summary": "The article compares Goldman Sachs and JPMorgan Chase as 2027 investments. Goldman is positioned to benefit from a recovery in global capital markets, with management raising its through-the-cycle return targets and expected 2027 revenue growth of about 1% to $74.4 billion. JPMorgan is tied to the U.S. economy, with expected 2027 revenue growth of about 5% to roughly $218 billion, and is viewed as a safe haven amid uncertainty. With growth and risk roughly equal, the author favors Goldman Sachs because of its lower forward P/E ratio (11.9x versus 13.0x).",
-      "url": "https://www.fool.com/coverage/better-buy/2026/12/08/goldman-sachs-vs-jpmorgan-chase-which-financial-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F211eec2458856bbaad3eb5e329ff22adab466b15-2000x1200.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "GS",
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "GS",
-        "GSpA",
-        "GSpC",
-        "GSpD",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS",
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8494
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "6b6342f091ebbc00fbe16747ac220c8e67c147066e65acf38dbe181520055b34",
-      "published_at": "2026-12-08T15:45:02Z",
-      "source": "The Motley Fool",
-      "title": "5 Timeless Classics From Warren Buffett to Remember if a Market Crash Is Coming in 2027",
-      "summary": "The article reviews five investing principles from the late Warren Buffett to help investors prepare for a possible market crash in 2027 or sooner. They are: stock prices cannot outperform underlying businesses indefinitely, so a crash is part of the cycle; be fearful when others are greedy and greedy when others are fearful; a few big winners can drive long-term results; the ideal holding period for great businesses is forever; and it is better to buy a wonderful company at a fair price than a fair company at a wonderful price. The author notes the CAPE ratio is near its second-highest level ever, and suggests a crash would offer many great companies trading below intrinsic value.",
-      "url": "https://www.fool.com/investing/2026/12/08/5-timeless-classics-from-warren-buffett-to-remember-if-a-market-crash-is-coming/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb0ebca7eebf3fc65eefe9753af9a29b4c1bb1a8b-3000x2000.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "AXP",
-        "BRK.A",
-        "BRK.B",
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.6266
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "0fbffa89c16d39d309cbf0be07b44582e40dbeb627b927a3ceafc716367aefa0",
-      "published_at": "2026-12-08T15:00:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Morpholio Unveils Trace Ultra, Extending the Power of Sketching Across the Design Process",
-      "summary": "Morpholio, from Vectorworks, has launched Trace Ultra, its highest subscription tier for the Trace iPad design app. It introduces a new hybrid infinite-resolution engine that stores drawings as raster and vector data, new vector editing and Smart Shapes tools, DWG export and CAD/BIM data exchange, 3D model sketching with Clip Cube and new render modes, and expanded layer management (up to 50 layers with nested Layer Groups). Trace Ultra is available on the App Store for iOS 26 or later, and Trace for Business subscribers get all Ultra features.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417464/0/en/morpholio-unveils-trace-ultra-extending-the-power-of-sketching-across-the-design-process.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/3687c46d-e2bb-4dd8-ae19-384c491ba65b",
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL",
-        "NEMKY"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7259
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "1fc2a88947fe8719733ed69209e50a5559700e54886a245b1a4581bfd14a4c93",
-      "published_at": "2026-12-08T14:55:00Z",
-      "source": "Zacks Investment Research",
-      "title": "HALO Inks ENHANZE Licensing Deal With ABBV for Immunology Targets",
-      "summary": "Halozyme (HALO) has signed a worldwide licensing deal with AbbVie (ABBV) to use its ENHANZE drug delivery technology to develop subcutaneous therapies for multiple immunology targets. Halozyme will receive an undisclosed upfront payment, plus milestones and royalties, though financial terms and specific targets were not disclosed. Halozyme's partnered drugs, including SC Darzalex, Vyvgart Hytrulo and Phesgo, are driving strong revenue growth, with first-nine-month 2026 revenue up 43% and raised full-year guidance. HALO currently holds a Zacks Rank #3 (Hold).",
-      "url": "https://www.zacks.com/stock/news/3041754/halo-inks-enhanze-licensing-deal-with-abbv-for-immunology-targets?cid=CS-ZC-FT-analyst_blog|company_news_medical_sector-3041754",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/21/594.jpg",
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "ABBV",
-        "ARGX",
-        "HALO",
-        "JNJ",
-        "RHHBY"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9463
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "a3b06ffd76314149eb744d934147fc743b43b7b650a582ea156eaf19555ee2e0",
-      "published_at": "2026-12-08T14:49:00Z",
-      "source": "Zacks Investment Research",
-      "title": "GS Expand Secondaries Platform: Can it Drive Wealth Management Growth?",
-      "summary": "Goldman Sachs (GS) is partnering with Templum to automate and upgrade its quarterly secondaries platform for private wealth clients, which has run auctions of private fund interests since 2008. The move aims to meet rising demand for private market liquidity, potentially boosting alternative allocations, client ties and recurring fees. GS wealth client assets reached $2.1 trillion and management fees rose 20.9% year over year, though GS shares are down 8.8% year to date, estimates were revised downward, and the stock carries a Zacks Rank #3 (Hold). Peers Morgan Stanley and JPMorgan Chase are also expanding private market offerings.",
-      "url": "https://www.zacks.com/stock/news/3041750/gs-expand-secondaries-platform-can-it-drive-wealth-management-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3041750",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/98/601.jpg",
-      "raw_tickers": [
-        "GS",
-        "JPM"
-      ],
-      "all_tickers": [
-        "AMJB",
-        "GS",
-        "GSpA",
-        "GSpC",
-        "GSpD",
-        "JPM",
-        "JPMpC",
-        "JPMpD",
-        "JPMpJ",
-        "JPMpK",
-        "JPMpL",
-        "JPMpM",
-        "MS",
-        "MSpA",
-        "MSpE",
-        "MSpF",
-        "MSpI",
-        "MSpK",
-        "MSpL",
-        "MSpO",
-        "MSpP",
-        "MSpQ",
-        "VYLD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS",
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7677
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "dde883756ca6b97e33367f40d600e69cb370cb585d88e481ec393bb53d530419",
-      "published_at": "2026-12-08T12:55:00Z",
-      "source": "Zacks Investment Research",
-      "title": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
-      "summary": "Humana is using reinsurance more actively to manage capital requirements for its Medicare Advantage business. This frees capital tied up in insurance subsidiaries and offers a cost advantage over debt funding, but it means giving up investment income. Humana's debt-to-capitalization ratio fell to 40.9% as of Sept. 30, 2026, from 41.1% at year-end 2025, and the Zacks Consensus Estimate expects 2027 earnings to grow 85.1%. Peers UnitedHealth and CVS Health also use reinsurance, but UnitedHealth's debt-to-capital ratio rose to 41.7%.",
-      "url": "https://www.zacks.com/stock/news/3041461/how-humana-s-increased-reinsurance-use-is-improving-capital-efficiency?cid=CS-ZC-FT-analyst_blog|quick_take-3041461",
-      "image_url": "https://staticx-tuner.zacks.com/images/articles/main/f5/284.jpg",
-      "raw_tickers": [
-        "UNH"
-      ],
-      "all_tickers": [
-        "CVS",
-        "HUM",
-        "UNH"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "UNH"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.5837
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "04c73bc2535e7bea4f6f9c92eb938a81e390815f15899a1d0442bb35433f8a80",
-      "published_at": "2026-12-08T11:10:01Z",
-      "source": "The Motley Fool",
-      "title": "Berkshire Hathaway Paid 1 Cash Dividend in Warren Buffett's 60 Years in Charge. Here's What Shareholders Got in Return.",
-      "summary": "Berkshire Hathaway paid only one cash dividend, $0.10 per share in January 1967, during Warren Buffett's 60 years as CEO, which Buffett later called \"a bad dream.\" Buffett preferred to reinvest cash flow into growth and income holdings rather than pay it out. Berkshire lagged during several tech-led rallies, including the dot-com era and the recent AI boom, but its patient, value-oriented approach outperformed over the long term. Since 1966, Berkshire's A shares have returned about 88% more than the S&P 500's total net return, with roughly 11% annualized gains since 2000 versus 8% for the index.",
-      "url": "https://www.fool.com/investing/2026/12/08/berkshire-hathaway-paid-1-cash-dividend-in-warren-buffetts-60-years-in-charge-heres-what-shareholders-got-instead/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb0ebca7eebf3fc65eefe9753af9a29b4c1bb1a8b-3000x2000.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "BAC",
-        "CVX",
-        "KO"
-      ],
-      "all_tickers": [
-        "AXP",
-        "BAC",
-        "BACpB",
-        "BACpE",
-        "BACpK",
-        "BACpL",
-        "BACpM",
-        "BACpN",
-        "BACpO",
-        "BACpP",
-        "BACpQ",
-        "BACpS",
-        "BMLpG",
-        "BMLpH",
-        "BMLpJ",
-        "BMLpL",
-        "BRK.A",
-        "BRK.B",
-        "CVX",
-        "KO",
-        "MERpK"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC",
-        "CVX",
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.4748
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "0977259f43f7e35dd1f9e5d1ea704c4dfee7f059dfcb8605bd144180952746e7",
-      "published_at": "2026-12-08T03:39:02Z",
-      "source": "The Motley Fool",
-      "title": "Archer and Joby Both Bought Their Way Into Defense. The Pentagon Could Decide Which eVTOL Stock Survives.",
-      "summary": "Archer Aviation and Joby Aviation, two loss-making eVTOL air taxi startups, are both pursuing defense businesses to bridge the slow path to commercial air taxi service. Archer is working with Anduril on the military Halo aircraft and completed its acquisition of Boeing's Wisk, Insitu, and SkyGrid units, paid in shares and warrants. Joby is partnering with L3Harris and bought Resonant Sciences for $500 million. A large Pentagon contract could help one company pull ahead, while the loser could face a harder path, though defense spending is not the only factor to watch.",
-      "url": "https://www.fool.com/investing/2026/12/07/archer-and-joby-both-bought-their-way-into-defense-the-pentagon-could-decide-which-evtol-stock-survives/?source=iedfolrf0000001",
-      "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F99ad570f009db04633b208a4c293fe0da8bf36d4-6000x4000.jpg&w=1200&op=resize",
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "ACHR",
-        "BA",
-        "BApA",
-        "JOBY",
-        "LHX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5318
       },
       "sentiment_model": "ProsusAI/finbert"
     }
