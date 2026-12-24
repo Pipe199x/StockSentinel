@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-22",
-  "updated_utc": "2026-12-23T07:45:53.596159+00:00",
+  "as_of": "2026-12-23",
+  "updated_utc": "2026-12-24T07:48:46.674190+00:00",
   "mode": "live",
   "equity": 100000.0,
   "cash": 100000.0,
@@ -47,10 +47,26 @@
     {
       "date": "2026-12-22",
       "equity": 100000.0
+    },
+    {
+      "date": "2026-12-23",
+      "equity": 100000.0
     }
   ],
   "positions": [],
-  "actions": [],
-  "n_orders_today": 0,
+  "actions": [
+    {
+      "kind": "entry",
+      "client_order_id": "ss-2026-12-23-MCD",
+      "symbol": "MCD",
+      "side": 1,
+      "qty": 15,
+      "tp": 306.25,
+      "sl": 263.43,
+      "result": "submitted",
+      "order_id": "f21c14ca-c32e-47b8-b8ee-8504ca319530"
+    }
+  ],
+  "n_orders_today": 1,
   "fills": []
 }

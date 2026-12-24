@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "started": "2026-11-11",
   "config_hash": "96cc134804aa",
   "counts": {
-    "pending": 0,
+    "pending": 1,
     "open": 0,
     "closed": 8,
     "missed": 0
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.007073103431325167,
+  "total_return": -0.007316727968239012,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -76,55 +76,59 @@
     },
     {
       "date": "2026-12-04",
-      "equity": 0.9954928982552113
+      "equity": 0.9952480089762928
     },
     {
       "date": "2026-12-07",
-      "equity": 0.9949686692453331
+      "equity": 0.9947237799664147
     },
     {
       "date": "2026-12-08",
-      "equity": 0.9941241063195971
+      "equity": 0.9938792170406785
     },
     {
       "date": "2026-12-09",
-      "equity": 0.9943997734254166
+      "equity": 0.9941548841464981
     },
     {
       "date": "2026-12-10",
-      "equity": 0.9934948877600964
+      "equity": 0.993251278245217
     },
     {
       "date": "2026-12-11",
-      "equity": 0.9934952985847204
+      "equity": 0.9932516979312768
     },
     {
       "date": "2026-12-14",
-      "equity": 0.9943025352314617
+      "equity": 0.9940589345780181
     },
     {
       "date": "2026-12-15",
-      "equity": 0.9944109582750859
+      "equity": 0.9941673337381719
     },
     {
       "date": "2026-12-16",
-      "equity": 0.993977002068708
+      "equity": 0.9937333775317941
     },
     {
       "date": "2026-12-17",
-      "equity": 0.9929268965686748
+      "equity": 0.992683272031761
     },
     {
       "date": "2026-12-18",
-      "equity": 0.9929268965686748
+      "equity": 0.992683272031761
     },
     {
       "date": "2026-12-21",
-      "equity": 0.9929268965686748
+      "equity": 0.992683272031761
     },
     {
       "date": "2026-12-22",
-      "equity": 0.9929268965686748
+      "equity": 0.992683272031761
+    },
+    {
+      "date": "2026-12-23",
+      "equity": 0.992683272031761
     }
   ],
   "recent_closed": [
@@ -305,12 +309,12 @@
       "exit_date": "2026-12-17",
       "exit_price": 46.11,
       "exit_reason": "time",
-      "ret_gross": 0.0648955587102008,
-      "ret_net": 0.0638955587102008,
+      "ret_gross": 0.05840600283918074,
+      "ret_net": 0.057406002839180736,
       "published_utc": "2026-11-19T09:20:46.893153+00:00",
       "config_hash": "c3f2b4fc9bfd",
       "strategy_label": "V4+news",
-      "div_cash": 0.0
+      "div_cash": 0.32
     }
   ],
   "by_config": [
@@ -331,8 +335,18 @@
       "closed": 3,
       "open": 0,
       "missed": 0,
-      "expected_value": 0.030960781496756903,
+      "expected_value": 0.02879759620641688,
       "win_rate": 0.6666666666666666
+    },
+    {
+      "config_hash": "96cc134804aa",
+      "strategy_label": "V4+news (Alpaca)",
+      "first_signal": "2026-12-23",
+      "closed": 0,
+      "open": 1,
+      "missed": 0,
+      "expected_value": null,
+      "win_rate": null
     }
   ],
   "config_switches": [
@@ -345,45 +359,76 @@
       "from_signal_date": "2026-11-12",
       "config_hash": "c3f2b4fc9bfd",
       "strategy_label": "V4+news"
+    },
+    {
+      "from_signal_date": "2026-12-23",
+      "config_hash": "96cc134804aa",
+      "strategy_label": "V4+news (Alpaca)"
     }
   ],
   "gate0": {
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.0605048316363701,
-    "backtest_expected_value": 0.006942337681478922,
+    "backtest_sr_per_trade": 0.06797835437767925,
+    "backtest_expected_value": 0.004694182999452515,
     "backtest_cpcv_range": [
-      0.04530880987679413,
-      0.1051910060672916
+      0.07626996816934806,
+      0.10527870087551458
     ],
-    "backtest_cpcv_median": 0.07939972170289807,
+    "backtest_cpcv_median": 0.08819899231963448,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
     "reason": "0 of 30 closed trades needed before judging"
   },
   "ledger_integrity": {
-    "revised_rows": [],
+    "revised_rows": [
+      {
+        "ticker": "BAC",
+        "signal_date": "2026-11-18",
+        "old": {
+          "exit_date": "2026-12-17",
+          "exit_price": 46.11,
+          "exit_reason": "time",
+          "ret_gross": 0.0648955587102008,
+          "ret_net": 0.0638955587102008,
+          "div_cash": 0.0
+        },
+        "new": {
+          "exit_date": "2026-12-17",
+          "exit_price": 46.11,
+          "exit_reason": "time",
+          "ret_gross": 0.05840600283918074,
+          "ret_net": 0.057406002839180736,
+          "div_cash": 0.32
+        }
+      }
+    ],
     "rebased_for_splits": []
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.5028763372260137,
-    "p_backtest": 0.5697674418604651,
-    "trades_required": 436,
+    "p_breakeven": 0.488874993969534,
+    "p_backtest": 0.5330812854442344,
+    "trades_required": 1003,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 6.632945736434108,
+    "years_to_go": 14.88383742911153,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.006942337681478922,
+    "backtest_ev": 0.004694182999452515,
     "points": [],
     "status": "collecting"
   },
   "live_sr_ci": null,
-  "positions": [],
-  "invested": 0.0
+  "positions": [
+    {
+      "side": 1,
+      "status": "pending"
+    }
+  ],
+  "invested": 0.0434
 }
