@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-23",
-  "updated_utc": "2026-12-24T07:48:46.674190+00:00",
+  "as_of": "2026-12-24",
+  "updated_utc": "2026-12-25T07:59:43.087514+00:00",
   "mode": "live",
-  "equity": 100000.0,
-  "cash": 100000.0,
+  "equity": 100016.65,
+  "cash": 95711.2,
   "start_equity": 100000.0,
-  "total_return": 0.0,
+  "total_return": 0.00016649999999995835,
   "tracking_since": "2026-12-09",
   "equity_curve": [
     {
@@ -51,8 +51,12 @@
     {
       "date": "2026-12-23",
       "equity": 100000.0
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 100016.65
     }
   ],
-  "n_orders_today": 1,
-  "n_positions": 0
+  "n_orders_today": 0,
+  "n_positions": 1
 }

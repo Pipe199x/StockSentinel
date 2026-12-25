@@ -1,7 +1,151 @@
 {
-  "as_of": "2026-12-24T18:43:29.041233+00:00",
+  "as_of": "2026-12-25T07:59:41.791908+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-151159411",
+      "published_at": "2026-12-25T01:01:37Z",
+      "source": "fiscal.ai",
+      "title": "The Coca-Cola System in Tanzania Invests USD 1.94 Million in Ruvu Basin Restoration",
+      "summary": "The Coca-Cola system in Tanzania has announced a USD 1.94 million investment to restore the Ruvu Basin, a critical water source for Dar es Salaam and surrounding communities.",
+      "url": "https://africa.com/apo/coca-cola-system-aims-to-strengthen-water-security-in-tanzania-with-usd-1-94-million-investment",
+      "image_url": null,
+      "raw_tickers": [
+        "KO"
+      ],
+      "all_tickers": [
+        "KO"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "KO"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8815
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151159410",
+      "published_at": "2026-12-25T01:01:36Z",
+      "source": "fiscal.ai",
+      "title": "Chevron Invited to Bid for Novatek's Zeebrugge Terminal Operations",
+      "summary": "Chevron has been contacted by U.S. officials to consider a joint bid for the storage and regasification capacity previously held by Novatek at the Zeebrugge LNG terminal.",
+      "url": "https://www.moomoo.com/news/post/1008504535/countdown-to-russian-lng-ban-us-plans-major-lng-exports",
+      "image_url": null,
+      "raw_tickers": [
+        "CVX"
+      ],
+      "all_tickers": [
+        "CVX"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "CVX"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.7526
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151112407",
+      "published_at": "2026-12-24T22:31:36Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase & Co. Increases Stake in Burberry Group PLC",
+      "summary": "JPMorgan Chase & Co. disclosed that it crossed a major holding threshold in Burberry Group PLC, increasing its total interest to 5.502736% of voting rights.",
+      "url": "https://www.investegate.co.uk/announcement/rns/burberry-group--brby/holding-s-in-company/9943444",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9462
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151112406",
+      "published_at": "2026-12-24T22:31:36Z",
+      "source": "fiscal.ai",
+      "title": "JPMorgan Chase & Co. Increases Stake in Ceres Power",
+      "summary": "JPMorgan Chase & Co. reported an increase in its total interest in Ceres Power to 8.052456% following a threshold crossing on December 21, 2026.",
+      "url": "https://www.investegate.co.uk/announcement/rns/ceres-power-holdings--cwr/holding-s-in-company/9943886",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9034
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151112405",
+      "published_at": "2026-12-24T22:31:19Z",
+      "source": "fiscal.ai",
+      "title": "Amazon Air Implements Volan Technology for Asset Tracking",
+      "summary": "Amazon Air has begun utilizing Volan Technology's positioning system to track high-value assets at one of its sites.",
+      "url": "https://www.einpresswire.com/article/964163797/amazon-ups-healthcare-and-united-rentals-select-volan-for-operational-intelligence-in-2026",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8066
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151014187",
+      "published_at": "2026-12-24T19:01:31Z",
+      "source": "fiscal.ai",
+      "title": "UnitedHealthcare and Jefferson Health Announce Long-Term Network Agreement",
+      "summary": "UnitedHealthcare and Jefferson Health have entered into a new, long-term agreement that restores network access to Jefferson Health facilities, including the Lehigh Valley Health Network, for UnitedHealthcare plan members.",
+      "url": "https://www.quantisnow.com/insight/unitedhealthcare-and-jefferson-health-renew-relationship-with-multi-year-agreement-that-6840603",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9415
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-150938374",
       "published_at": "2026-12-24T16:01:53Z",
@@ -7679,873 +7823,6 @@
       "sentiment": {
         "label": "negative",
         "score": 0.7604
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141896539",
-      "published_at": "2026-12-10T22:33:04Z",
-      "source": "fiscal.ai",
-      "title": "Pfizer Declares Quarterly Dividend of $0.43 Per Share",
-      "summary": "Pfizer Inc. announced that its board of directors has declared a quarterly cash dividend of $0.43 per share.",
-      "url": "https://www.marketscreener.com/news/pfizer-keeps-quarterly-dividend-at-0-43-per-share-payable-march-5-2027-to-shareholders-of-record-ce7850d8da8ef220",
-      "image_url": null,
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.5428
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141893420",
-      "published_at": "2026-12-10T22:31:57Z",
-      "source": "fiscal.ai",
-      "title": "NVIDIA to Retain Ownership of Computers Supplied to Regional Cloud Service Providers",
-      "summary": "NVIDIA is shifting its operational model to retain ownership of computing hardware supplied to regional cloud service providers.",
-      "url": "https://www.marketscreener.com/news/nvidia-to-retain-ownership-of-computers-supplied-to-regional-cloud-service-providers-ce7850d8db81f323",
-      "image_url": null,
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7794
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141893385",
-      "published_at": "2026-12-10T22:31:33Z",
-      "source": "fiscal.ai",
-      "title": "New York State Murder Case Against Luigi Mangione to Proceed",
-      "summary": "A judge has ruled that the state murder case against Luigi Mangione, accused in the 2024 killing of UnitedHealthcare CEO Brian Thompson, will move forward.",
-      "url": "https://wjno.iheart.com/content/2026-12-10-judge-allows-state-case-against-mangione-to-move-forward/",
-      "image_url": null,
-      "raw_tickers": [
-        "UNH"
-      ],
-      "all_tickers": [
-        "UNH"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "UNH"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7366
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141893384",
-      "published_at": "2026-12-10T22:31:33Z",
-      "source": "fiscal.ai",
-      "title": "UnitedHealthcare Expands Ancillary Provider Agreement with CNSide Diagnostics",
-      "summary": "UnitedHealthcare Insurance Company has amended its participation agreement with CNSide Diagnostics to include DNA and RNA profiling for central nervous system tumors.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418986/0/en/cerenome-expands-csf-diagnostic-testing-coverage-with-unitedhealthcare.html",
-      "image_url": null,
-      "raw_tickers": [
-        "UNH"
-      ],
-      "all_tickers": [
-        "UNH"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "UNH"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.6209
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141808077",
-      "published_at": "2026-12-10T21:31:34Z",
-      "source": "fiscal.ai",
-      "title": "Johnson & Johnson Unit Gets FDA Approval For Blood Cancer Treatments",
-      "summary": "The FDA has approved two blood cancer treatments from Johnson & Johnson's Janssen Biotech unit for patients with relapsed or refractory multiple myeloma.",
-      "url": "https://www.morningstar.com/news/dow-jones/202612108681/johnson-johnson-unit-gets-fda-approval-for-blood-cancer-treatments",
-      "image_url": null,
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "JNJ"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9173
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141808073",
-      "published_at": "2026-12-10T21:31:31Z",
-      "source": "fiscal.ai",
-      "title": "Amazon Developing New Mobile AI Devices for 2027",
-      "summary": "Amazon is planning to launch a series of mobile artificial intelligence devices starting in 2027 to expand its Alexa-powered agent capabilities beyond the home.",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-plans-mobile-devices-for-alexa-agent-starting-in-2027/",
-      "image_url": null,
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7126
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141808066",
-      "published_at": "2026-12-10T21:31:17Z",
-      "source": "fiscal.ai",
-      "title": "Emergent Software Achieves Microsoft Frontier Partner Specialization",
-      "summary": "Emergent Software has been awarded the Microsoft Frontier Partner Specialization, recognizing its expertise in specific technology solutions.",
-      "url": "https://www.newswire.com/newsroom",
-      "image_url": null,
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9354
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141684076",
-      "published_at": "2026-12-10T20:02:35Z",
-      "source": "fiscal.ai",
-      "title": "Caterpillar Shares Decline Following Nscale Data Center Project Delay",
-      "summary": "Caterpillar stock experienced a significant decline on December 10, 2026, following reports that Nscale is scaling down work on the Monarch data center project in West Virginia.",
-      "url": "https://www.marketscreener.com/news/caterpillar-shares-fall-as-nscale-ramps-down-monarch-data-center-work-ce7850d8db80fe2d",
-      "image_url": null,
-      "raw_tickers": [
-        "CAT"
-      ],
-      "all_tickers": [
-        "CAT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CAT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9746
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141682686",
-      "published_at": "2026-12-10T20:01:30Z",
-      "source": "fiscal.ai",
-      "title": "The Goldman Sachs Group, Inc. Discloses Transparency Declarations Regarding Ontex Group NV",
-      "summary": "The Goldman Sachs Group, Inc. filed transparency declarations in Belgium confirming changes in its significant shareholding in Ontex Group NV, crossing the 3% threshold.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419523/0/en/transparency-declaration-notification.html",
-      "image_url": null,
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7863
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141682685",
-      "published_at": "2026-12-10T20:01:26Z",
-      "source": "fiscal.ai",
-      "title": "Unifor Files Unfair Labour Practice Complaint Against Amazon in Toronto",
-      "summary": "The Canadian union Unifor has filed a complaint alleging Amazon is intimidating warehouse workers to prevent unionization efforts.",
-      "url": "https://www.newswire.ca/news-releases/unifor-takes-legal-action-to-block-amazon-policy-change-that-silences-workers-883750890.html",
-      "image_url": null,
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9631
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141682684",
-      "published_at": "2026-12-10T20:01:22Z",
-      "source": "fiscal.ai",
-      "title": "Aleria Adopts NVIDIA OpenShell Reference Architecture for AI Agent Security",
-      "summary": "Aleria, an NVIDIA Cloud Partner, announced plans to implement the NVIDIA OpenShell Reference Architecture to enhance AI agent security for government and enterprise clients in the Gulf Cooperation Council (GCC) region.",
-      "url": "https://www.finanzwire.com/press-release/aleria-to-adopt-nvidia-openshell-reference-architecture-to-advance-ai-agent-security-across-the-gcc-8PdpUCvKZBj",
-      "image_url": null,
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8175
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141601100",
-      "published_at": "2026-12-10T19:02:57Z",
-      "source": "fiscal.ai",
-      "title": "Alphabet's Google Announces Multi-Year Partnership with American Farm Bureau Federation",
-      "summary": "Alphabet's Google has entered into a multi-year partnership with the American Farm Bureau Federation to provide support and technology resources to U.S. farmers.",
-      "url": "https://www.moomoo.com/stock/GOOG-US?chain_id=Name1K9-3FXPhg.1lhlj40&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FFLEX-US%2Fcommunity%22%7D",
-      "image_url": null,
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOGL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9075
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141601099",
-      "published_at": "2026-12-10T19:02:57Z",
-      "source": "fiscal.ai",
-      "title": "Alphabet's Google Launches UCP-Powered Checkout for YouTube Ads and New Gemini Transcription Models",
-      "summary": "Alphabet's Google has introduced UCP-powered checkout for YouTube ads in the US and released new Gemini-based transcription models.",
-      "url": "https://www.marketscreener.com/news/alphabet-s-google-launches-ucp-powered-checkout-for-youtube-ads-in-us-ce7850d8db8cff26",
-      "image_url": null,
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOGL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7809
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141601058",
-      "published_at": "2026-12-10T19:02:15Z",
-      "source": "fiscal.ai",
-      "title": "Infleqtion and JPMorgan Chase Test Quantum Computing for Mortgage Pooling",
-      "summary": "Infleqtion and JPMorgan Chase have successfully tested the use of a quantum computer to optimize the sorting of simulated home loans into mortgage pools.",
-      "url": "https://www.moomoo.com/stock/JPM-US?chain_id=Name1K9-3FXPhg.1lhh6g0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FTSYY-US%2Fcommunity%22%7D",
-      "image_url": null,
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "JPM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7917
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141601031",
-      "published_at": "2026-12-10T19:01:56Z",
-      "source": "fiscal.ai",
-      "title": "Head & Shoulders Announces Partnership with Dallas Cowboys Cheerleaders",
-      "summary": "Procter & Gamble's Head & Shoulders brand has entered a partnership with the Dallas Cowboys Cheerleaders to promote scalp health and hair care.",
-      "url": "https://ayondo.com/en/market-news/newswire?isin=US92915B1061",
-      "image_url": null,
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9277
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141601026",
-      "published_at": "2026-12-10T19:01:53Z",
-      "source": "fiscal.ai",
-      "title": "Goldman Sachs Hits $750 Billion Sustainable Finance Target",
-      "summary": "Goldman Sachs reached its $750 billion sustainable finance target four years ahead of schedule and anticipates exceeding $1 trillion in the coming years.",
-      "url": "https://www.moomoo.com/news/flash/1007260939/goldman-sachs-says-surpasses-750-billion-sustainable-finance-target-four",
-      "image_url": null,
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8045
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141599775",
-      "published_at": "2026-12-10T19:01:41Z",
-      "source": "fiscal.ai",
-      "title": "Walmart and Walmart Foundation Commit $500,000 for Storm Response",
-      "summary": "Walmart and its foundation have pledged $500,000 to support relief efforts following recent weekend storms.",
-      "url": "https://ayondo.com/en/bwr/US9311421039/walmart/walmart-and-the-walmart-foundation-commit-500000-for-weekend-storm-response-20261210524712r1",
-      "image_url": null,
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8223
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141599770",
-      "published_at": "2026-12-10T19:01:31Z",
-      "source": "fiscal.ai",
-      "title": "New York City Council to Vote on Delivery Protection Act Affecting Amazon",
-      "summary": "The New York City Council is set to vote on the Delivery Protection Act, which aims to regulate the use of third-party delivery service partners by large companies like Amazon.",
-      "url": "https://www.commondreams.org/news/amazon-jobs-nyc-drivers",
-      "image_url": null,
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.9233
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141389285",
-      "published_at": "2026-12-10T16:02:14Z",
-      "source": "fiscal.ai",
-      "title": "JPMorgan Chase to Construct New London Headquarters in Canary Wharf",
-      "summary": "JPMorgan Chase has announced plans to build a new, pyramid-shaped headquarters in London's Canary Wharf district, which is expected to be among the largest buildings in Europe.",
-      "url": "https://www.marketscreener.com/news/jpmorgan-chase-to-build-london-hq-in-canary-wharf-ce7850d8d88cf721",
-      "image_url": null,
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "JPM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5138
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141389281",
-      "published_at": "2026-12-10T16:02:08Z",
-      "source": "fiscal.ai",
-      "title": "Goldman Sachs Adjusts Adobe Price Target to $180",
-      "summary": "Goldman Sachs has revised its price target for Adobe Inc. to $180 from the previous $200.",
-      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-adobe-to-180-from-200-ce7850d8d88cf126",
-      "image_url": null,
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.5
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141388216",
-      "published_at": "2026-12-10T16:01:35Z",
-      "source": "fiscal.ai",
-      "title": "Apple Pay Support Returns to Walmart App and Website",
-      "summary": "Walmart has reinstated support for Apple Pay across its digital platforms, allowing customers to use the payment service on its website and mobile application.",
-      "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/",
-      "image_url": null,
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7923
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141388211",
-      "published_at": "2026-12-10T16:01:27Z",
-      "source": "fiscal.ai",
-      "title": "Microsoft Issues Urgent Security Alert for Critical IIS Vulnerability",
-      "summary": "Microsoft has released security updates to address a critical vulnerability (CVE-2026-142748) in its Internet Information Services (IIS) environments that allows for remote code execution.",
-      "url": "https://www.varindia.com/news/microsoft-nemesiis-flaw-sparks-urgent-cybersecurity-alert",
-      "image_url": null,
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.543
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141298953",
-      "published_at": "2026-12-10T14:33:10Z",
-      "source": "fiscal.ai",
-      "title": "Seaport Global Adjusts Price Target on NextEra Energy to $57 From $56",
-      "summary": "Seaport Global has revised its price target for NextEra Energy, increasing it to $57 from the previous $56.",
-      "url": "https://www.marketscreener.com/news/seaport-global-adjusts-price-target-on-nextera-energy-to-57-from-56-ce7850d8d98df222",
-      "image_url": null,
-      "raw_tickers": [
-        "NEE"
-      ],
-      "all_tickers": [
-        "NEE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NEE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9476
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141297964",
-      "published_at": "2026-12-10T14:32:48Z",
-      "source": "fiscal.ai",
-      "title": "Russian President Putin Agrees to Trump's Request Regarding Coca-Cola Assets",
-      "summary": "Russian President Vladimir Putin stated that he has agreed to a request from U.S. President Donald Trump to refrain from placing the assets of Coca-Cola's bottling operations in Russia under state administration.",
-      "url": "https://www.marketscreener.com/news/putin-says-he-will-not-seize-coca-cola-s-assets-in-russia-ce7850d8d98df725",
-      "image_url": null,
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5737
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141296983",
-      "published_at": "2026-12-10T14:31:35Z",
-      "source": "fiscal.ai",
-      "title": "JPMorgan Chase & Co. Increases Stake in GB Group PLC",
-      "summary": "JPMorgan Chase & Co. reported an increase in its total voting rights in GB Group PLC to approximately 6.96%.",
-      "url": "https://www.investegate.co.uk/announcement/rns/gb-group--gbg/holding-s-in-company/9919098",
-      "image_url": null,
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "JPM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.94
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141296981",
-      "published_at": "2026-12-10T14:31:32Z",
-      "source": "fiscal.ai",
-      "title": "NVIDIA Discloses CEO Jensen Huang's Compensation Terms Following Reinstatement",
-      "summary": "NVIDIA has disclosed that CEO Jensen Huang is prohibited from participating in cash incentive plans through fiscal 2028 and forfeited unvested equity awards upon his resignation in November.",
-      "url": "https://www.morningstar.com/news/marketwatch/20261210159/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on",
-      "image_url": null,
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.7769
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141241388",
-      "published_at": "2026-12-10T13:01:58Z",
-      "source": "fiscal.ai",
-      "title": "N-able Launches Cove Data Protection for Google Workspace",
-      "summary": "N-able has made its Cove Data Protection solution generally available for Google Workspace users.",
-      "url": "https://www.marketscreener.com/news/n-able-makes-cove-data-protection-for-google-workspace-generally-available-ce7850dbd088ff27",
-      "image_url": null,
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOGL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5073
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141241346",
-      "published_at": "2026-12-10T13:01:31Z",
-      "source": "fiscal.ai",
-      "title": "Cerenome Expands CSF Diagnostic Testing Coverage with UnitedHealthcare",
-      "summary": "Cerenome has reached an agreement to expand insurance coverage for its cerebrospinal fluid (CSF) diagnostic testing through UnitedHealthcare.",
-      "url": "https://www.morningstar.com/news/globe-newswire",
-      "image_url": null,
-      "raw_tickers": [
-        "UNH"
-      ],
-      "all_tickers": [
-        "UNH"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "UNH"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9479
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141229542",
-      "published_at": "2026-12-10T12:32:40Z",
-      "source": "fiscal.ai",
-      "title": "Bernstein Adjusts Price Target on Home Depot to $345 From $360",
-      "summary": "Bernstein has revised its price target for The Home Depot, Inc. shares, lowering it from $360 to $345.",
-      "url": "https://www.marketscreener.com/news/bernstein-adjusts-price-target-on-home-depot-to-345-from-360-ce7850dbd08cf524",
-      "image_url": null,
-      "raw_tickers": [
-        "HD"
-      ],
-      "all_tickers": [
-        "HD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "HD"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.899
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141229151",
-      "published_at": "2026-12-10T12:31:34Z",
-      "source": "fiscal.ai",
-      "title": "Microsoft President Brad Smith Calls for Stricter AI Safety Regulations",
-      "summary": "Microsoft President Brad Smith has urged U.S. lawmakers to implement more stringent safety regulations for artificial intelligence, citing risks related to autonomous AI agents.",
-      "url": "https://www.sycb.gr/169127-neuralese-%CE%BC%CE%BF%CE%BD%CF%84%CE%AD%CE%BB%CE%B1-ai-%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%BF%CF%8D%CE%BD-%CF%83%CE%B5-%CE%BC%CF%85%CF%83%CF%84%CE%B9%CE%BA",
-      "image_url": null,
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.6043
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141211730",
-      "published_at": "2026-12-10T11:32:43Z",
-      "source": "fiscal.ai",
-      "title": "Boeing Reassures 737 Max Production Targets Amid Layoffs",
-      "summary": "Boeing has issued assurances that recent workforce reductions will not impact its production targets for the 737 Max aircraft.",
-      "url": "https://www.marketscreener.com/news/boeing-reassures-layoffs-won-t-disrupt-737-max-production-targets-ce7850dbde80f024",
-      "image_url": null,
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "BA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.95
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141211729",
-      "published_at": "2026-12-10T11:32:40Z",
-      "source": "fiscal.ai",
-      "title": "HSBC Upgrades Pfizer to Buy",
-      "summary": "HSBC has upgraded its rating for Pfizer from \"Hold\" to \"Buy,\" setting a price target of $35.",
-      "url": "https://www.marketscreener.com/news/hsbc-upgrades-pfizer-to-buy-from-hold-price-target-is-35-ce7850dbd180f725",
-      "image_url": null,
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.947
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141211433",
-      "published_at": "2026-12-10T11:31:19Z",
-      "source": "fiscal.ai",
-      "title": "Bank of America Participates in Acquisition of GM3 High-Yield Bond",
-      "summary": "Bank of America is reported to be among several financial institutions that acquired portions of a $619 million high-yield bond issued by Australian miner GM3.",
-      "url": "https://www.moomoo.com/news/post/1007235156/market-chatter-blackrock-other-banks-acquire-portions-of-gm3-s",
-      "image_url": null,
-      "raw_tickers": [
-        "BAC"
-      ],
-      "all_tickers": [
-        "BAC"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8717
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141145962",
-      "published_at": "2026-12-10T03:01:40Z",
-      "source": "fiscal.ai",
-      "title": "Johnson & Johnson to Participate in 45th Annual J.P. Morgan Healthcare Conference",
-      "summary": "Johnson & Johnson announced that management will participate in a fireside chat at the 45th Annual J.P. Morgan Healthcare Conference on January 11, 2027.",
-      "url": "https://natlawreview.com/press-releases/johnson-johnson-participate-45th-annual-jp-morgan-healthcare-conference",
-      "image_url": null,
-      "raw_tickers": [
-        "JNJ"
-      ],
-      "all_tickers": [
-        "JNJ"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JNJ"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.9302
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "182bf4f408055652e16ce03b807f0ad587d8dd187396176aab4291ca7ac19c87",
-      "published_at": "2026-12-10T01:07:00Z",
-      "source": "GlobeNewswire Inc.",
-      "title": "Singapore Foodservice Industry to Cross $91 Bn by 2032 as Digital Ordering and Social Dining Expand, Reports Mordor Intelligenc",
-      "summary": "Mordor Intelligence projects Singapore's foodservice market to grow from $40.55 billion in 2027 to $91.52 billion by 2032, a 17.68% CAGR over 2027–2032. Growth drivers include specialty coffee expansion (Luckin Coffee added 30 net new stores in 2025), social dining, and digital payment acceptance, with about two-thirds of hawker centre stalls accepting e-payments as of December 31, 2025. Staffing and licensing constraints, plus supply-cost pressure from Strait of Hormuz shipping disruption since February 2026, could limit operating hours and margins.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418799/0/en/singapore-foodservice-industry-to-cross-91-bn-by-2032-as-digital-ordering-and-social-dining-expand-reports-mordor-intelligenc.html",
-      "image_url": "https://ml.globenewswire.com/Resource/Download/416870ff-5134-4fb2-8605-50f7b688dd33",
-      "raw_tickers": [
-        "MCD"
-      ],
-      "all_tickers": [
-        "GRAB",
-        "LKNCY",
-        "MCD",
-        "SBUX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MCD"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8516
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-141142098",
-      "published_at": "2026-12-10T01:01:10Z",
-      "source": "fiscal.ai",
-      "title": "Base Power Announces $500 Million Tax Equity Investment With Walmart",
-      "summary": "Base Power has entered into a $500 million tax equity agreement with Walmart to support the deployment of residential energy storage batteries.",
-      "url": "https://www.businesswire.com/newsroom/industry/energy",
-      "image_url": null,
-      "raw_tickers": [
-        "WMT"
-      ],
-      "all_tickers": [
-        "WMT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "WMT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9116
       },
       "sentiment_model": "ProsusAI/finbert"
     }

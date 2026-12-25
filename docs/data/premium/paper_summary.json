@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "started": "2026-11-11",
   "config_hash": "96cc134804aa",
   "counts": {
-    "pending": 1,
-    "open": 0,
+    "pending": 0,
+    "open": 1,
     "closed": 8,
     "missed": 0
   },
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.007316727968239012,
+  "total_return": -0.007161570878636447,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -129,6 +129,10 @@
     {
       "date": "2026-12-23",
       "equity": 0.992683272031761
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 0.9928384291213636
     }
   ],
   "positions": [
@@ -141,10 +145,10 @@
       "tp": 306.24965112618406,
       "sl": 263.4303488738159,
       "exit_by": "2027-01-25",
-      "status": "pending",
-      "entry_date": null,
-      "entry_price": null,
-      "last_checked": null,
+      "status": "open",
+      "entry_date": "2026-12-24",
+      "entry_price": 286.0,
+      "last_checked": "2026-12-24",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -334,8 +338,8 @@
       "exit_date": "2026-12-17",
       "exit_price": 46.11,
       "exit_reason": "time",
-      "ret_gross": 0.05840600283918074,
-      "ret_net": 0.057406002839180736,
+      "ret_gross": 0.0584060028391807,
+      "ret_net": 0.0574060028391807,
       "published_utc": "2026-11-19T09:20:46.893153+00:00",
       "config_hash": "c3f2b4fc9bfd",
       "strategy_label": "V4+news",
@@ -360,7 +364,7 @@
       "closed": 3,
       "open": 0,
       "missed": 0,
-      "expected_value": 0.02879759620641688,
+      "expected_value": 0.028797596206416864,
       "win_rate": 0.6666666666666666
     },
     {
@@ -395,59 +399,49 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.06797835437767925,
-    "backtest_expected_value": 0.004694182999452515,
+    "backtest_sr_per_trade": 0.08674276795775443,
+    "backtest_expected_value": 0.0057816440301063955,
     "backtest_cpcv_range": [
-      0.07626996816934806,
-      0.10527870087551458
+      0.05796397653903058,
+      0.10529551843575322
     ],
-    "backtest_cpcv_median": 0.08819899231963448,
+    "backtest_cpcv_median": 0.09414027090247848,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
     "reason": "0 of 30 closed trades needed before judging"
   },
   "ledger_integrity": {
-    "revised_rows": [
-      {
-        "ticker": "BAC",
-        "signal_date": "2026-11-18",
-        "old": {
-          "exit_date": "2026-12-17",
-          "exit_price": 46.11,
-          "exit_reason": "time",
-          "ret_gross": 0.0648955587102008,
-          "ret_net": 0.0638955587102008,
-          "div_cash": 0.0
-        },
-        "new": {
-          "exit_date": "2026-12-17",
-          "exit_price": 46.11,
-          "exit_reason": "time",
-          "ret_gross": 0.05840600283918074,
-          "ret_net": 0.057406002839180736,
-          "div_cash": 0.32
-        }
-      }
-    ],
+    "revised_rows": [],
     "rebased_for_splits": []
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.488874993969534,
-    "p_backtest": 0.5330812854442344,
-    "trades_required": 1003,
+    "p_breakeven": 0.4899130795870479,
+    "p_backtest": 0.5445920303605313,
+    "trades_required": 655,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 14.88383742911153,
+    "years_to_go": 9.756641366223908,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.004694182999452515,
+    "backtest_ev": 0.0057816440301063955,
     "points": [],
     "status": "collecting"
   },
   "live_sr_ci": null,
-  "rescore": []
+  "rescore": [
+    {
+      "ticker": "MCD",
+      "signal_date": "2026-12-23",
+      "sessions_elapsed": 1,
+      "pnl_sigma": 0.07187102477123761,
+      "p_entry": 0.5434439778327942,
+      "n_similar": 1058,
+      "p_tp_now": 0.12476370510396975,
+      "p_profit_now": 0.5302457466918714
+    }
+  ]
 }

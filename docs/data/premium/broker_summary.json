@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-23",
-  "updated_utc": "2026-12-24T07:48:46.674190+00:00",
+  "as_of": "2026-12-24",
+  "updated_utc": "2026-12-25T07:59:43.087514+00:00",
   "mode": "live",
-  "equity": 100000.0,
-  "cash": 100000.0,
+  "equity": 100016.65,
+  "cash": 95711.2,
   "start_equity": 100000.0,
-  "total_return": 0.0,
+  "total_return": 0.00016649999999995835,
   "tracking_since": "2026-12-09",
   "equity_curve": [
     {
@@ -51,22 +51,31 @@
     {
       "date": "2026-12-23",
       "equity": 100000.0
-    }
-  ],
-  "positions": [],
-  "actions": [
+    },
     {
-      "kind": "entry",
-      "client_order_id": "ss-2026-12-23-MCD",
-      "symbol": "MCD",
-      "side": 1,
-      "qty": 15,
-      "tp": 306.25,
-      "sl": 263.43,
-      "result": "submitted",
-      "order_id": "f21c14ca-c32e-47b8-b8ee-8504ca319530"
+      "date": "2026-12-24",
+      "equity": 100016.65
     }
   ],
-  "n_orders_today": 1,
-  "fills": []
+  "positions": [
+    {
+      "symbol": "MCD",
+      "qty": 15.0,
+      "side": "long",
+      "avg_entry_price": 285.92,
+      "market_value": 4305.45,
+      "unrealized_pl": 16.65
+    }
+  ],
+  "actions": [],
+  "n_orders_today": 0,
+  "fills": [
+    {
+      "transaction_time": "2026-12-24T14:30:23.855742Z",
+      "symbol": "MCD",
+      "side": "buy",
+      "qty": "15",
+      "price": "285.92"
+    }
+  ]
 }

@@ -88,6 +88,14 @@
       "n": 1,
       "fingerprint": "14a9e5d1795c003b1bd7de5c62eb315fa2ea1cd1a29229565095b2a3f17ca446",
       "reveal_after": "2027-01-27"
+    },
+    {
+      "signal_date": "2026-12-24",
+      "seq": 1,
+      "committed_utc": "2026-12-25T07:59:43.087514+00:00",
+      "n": 0,
+      "fingerprint": "925c2d6f2c1329d93a1cbe95408c84c469af13a5ccc823e35d4d0fa250911b46",
+      "reveal_after": "2027-01-28"
     }
   ],
   "reveals": []

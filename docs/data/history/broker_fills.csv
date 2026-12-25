@@ -1,1 +1,2 @@
-
+transaction_time,symbol,side,qty,price,order_id
+2026-12-24T14:30:23.855742Z,MCD,buy,15,285.92,f21c14ca-c32e-47b8-b8ee-8504ca319530
