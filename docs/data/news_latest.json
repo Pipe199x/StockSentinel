@@ -1,7 +1,55 @@
 {
-  "as_of": "2026-12-25T07:59:41.791908+00:00",
+  "as_of": "2026-12-25T18:42:31.028401+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-151196823",
+      "published_at": "2026-12-25T11:31:25Z",
+      "source": "fiscal.ai",
+      "title": "US President Signs Legislation Restricting AI Chip Exports to China",
+      "summary": "The US President has signed a new law package that imposes stricter controls on the export of high-performance artificial intelligence chips to China, directly impacting NVIDIA's operations.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/nvidia-aktie-trump-unterzeichnet-gesetz-gegen-chip-exporte-nach-china-trotz-bedenken-1036852887",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9258
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151196822",
+      "published_at": "2026-12-25T11:31:25Z",
+      "source": "fiscal.ai",
+      "title": "Reports Suggest Upcoming NVIDIA GeForce RTX 60 Series Launch",
+      "summary": "Industry reports and leaks indicate that NVIDIA may unveil its next-generation GeForce RTX 60 series graphics cards, based on the Rubin architecture, at CES in January 2027.",
+      "url": "https://www.moomoo.com/news/post/1008569046/a-surge-of-leaks-surrounding-nvidia-s-new-rtx-60",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9295
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-151159411",
       "published_at": "2026-12-25T01:01:37Z",
