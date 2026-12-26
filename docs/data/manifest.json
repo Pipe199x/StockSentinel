@@ -6,14 +6,14 @@
     "MSFT"
   ],
   "news": {
-    "last_updated_utc": "2026-12-26T10:53:00.250850+00:00",
-    "fetched_utc": "2026-12-26T10:52:53.498888+00:00",
-    "articles": 305,
-    "history_articles": 2162,
+    "last_updated_utc": "2026-12-26T14:33:11.698587+00:00",
+    "fetched_utc": "2026-12-26T14:33:05.707063+00:00",
+    "articles": 306,
+    "history_articles": 2163,
     "window_days": 15
   },
   "stocks": {
-    "last_updated_utc": "2026-12-26T10:53:01.602459+00:00",
+    "last_updated_utc": "2026-12-26T14:33:12.672776+00:00",
     "as_of": "2026-12-24",
     "config_hash": "96cc134804aa",
     "rows": 62725,
@@ -48,7 +48,7 @@
     "dsr": 0.8141
   },
   "paper": {
-    "last_updated_utc": "2026-12-26T10:53:01.602459+00:00",
+    "last_updated_utc": "2026-12-26T14:33:12.672776+00:00",
     "as_of": "2026-12-24",
     "counts": {
       "pending": 0,
@@ -59,14 +59,14 @@
     "gate0": "collecting"
   },
   "commitments": {
-    "last_updated_utc": "2026-12-26T10:53:01.602459+00:00",
+    "last_updated_utc": "2026-12-26T14:33:12.672776+00:00",
     "health": "ok",
     "last_signal_date": "2026-12-24",
     "commits": 12,
     "reveals": 0
   },
   "broker": {
-    "last_updated_utc": "2026-12-26T10:53:01.602459+00:00",
+    "last_updated_utc": "2026-12-26T14:33:12.672776+00:00",
     "health": "ok",
     "mode": "live",
     "equity": 100016.64,

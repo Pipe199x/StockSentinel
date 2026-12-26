@@ -1,7 +1,31 @@
 {
-  "as_of": "2026-12-26T10:53:00.222145+00:00",
+  "as_of": "2026-12-26T14:33:11.673465+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-151411965",
+      "published_at": "2026-12-26T14:01:30Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft Unveils 2027 Foundational Outlook for Enterprise AI",
+      "summary": "Microsoft has announced its strategic outlook for 2027, focusing on the transition of enterprise artificial intelligence toward governance, human validation, and autonomous agent supervision.",
+      "url": "https://www.thailand-business-news.com/news/347886-microsoft-unveils-seven-key-2027-trends-across-ai-work-and-healthcare",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.728
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-151407102",
       "published_at": "2026-12-26T01:01:31Z",
