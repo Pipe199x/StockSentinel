@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-24",
-  "generated_utc": "2026-12-27T11:00:43.714485+00:00",
+  "generated_utc": "2026-12-27T14:56:51.935331+00:00",
   "folds": [
     {
       "test_from": "2019-02-01",
@@ -1934,7 +1934,7 @@
   "data_freshness": {
     "prices_as_of": "2026-12-24",
     "last_completed_session": "2026-12-24",
-    "news_fetched_utc": "2026-12-27T11:00:36.888628+00:00",
+    "news_fetched_utc": "2026-12-27T14:56:45.356739+00:00",
     "news_cutoff_utc": "2026-12-24T20:00:00+00:00",
     "news_fresh": true
   },
