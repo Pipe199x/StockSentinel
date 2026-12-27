@@ -1,7 +1,31 @@
 {
-  "as_of": "2026-12-26T17:39:58.626389+00:00",
+  "as_of": "2026-12-27T07:42:15.096522+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-151430036",
+      "published_at": "2026-12-27T02:01:40Z",
+      "source": "fiscal.ai",
+      "title": "Ontario Extends Drug Coverage Following Pfizer Product Discontinuation",
+      "summary": "The Ontario government has announced temporary drug coverage for an alternative hormone-replacement vaginal cream after Pfizer discontinued a similar product.",
+      "url": "https://unpublished.ca/news-feed-item/2026-12-26/ontario-doctor-urges-permanent-drug-coverage-for-menopause-cream-after",
+      "image_url": null,
+      "raw_tickers": [
+        "PFE"
+      ],
+      "all_tickers": [
+        "PFE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PFE"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8389
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-151411965",
       "published_at": "2026-12-26T14:01:30Z",
