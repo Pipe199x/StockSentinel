@@ -374,13 +374,13 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.08674276795775443,
-    "backtest_expected_value": 0.0057816440301063955,
+    "backtest_sr_per_trade": 0.03330117343675026,
+    "backtest_expected_value": 0.001839983777072906,
     "backtest_cpcv_range": [
-      0.05796397653903058,
-      0.10529551843575322
+      0.008741487727997406,
+      0.07757618399240339
     ],
-    "backtest_cpcv_median": 0.09414027090247848,
+    "backtest_cpcv_median": 0.05366442597214332,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
@@ -392,17 +392,17 @@
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.4899130795870479,
-    "p_backtest": 0.5445920303605313,
-    "trades_required": 655,
+    "p_breakeven": 0.5132710569787415,
+    "p_backtest": 0.5304518664047151,
+    "trades_required": 6637,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 9.756641366223908,
+    "years_to_go": 102.35844793713163,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.0057816440301063955,
+    "backtest_ev": 0.001839983777072906,
     "points": [],
     "status": "collecting"
   },
