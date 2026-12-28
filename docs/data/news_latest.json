@@ -1,7 +1,103 @@
 {
-  "as_of": "2026-12-28T12:53:34.798540+00:00",
+  "as_of": "2026-12-28T18:18:34.431383+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-151512849",
+      "published_at": "2026-12-28T14:31:48Z",
+      "source": "fiscal.ai",
+      "title": "Brian Chung Appointed CFO of XPLR Infrastructure",
+      "summary": "Brian Chung, currently vice president of corporate development at NextEra Energy, has been named the new chief financial officer of XPLR Infrastructure.",
+      "url": "https://www.marketscreener.com/news/xplr-infrastructure-chief-financial-officer-jessica-geoffroy-resigns-ce7959dbd188f52c",
+      "image_url": null,
+      "raw_tickers": [
+        "NEE"
+      ],
+      "all_tickers": [
+        "NEE"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NEE"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9341
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151512834",
+      "published_at": "2026-12-28T14:31:33Z",
+      "source": "fiscal.ai",
+      "title": "ExxonMobil Targets Final Investment Decision for Rovuma LNG Project in Early 2027",
+      "summary": "ExxonMobil is moving toward a final investment decision for the $30 billion Rovuma LNG project in Mozambique, with partners already committing $1.1 billion to long-lead equipment.",
+      "url": "https://africa.com/apo/five-projects-that-will-define-african-energy-in-2027",
+      "image_url": null,
+      "raw_tickers": [
+        "XOM"
+      ],
+      "all_tickers": [
+        "XOM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "XOM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5779
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151512832",
+      "published_at": "2026-12-28T14:31:29Z",
+      "source": "fiscal.ai",
+      "title": "Surgery Partners Determines UnitedHealth Group's Unsolicited Bid Likely to Lead to Superior Proposal",
+      "summary": "Surgery Partners' special board committee has identified an unsolicited $28-per-share takeover proposal from UnitedHealth Group as likely to result in a superior offer compared to its existing agreement with HealthSpan Partners.",
+      "url": "https://www.moomoo.com/hans/news/post/1008662057/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-update",
+      "image_url": null,
+      "raw_tickers": [
+        "UNH"
+      ],
+      "all_tickers": [
+        "UNH"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "UNH"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9477
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151500144",
+      "published_at": "2026-12-28T13:01:30Z",
+      "source": "fiscal.ai",
+      "title": "US Policy Developments Regarding AI Chip Export Controls",
+      "summary": "President Donald Trump has signaled a shift in stance regarding proposed legislation aimed at restricting the export of high-performance AI chips to China.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-von-nvidia-infineon-und-asml-schwacher-trump-lasst-umstrittenes-chip-exportgesetz-ohne-unterschrift-passieren-1036853655",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6334
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-151497340",
       "published_at": "2026-12-28T12:31:30Z",
