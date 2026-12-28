@@ -1,7 +1,127 @@
 {
-  "as_of": "2026-12-28T08:44:46.732529+00:00",
+  "as_of": "2026-12-28T12:53:34.798540+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-151497340",
+      "published_at": "2026-12-28T12:31:30Z",
+      "source": "fiscal.ai",
+      "title": "Amazon Reports Progress in Combating Fake Reviews",
+      "summary": "Amazon has provided an update on its ongoing efforts to eliminate fake reviews, reporting that it blocked hundreds of millions of fraudulent assessments this year using automated detection software.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/amazon-aktie-im-minus-konzern-meldet-erfolge-gegen-fake-rezensionen-1036853804",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5992
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151493178",
+      "published_at": "2026-12-28T11:32:00Z",
+      "source": "fiscal.ai",
+      "title": "NVIDIA Reorganizes Engineering Group Focused on AI Chip Testing",
+      "summary": "NVIDIA has reportedly reorganized its internal engineering division responsible for the testing and quality assurance of its artificial intelligence chips.",
+      "url": "https://www.marketscreener.com/news/nvidia-reorganizes-engineering-group-responsible-for-testing-ai-chips-ce7959dbde8af323",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.8255
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151493107",
+      "published_at": "2026-12-28T11:31:55Z",
+      "source": "fiscal.ai",
+      "title": "Amazon Integrates AI Shopping Assistants on Platform",
+      "summary": "Amazon has officially enabled the use of AI-powered shopping assistants on its e-commerce platform for the first time.",
+      "url": "https://www.marketscreener.com/news/amazon-allows-ai-shopping-assistants-onto-platform-for-first-time-ce7959dbde89f52d",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.6357
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151493106",
+      "published_at": "2026-12-28T11:31:55Z",
+      "source": "fiscal.ai",
+      "title": "Amazon AI Medical Assistant Security Vulnerability Reported",
+      "summary": "Security researchers identified potential vulnerabilities in Amazon's AI medical assistant, which is utilized within its One Medical and Amazon Pharmacy services.",
+      "url": "https://www.moomoo.com/news/post/1008649739/security-risks-of-ai-agents-come-to-the-fore-amazon",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8653
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151493108",
+      "published_at": "2026-12-28T11:31:55Z",
+      "source": "fiscal.ai",
+      "title": "Google DeepMind Implements Gemini Safeguards Against Cryptographic Attacks",
+      "summary": "Google DeepMind has introduced new security guardrails for its Gemini AI models to prevent their use in breaking cryptographic systems.",
+      "url": "https://www.marketscreener.com/news/google-adds-gemini-safeguards-to-prevent-ai-assisted-cryptographic-attacks-ce7959dbde89f524",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.785
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-151430036",
       "published_at": "2026-12-27T02:01:40Z",
