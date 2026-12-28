@@ -1,7 +1,127 @@
 {
-  "as_of": "2026-12-28T18:18:34.431383+00:00",
+  "as_of": "2026-12-28T22:25:32.947780+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-151624255",
+      "published_at": "2026-12-28T21:31:39Z",
+      "source": "fiscal.ai",
+      "title": "Appellate Court Reinstates $6.2 Million Jury Award Against Walmart",
+      "summary": "An appellate court has reversed a trial court's decision to grant Walmart a new trial, effectively reinstating a $6.2 million jury award from a 2019 personal injury case.",
+      "url": "https://www.einpresswire.com/article/965267137/walmart-verdict-upheld-on-appeal-6-2-million-jury-award-reinstated",
+      "image_url": null,
+      "raw_tickers": [
+        "WMT"
+      ],
+      "all_tickers": [
+        "WMT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "WMT"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8644
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151624254",
+      "published_at": "2026-12-28T21:31:27Z",
+      "source": "fiscal.ai",
+      "title": "Monness Crespi Hardt Analyst Issues Research Note on Apple's AI Strategy",
+      "summary": "Analyst Brian White maintains a Buy rating on Apple, highlighting the company's disciplined AI capital expenditure strategy and expectations for enhanced Siri capabilities in 2027.",
+      "url": "https://www.moomoo.com/news/post/1008674013/apple-s-ai-spending-strategy-helped-it-win-2026-a",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9428
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151595331",
+      "published_at": "2026-12-28T20:01:47Z",
+      "source": "fiscal.ai",
+      "title": "The Goldman Sachs Group, Inc. Reduces Stake in TPG RE Finance Trust, Inc.",
+      "summary": "The Goldman Sachs Group, Inc. has disclosed a reduction in its equity stake in TPG RE Finance Trust, Inc.",
+      "url": "https://insurancenewsnet.com/oarticle/tpg-re-finance-trust-inc-trtx-stock-goldman-sachs-group-inc-lowers-stake",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9446
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151595328",
+      "published_at": "2026-12-28T20:01:30Z",
+      "source": "fiscal.ai",
+      "title": "Microsoft CEO Satya Nadella Calls for Shift in AI Industry Focus",
+      "summary": "Microsoft CEO Satya Nadella urged the technology industry to prioritize value creation over a mere technology race, emphasizing the need for robust AI governance and human oversight.",
+      "url": "https://www.moomoo.com/news/post/1008665590/who-owns-the-golden-age-of-ai-microsoft-ceo-urges",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.7448
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-151576718",
+      "published_at": "2026-12-28T19:01:45Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Advising Yes Bank on Proposed Transaction with SMFG",
+      "summary": "Bank of America is serving as an advisor to Yes Bank regarding a proposed transaction involving Sumitomo Mitsui Financial Group (SMFG).",
+      "url": "https://www.manilatimes.net/2026/12/29/business/foreign-business/japans-smfg-to-double-stake-in-indias-yes-bank-to-51-percent/2498173",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9233
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-151512849",
       "published_at": "2026-12-28T14:31:48Z",
