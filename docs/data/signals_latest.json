@@ -1,15 +1,8 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "market_regime": "normal",
-  "market_p_stress": 0.07161602136156309,
+  "market_p_stress": 0.009425804257914722,
   "n_assets": 25,
-  "n_idle": 24,
-  "picks": [
-    {
-      "as_of": "2026-12-24",
-      "side": 1,
-      "market_regime": "normal",
-      "market_p_stress": 0.07161602136156309
-    }
-  ]
+  "n_idle": 25,
+  "picks": []
 }
