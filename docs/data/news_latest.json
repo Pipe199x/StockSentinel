@@ -1,7 +1,247 @@
 {
-  "as_of": "2026-12-30T08:27:13.015170+00:00",
+  "as_of": "2026-12-30T19:29:33.349320+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-152272817",
+      "published_at": "2026-12-30T19:01:57Z",
+      "source": "fiscal.ai",
+      "title": "Department of Labor Finalizes Joint Employment Rule Impacting Franchises",
+      "summary": "The U.S. Department of Labor has finalized a new rule clarifying when large companies can be held jointly responsible for the employees of their franchisees, a development that follows significant input from McDonald's franchise owners.",
+      "url": "https://www.themainewire.com/2026/12/mcdonalds-franchise-owners-flooded-trump-admin-with-comments-before-new-rule-on-worker-pay-was-final/",
+      "image_url": null,
+      "raw_tickers": [
+        "MCD"
+      ],
+      "all_tickers": [
+        "MCD"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MCD"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5883
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152272812",
+      "published_at": "2026-12-30T19:01:54Z",
+      "source": "fiscal.ai",
+      "title": "ExxonMobil Executive Comments on Papua LNG Project Strategy",
+      "summary": "ExxonMobil Upstream Company President Dan Ammann highlighted the company's disciplined approach to developing advantaged resources through the Papua LNG project.",
+      "url": "https://esgnews.com/papua-lng-exxonmobil-totalenergies-investment-decision/",
+      "image_url": null,
+      "raw_tickers": [
+        "XOM"
+      ],
+      "all_tickers": [
+        "XOM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "XOM"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8757
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152272803",
+      "published_at": "2026-12-30T19:01:45Z",
+      "source": "fiscal.ai",
+      "title": "Goldman Sachs Acts as Exclusive Financial Advisor for Sharon AI Financing",
+      "summary": "Goldman Sachs & Co. LLC is serving as the exclusive financial advisor to Sharon AI in connection with a new financing transaction.",
+      "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+      "image_url": null,
+      "raw_tickers": [
+        "GS"
+      ],
+      "all_tickers": [
+        "GS"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GS"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9366
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152197269",
+      "published_at": "2026-12-30T16:02:26Z",
+      "source": "fiscal.ai",
+      "title": "Procter & Gamble Acquires Skincare Brand Drmtlgy",
+      "summary": "The Procter & Gamble Company has acquired Drmtlgy, a skincare brand known for its dermatologist-supported formulations, to strengthen its beauty portfolio.",
+      "url": "https://www.milanofinanza.it/fashion/procter-gamble-rileva-la-label-di-skincare-drmtlgy-202612301137257872",
+      "image_url": null,
+      "raw_tickers": [
+        "PG"
+      ],
+      "all_tickers": [
+        "PG"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "PG"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.864
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152162893",
+      "published_at": "2026-12-30T14:31:21Z",
+      "source": "fiscal.ai",
+      "title": "Oracle Secures Financing for OpenAI AI Chips",
+      "summary": "Oracle has arranged a loan of up to $15.7 billion from Broadcom to purchase custom-designed AI chips developed by Microsoft-backed OpenAI.",
+      "url": "https://www.moomoo.com/news/post/1008841930/market-chatter-oracle-arranges-up-to-15-7-billion-loan",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8885
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152126080",
+      "published_at": "2026-12-30T11:32:17Z",
+      "source": "fiscal.ai",
+      "title": "Bank of America Survey on Hedge Fund Holdings",
+      "summary": "A survey conducted by Bank of America indicates that the average investor has reduced the number of hedge funds held while increasing the capital allocated to each.",
+      "url": "https://europeanbusinessmagazine.com/hedge-funds-pull-in-124bn-as-giants-squeeze-rivals/",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9556
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152126079",
+      "published_at": "2026-12-30T11:32:17Z",
+      "source": "fiscal.ai",
+      "title": "Citigroup Adjusts Price Target on Bank of America",
+      "summary": "Citigroup has revised its price target for Bank of America Corporation, lowering it from $60 to $57.",
+      "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-bank-of-america-to-57-from-60-ce7959d8de8bf322",
+      "image_url": null,
+      "raw_tickers": [
+        "BAC"
+      ],
+      "all_tickers": [
+        "BAC"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "BAC"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.893
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152126078",
+      "published_at": "2026-12-30T11:32:11Z",
+      "source": "fiscal.ai",
+      "title": "Itau BBA Adjusts Price Target on NVIDIA Corporation",
+      "summary": "Itau BBA has revised its price target for NVIDIA Corporation, lowering it from $256 to $168.",
+      "url": "https://www.marketscreener.com/news/itau-bba-adjusts-price-target-on-nvidia-to-168-from-256-ce7959d8de88ff2d",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8667
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152125940",
+      "published_at": "2026-12-30T11:31:49Z",
+      "source": "fiscal.ai",
+      "title": "Rosenblatt Adjusts Alphabet Price Target",
+      "summary": "Rosenblatt Securities has lowered its price target for Alphabet Inc. from $410 to $380.",
+      "url": "https://www.marketscreener.com/news/rosenblatt-adjusts-price-target-on-alphabet-to-380-from-410-ce7959d8de88fe24",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9204
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152125935",
+      "published_at": "2026-12-30T11:31:14Z",
+      "source": "fiscal.ai",
+      "title": "States Reportedly Considering Fines for Amazon and Walmart Over Low-Wage Workers on Medicaid",
+      "summary": "Reports indicate that various states are exploring potential fines for Amazon and Walmart concerning the number of their employees enrolled in Medicaid programs.",
+      "url": "https://insurancenewsnet.com/oarticle/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid-5",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9605
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-152089750",
       "published_at": "2026-12-30T03:01:53Z",
