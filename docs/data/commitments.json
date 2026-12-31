@@ -112,6 +112,14 @@
       "n": 0,
       "fingerprint": "be552f19a0ffdd6f6660e882578cda85d0b41fc1fe2ef96a15fb276db8eaea52",
       "reveal_after": "2027-02-01"
+    },
+    {
+      "signal_date": "2026-12-30",
+      "seq": 1,
+      "committed_utc": "2026-12-31T08:29:45.049533+00:00",
+      "n": 0,
+      "fingerprint": "e6a1c2ee124cd6df41f0f38bb8274260a6e8e019419d0b70330de34d0471333a",
+      "reveal_after": "2027-02-02"
     }
   ],
   "reveals": []

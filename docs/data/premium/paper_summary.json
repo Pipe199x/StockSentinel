@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "started": "2026-11-11",
   "config_hash": "96cc134804aa",
   "counts": {
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.00669308685080694,
+  "total_return": -0.0069069927413271115,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -141,6 +141,10 @@
     {
       "date": "2026-12-29",
       "equity": 0.9933069131491931
+    },
+    {
+      "date": "2026-12-30",
+      "equity": 0.9930930072586729
     }
   ],
   "positions": [
@@ -156,7 +160,7 @@
       "status": "open",
       "entry_date": "2026-12-24",
       "entry_price": 286.0,
-      "last_checked": "2026-12-29",
+      "last_checked": "2026-12-30",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -407,13 +411,13 @@
     "min_trades": 30,
     "n_closed": 0,
     "live_sr_per_trade": null,
-    "backtest_sr_per_trade": 0.04279866064170365,
-    "backtest_expected_value": 0.0027633976979725174,
+    "backtest_sr_per_trade": -0.0005010397667074701,
+    "backtest_expected_value": 0.002724190620272692,
     "backtest_cpcv_range": [
-      -0.018477239698484204,
-      0.055432987738665764
+      0.002792882294918509,
+      0.03697882308898661
     ],
-    "backtest_cpcv_median": 0.04290327917434701,
+    "backtest_cpcv_median": 0.024634514642502922,
     "sr_ci95": null,
     "min_detectable_gap": null,
     "status": "collecting",
@@ -425,17 +429,17 @@
   },
   "gate1": {
     "status": "collecting",
-    "p_breakeven": 0.48194815942275504,
-    "p_backtest": 0.5074309978768577,
-    "trades_required": 3019,
+    "p_breakeven": 0.4868719100298325,
+    "p_backtest": 0.511727078891258,
+    "trades_required": 3175,
     "live_trades": 0,
     "live_effective_trades": 0.0,
-    "years_to_go": 44.291486199575374,
+    "years_to_go": 46.91417910447761,
     "p_value": null
   },
   "edge_decay": {
     "window": 20,
-    "backtest_ev": 0.0027633976979725174,
+    "backtest_ev": 0.002724190620272692,
     "points": [],
     "status": "collecting"
   },
@@ -444,12 +448,12 @@
     {
       "ticker": "MCD",
       "signal_date": "2026-12-23",
-      "sessions_elapsed": 3,
-      "pnl_sigma": 0.2888796529640078,
+      "sessions_elapsed": 4,
+      "pnl_sigma": 0.1897953275512356,
       "p_entry": 0.5434439778327942,
-      "n_similar": 554,
-      "p_tp_now": 0.19855595667870035,
-      "p_profit_now": 0.631768953068592
+      "n_similar": 556,
+      "p_tp_now": 0.2068345323741007,
+      "p_profit_now": 0.6726618705035972
     }
   ]
 }
