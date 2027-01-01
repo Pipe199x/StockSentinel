@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "started": "2026-11-11",
   "config_hash": "96cc134804aa",
   "counts": {
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.0069069927413271115,
+  "total_return": -0.006932601193009202,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -145,6 +145,10 @@
     {
       "date": "2026-12-30",
       "equity": 0.9930930072586729
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 0.9930673988069908
     }
   ],
   "recent_closed": [

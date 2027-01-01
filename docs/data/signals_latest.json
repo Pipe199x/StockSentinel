@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "market_regime": "normal",
-  "market_p_stress": 0.0016892122473668452,
+  "market_p_stress": 0.0016868253350120592,
   "n_assets": 25,
   "n_idle": 24,
   "picks": [
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "side": 1,
       "market_regime": "normal",
-      "market_p_stress": 0.0016892122473668452
+      "market_p_stress": 0.0016868253350120592
     }
   ]
 }

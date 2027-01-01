@@ -6,17 +6,17 @@
     "MSFT"
   ],
   "news": {
-    "last_updated_utc": "2026-12-31T19:49:04.929361+00:00",
-    "fetched_utc": "2026-12-31T19:48:53.955663+00:00",
-    "articles": 254,
-    "history_articles": 2234,
+    "last_updated_utc": "2027-01-01T08:51:29.747538+00:00",
+    "fetched_utc": "2027-01-01T08:51:21.437832+00:00",
+    "articles": 226,
+    "history_articles": 2242,
     "window_days": 15
   },
   "stocks": {
-    "last_updated_utc": "2026-12-31T08:29:45.049533+00:00",
-    "as_of": "2026-12-30",
+    "last_updated_utc": "2027-01-01T08:51:30.999662+00:00",
+    "as_of": "2026-12-31",
     "config_hash": "96cc134804aa",
-    "rows": 62700,
+    "rows": 62725,
     "tickers": [
       "AAPL",
       "MSFT",
@@ -48,8 +48,8 @@
     "dsr": 0.1305
   },
   "paper": {
-    "last_updated_utc": "2026-12-31T08:29:45.049533+00:00",
-    "as_of": "2026-12-30",
+    "last_updated_utc": "2027-01-01T08:51:30.999662+00:00",
+    "as_of": "2026-12-31",
     "counts": {
       "pending": 0,
       "open": 1,
@@ -59,17 +59,17 @@
     "gate0": "collecting"
   },
   "commitments": {
-    "last_updated_utc": "2026-12-31T08:29:45.049533+00:00",
+    "last_updated_utc": "2027-01-01T08:51:30.999662+00:00",
     "health": "ok",
-    "last_signal_date": "2026-12-30",
-    "commits": 15,
+    "last_signal_date": "2026-12-31",
+    "commits": 16,
     "reveals": 0
   },
   "broker": {
-    "last_updated_utc": "2026-12-31T08:29:45.049533+00:00",
+    "last_updated_utc": "2027-01-01T08:51:30.999662+00:00",
     "health": "ok",
     "mode": "live",
-    "equity": 100041.99,
+    "equity": 100039.44,
     "orders_today": 0,
     "rejected": 0
   }

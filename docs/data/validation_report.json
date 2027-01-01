@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-30",
-  "generated_utc": "2026-12-31T08:29:45.049533+00:00",
+  "as_of": "2026-12-31",
+  "generated_utc": "2027-01-01T08:51:30.999662+00:00",
   "folds": [
     {
       "test_from": "2020-01-02",
@@ -1608,7 +1608,7 @@
     "strategy": 0.0
   },
   "correlation": {
-    "all_days": 0.31513191054771067,
+    "all_days": 0.31514006412908124,
     "market_stress_days": 0.48328557425549407,
     "market_calm_days": 0.13165837752689824,
     "n_stress_days": 313
@@ -1736,7 +1736,7 @@
     "n_flags": 6,
     "stale": [],
     "clamped": 0,
-    "last_session": "2026-12-30"
+    "last_session": "2026-12-31"
   },
   "dividends": {
     "source": "alpaca",
@@ -1744,10 +1744,10 @@
     "error": null
   },
   "data_freshness": {
-    "prices_as_of": "2026-12-30",
-    "last_completed_session": "2026-12-30",
-    "news_fetched_utc": "2026-12-31T08:29:34.852859+00:00",
-    "news_cutoff_utc": "2026-12-30T20:00:00+00:00",
+    "prices_as_of": "2026-12-31",
+    "last_completed_session": "2026-12-31",
+    "news_fetched_utc": "2027-01-01T08:51:21.437832+00:00",
+    "news_cutoff_utc": "2026-12-31T20:00:00+00:00",
     "news_fresh": true
   },
   "environment": {
@@ -1864,128 +1864,128 @@
     "tickers": {
       "AAPL": {
         "d": 0.3,
-        "memory_corr": 0.9652875164269372,
-        "adf_p_traded": 0.17804671914186243
+        "memory_corr": 0.9653206050824361,
+        "adf_p_traded": 0.1740401085523684
       },
       "AMZN": {
         "d": 0.3,
-        "memory_corr": 0.9336287916522308,
-        "adf_p_traded": 0.05478878025960115
+        "memory_corr": 0.9337160392691332,
+        "adf_p_traded": 0.05353995362455343
       },
       "BA": {
         "d": 0.3,
-        "memory_corr": 0.8250592350921515,
-        "adf_p_traded": 8.431998379835698e-08
+        "memory_corr": 0.8251373705181788,
+        "adf_p_traded": 8.75704332924964e-08
       },
       "BAC": {
         "d": 0.3,
-        "memory_corr": 0.9242681718993411,
-        "adf_p_traded": 0.010237682095447825
+        "memory_corr": 0.9242614034107558,
+        "adf_p_traded": 0.010066467978219293
       },
       "CAT": {
         "d": 0.2,
-        "memory_corr": 0.9915803674491892,
-        "adf_p_traded": 0.6212442154829751
+        "memory_corr": 0.9915806823403734,
+        "adf_p_traded": 0.6148570867737283
       },
       "CVX": {
         "d": 0.2,
-        "memory_corr": 0.9774540939580193,
-        "adf_p_traded": 0.30475822839298095
+        "memory_corr": 0.9774869651612282,
+        "adf_p_traded": 0.3107559354422349
       },
       "GLD": {
         "d": 0.2,
-        "memory_corr": 0.9942078257052355,
-        "adf_p_traded": 0.7992207159175284
+        "memory_corr": 0.994206321557908,
+        "adf_p_traded": 0.8095697864264437
       },
       "GOOGL": {
         "d": 0.1,
-        "memory_corr": 0.9987146628615564,
-        "adf_p_traded": 0.7254829817819101
+        "memory_corr": 0.9987155092976673,
+        "adf_p_traded": 0.7212505892531954
       },
       "GS": {
         "d": 0.3,
-        "memory_corr": 0.9742809312298666,
-        "adf_p_traded": 0.5407069145216092
+        "memory_corr": 0.9742810384775623,
+        "adf_p_traded": 0.5368943120875883
       },
       "HD": {
         "d": 0.3,
-        "memory_corr": 0.8810097867146466,
-        "adf_p_traded": 0.00019388688202008806
+        "memory_corr": 0.8809284217784487,
+        "adf_p_traded": 0.00019591269511895422
       },
       "JNJ": {
         "d": 0.1,
-        "memory_corr": 0.9970251078848519,
-        "adf_p_traded": 0.7780929124412674
+        "memory_corr": 0.9970298803632089,
+        "adf_p_traded": 0.7739608922077521
       },
       "JPM": {
         "d": 0.3,
-        "memory_corr": 0.9711748141865273,
-        "adf_p_traded": 0.659831854435949
+        "memory_corr": 0.9711784866377917,
+        "adf_p_traded": 0.6530295716104557
       },
       "KO": {
         "d": 0.1,
-        "memory_corr": 0.9966934467393007,
-        "adf_p_traded": 0.729828747714906
+        "memory_corr": 0.9966992365085994,
+        "adf_p_traded": 0.7128301137736363
       },
       "MCD": {
         "d": 0.1,
-        "memory_corr": 0.9946449729649696,
-        "adf_p_traded": 0.2101784054532606
+        "memory_corr": 0.994645489872562,
+        "adf_p_traded": 0.20885720342352343
       },
       "MSFT": {
         "d": 0.3,
-        "memory_corr": 0.9567371466805339,
-        "adf_p_traded": 0.05309917935553341
+        "memory_corr": 0.9567348504327811,
+        "adf_p_traded": 0.051503209122484184
       },
       "NEE": {
         "d": 0.2,
-        "memory_corr": 0.943044132832449,
-        "adf_p_traded": 0.00034310246339002597
+        "memory_corr": 0.9430349659527965,
+        "adf_p_traded": 0.0003339277934257174
       },
       "NVDA": {
         "d": 0.3,
-        "memory_corr": 0.9870263436470275,
-        "adf_p_traded": 0.4281114592589732
+        "memory_corr": 0.98701952827079,
+        "adf_p_traded": 0.4219432920565812
       },
       "PFE": {
         "d": 0.3,
-        "memory_corr": 0.9481799817358777,
-        "adf_p_traded": 0.25271504457961924
+        "memory_corr": 0.9482083802419412,
+        "adf_p_traded": 0.2558886435954252
       },
       "PG": {
         "d": 0.3,
-        "memory_corr": 0.8830546213016008,
-        "adf_p_traded": 0.00040130858428823586
+        "memory_corr": 0.8831031757496678,
+        "adf_p_traded": 0.0003720955919078432
       },
       "QQQ": {
         "d": 0.2,
-        "memory_corr": 0.9912147437083217,
-        "adf_p_traded": 0.6368453634269452
+        "memory_corr": 0.9912203105855731,
+        "adf_p_traded": 0.6264120932032187
       },
       "SPY": {
         "d": 0.2,
-        "memory_corr": 0.9914520063376833,
-        "adf_p_traded": 0.5895522003851181
+        "memory_corr": 0.9914563844113682,
+        "adf_p_traded": 0.5741466439239143
       },
       "TLT": {
         "d": 0.2,
-        "memory_corr": 0.9924313164751316,
-        "adf_p_traded": 0.7314164981512735
+        "memory_corr": 0.9924359143143914,
+        "adf_p_traded": 0.7520566580700002
       },
       "UNH": {
         "d": 0.3,
-        "memory_corr": 0.9064118281569453,
-        "adf_p_traded": 0.009207844886131132
+        "memory_corr": 0.9064408653668881,
+        "adf_p_traded": 0.009163828728297964
       },
       "WMT": {
         "d": 0.2,
-        "memory_corr": 0.9943203680898017,
-        "adf_p_traded": 0.7738384210716716
+        "memory_corr": 0.9943280844632817,
+        "adf_p_traded": 0.7747984672846402
       },
       "XOM": {
         "d": 0.2,
-        "memory_corr": 0.9885538779306883,
-        "adf_p_traded": 0.5984496417344711
+        "memory_corr": 0.9885670165669547,
+        "adf_p_traded": 0.6083301787531926
       }
     },
     "non_stationary_traded": [

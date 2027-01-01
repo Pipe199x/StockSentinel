@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "started": "2026-11-11",
   "config_hash": "96cc134804aa",
   "counts": {
@@ -12,7 +12,7 @@
   "win_rate": null,
   "expected_value": null,
   "sr_per_trade": null,
-  "total_return": -0.0069069927413271115,
+  "total_return": -0.006932601193009202,
   "equity_curve": [
     {
       "date": "2026-11-12",
@@ -145,6 +145,10 @@
     {
       "date": "2026-12-30",
       "equity": 0.9930930072586729
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 0.9930673988069908
     }
   ],
   "positions": [
@@ -160,7 +164,7 @@
       "status": "open",
       "entry_date": "2026-12-24",
       "entry_price": 286.0,
-      "last_checked": "2026-12-30",
+      "last_checked": "2026-12-31",
       "exit_date": null,
       "exit_price": null,
       "exit_reason": null,
@@ -448,8 +452,8 @@
     {
       "ticker": "MCD",
       "signal_date": "2026-12-23",
-      "sessions_elapsed": 4,
-      "pnl_sigma": 0.1897953275512356,
+      "sessions_elapsed": 5,
+      "pnl_sigma": 0.17793311957928337,
       "p_entry": 0.5434439778327942,
       "n_similar": 556,
       "p_tp_now": 0.2068345323741007,

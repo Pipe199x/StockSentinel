@@ -1,7 +1,199 @@
 {
-  "as_of": "2026-12-31T19:49:04.900505+00:00",
+  "as_of": "2027-01-01T08:51:29.706710+00:00",
   "window_days": 15,
   "articles": [
+    {
+      "id": "alpaca-152858023",
+      "published_at": "2027-01-01T03:01:57Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet Targeted in Recent Hacking Campaign",
+      "summary": "Alphabet was identified as a target in a recent hacking attack, with reports indicating similar attempts were made against other technology firms.",
+      "url": "https://www.futunn.com/en/options/GOOG261231P275000-US",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.6012
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152858022",
+      "published_at": "2027-01-01T03:01:57Z",
+      "source": "fiscal.ai",
+      "title": "Alphabet, Meta, and TikTok Lose Bid to Block California Child Social-Media Law",
+      "summary": "A federal court has denied a request by Alphabet, Meta, and TikTok to block a new California law aimed at protecting minors on social media platforms.",
+      "url": "https://www.marketscreener.com/news/top-premarket-decliners-ce7959d9db8ff52c",
+      "image_url": null,
+      "raw_tickers": [
+        "GOOGL"
+      ],
+      "all_tickers": [
+        "GOOGL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "GOOGL"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.9382
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152858018",
+      "published_at": "2027-01-01T03:01:26Z",
+      "source": "fiscal.ai",
+      "title": "J.P. Morgan Asset Management Announces Final 2026 Annual Reinvested Capital Gains Distributions",
+      "summary": "J.P. Morgan Asset Management (Canada) Inc. announced the final annual non-cash reinvested capital gains distributions for its JPMorgan ETFs for the 2026 tax year.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428867/0/fr/distributions-annuelles-finales-des-gains-en-capital-r%C3%A9investis-des-fonds-n%C3%A9goci%C3%A9s-en-bourse-2026-de-jpmorgan-asset-management-canada-inc.html",
+      "image_url": null,
+      "raw_tickers": [
+        "JPM"
+      ],
+      "all_tickers": [
+        "JPM"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "JPM"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.9118
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152856395",
+      "published_at": "2027-01-01T00:02:08Z",
+      "source": "fiscal.ai",
+      "title": "NexusTek Achieves Microsoft Secure AI Productivity Specialization",
+      "summary": "IT solutions provider NexusTek has earned the Microsoft Secure AI Productivity advanced specialization, becoming one of 100 global partners to hold this designation.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428931/0/en/nexustek-earns-microsoft-secure-ai-productivity-advanced-specialization.html",
+      "image_url": null,
+      "raw_tickers": [
+        "MSFT"
+      ],
+      "all_tickers": [
+        "MSFT"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "MSFT"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9357
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152798393",
+      "published_at": "2026-12-31T22:32:24Z",
+      "source": "fiscal.ai",
+      "title": "Nvidia-Backed Starcloud Receives FCC Approval for Orbital Data Centers",
+      "summary": "Starcloud, a company backed by Nvidia, has secured U.S. Federal Communications Commission (FCC) approval to deploy orbital data centers.",
+      "url": "https://www.marketscreener.com/news/nvidia-backed-starcloud-gets-us-fcc-approval-for-orbital-data-centers-ce7959d9da81f027",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.8524
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152797758",
+      "published_at": "2026-12-31T22:31:33Z",
+      "source": "fiscal.ai",
+      "title": "Apple Reportedly Agrees to Higher DRAM Costs Amid AI Infrastructure Competition",
+      "summary": "Apple has reportedly agreed to pay Samsung Electronics approximately 30% more for mobile dynamic random access memory (DRAM) chips due to increased competition for semiconductor capacity.",
+      "url": "https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever",
+      "image_url": null,
+      "raw_tickers": [
+        "AAPL"
+      ],
+      "all_tickers": [
+        "AAPL"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AAPL"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9481
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152761573",
+      "published_at": "2026-12-31T21:31:48Z",
+      "source": "fiscal.ai",
+      "title": "AWS to Increase Pricing for Reserved Nvidia B200 Capacity",
+      "summary": "Amazon Web Services (AWS) announced a price adjustment for its reserved Nvidia B200 GPU capacity, effective January 7, 2027.",
+      "url": "https://www.moomoo.com/stock/AMZN-US?from=share&stockId=201277&a0v5la7bquf89=e95fb8733fb82b991zyvhe00m00b58mr&uy3ubftvh0u6o8=b9ec8c3ddfb4afd81a22b577bc89eec9&xnfrr0ncac=&cc4d76fdaf5=",
+      "image_url": null,
+      "raw_tickers": [
+        "AMZN"
+      ],
+      "all_tickers": [
+        "AMZN"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "AMZN"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.9377
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
+    {
+      "id": "alpaca-152761568",
+      "published_at": "2026-12-31T21:31:24Z",
+      "source": "fiscal.ai",
+      "title": "Securities Class Action Lawsuit Filed Against NVIDIA Corporation",
+      "summary": "A securities class action lawsuit, Cannon v. NVIDIA Corporation et al., was filed on December 31, 2026, alleging that the company made materially false and misleading statements regarding its business practices and executive conduct.",
+      "url": "https://www.reflector.com/news/national/nvda-class-action-notice-bragar-eagel-squire-p-c-announces-the-filing-of-a-class/article_7f087750-34ae-5d51-8656-f7fcd0d46561.html",
+      "image_url": null,
+      "raw_tickers": [
+        "NVDA"
+      ],
+      "all_tickers": [
+        "NVDA"
+      ],
+      "is_spam": false,
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": 0.8453
+      },
+      "sentiment_model": "ProsusAI/finbert"
+    },
     {
       "id": "alpaca-152672912",
       "published_at": "2026-12-31T19:01:59Z",
@@ -5231,870 +5423,6 @@
       "sentiment": {
         "label": "neutral",
         "score": 0.8886
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-147164200",
-      "published_at": "2026-12-17T22:32:00Z",
-      "source": "fiscal.ai",
-      "title": "NVIDIA Proposing New Revenue-Sharing Model With Cloud Providers",
-      "summary": "NVIDIA is reportedly proposing new revenue-sharing terms and seeking multi-year commitments from cloud providers for its upcoming Vera Rubin 200 chips.",
-      "url": "https://www.marketscreener.com/news/nvidia-proposing-new-revenue-sharing-model-with-cloud-providers-ce7850dddd8bf22c",
-      "image_url": null,
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6914
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-147162467",
-      "published_at": "2026-12-17T22:31:40Z",
-      "source": "fiscal.ai",
-      "title": "Chevron-Operated Offshore Exploration in Uruguay Paused by Court Injunction",
-      "summary": "A Uruguayan court has issued an interim injunction suspending offshore exploration activities, resulting in a pause of seismic acquisition on the AREA OFF-1 block operated by Chevron.",
-      "url": "https://www.morningstar.com/news/accesswire/1554978msn/uruguay-interim-injunction",
-      "image_url": null,
-      "raw_tickers": [
-        "CVX"
-      ],
-      "all_tickers": [
-        "CVX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CVX"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9484
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-147162461",
-      "published_at": "2026-12-17T22:31:19Z",
-      "source": "fiscal.ai",
-      "title": "New York City Council Passes Delivery Protection Act Targeting Amazon's DSP Model",
-      "summary": "The New York City Council has passed the Delivery Protection Act, a bill that regulates Amazon's Delivery Service Partner (DSP) model by requiring the company to either directly hire delivery drivers or relinquish control of its last-mile distribution network.",
-      "url": "https://www.prnewswire.com/news-releases/teamsters-backed-delivery-protection-act-passes-in-new-york-city-council-302971282.html",
-      "image_url": null,
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8744
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-147063601",
-      "published_at": "2026-12-17T21:31:47Z",
-      "source": "fiscal.ai",
-      "title": "Pfizer Highlights Progress of 'Accord for a Healthier World' in Africa",
-      "summary": "Pfizer's 'Accord for a Healthier World' initiative continues to improve access to cancer medicines and healthcare training in Ghana and Rwanda.",
-      "url": "https://www.devex.com/news/sponsored/it-gives-you-hope-inside-the-partnerships-bringing-cancer-care-closer-to-patients-114079",
-      "image_url": null,
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9242
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-147063600",
-      "published_at": "2026-12-17T21:31:47Z",
-      "source": "fiscal.ai",
-      "title": "Wall Street Analysts Update Ratings and Price Targets for Pfizer",
-      "summary": "Several major financial institutions, including Citigroup, UBS, Wells Fargo, Jefferies, and Leerink Partners, updated their ratings and price targets for Pfizer Inc. on December 17, 2026.",
-      "url": "https://www.moomoo.com/ja/news/post/1007914233/a-quick-look-at-today-s-ratings-for-pfizer-pfeus",
-      "image_url": null,
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.9289
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-147063593",
-      "published_at": "2026-12-17T21:31:35Z",
-      "source": "fiscal.ai",
-      "title": "New McDonald's Location in Port Wentworth to Host Grand Opening",
-      "summary": "A new McDonald's restaurant in Port Wentworth, Georgia, is scheduled to hold its grand opening on December 18, 2026, featuring a ribbon-cutting ceremony and charitable donations.",
-      "url": "https://savannahceo.com/news/2026/12/new-port-wentworth-mcdonalds-donate-260000-local-groups-friday-grand-opening/",
-      "image_url": null,
-      "raw_tickers": [
-        "MCD"
-      ],
-      "all_tickers": [
-        "MCD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MCD"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8548
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146919392",
-      "published_at": "2026-12-17T20:02:33Z",
-      "source": "fiscal.ai",
-      "title": "Goldman Sachs Adjusts Price Target on Nucor",
-      "summary": "Goldman Sachs has updated its price target for Nucor, increasing it from $336 to $339.",
-      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-nucor-to-339-from-336-ce7850ddda8cf425",
-      "image_url": null,
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.7989
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146917773",
-      "published_at": "2026-12-17T20:01:27Z",
-      "source": "fiscal.ai",
-      "title": "NextEra Energy Ranked Highest Among Electric Investor-Owned Utilities in 2026 ACSI",
-      "summary": "NextEra Energy achieved the top ranking for customer satisfaction among electric investor-owned utilities in the 2026 American Customer Satisfaction Index (ACSI) research.",
-      "url": "https://www.fidelity.com/news/article/technology/202612170804BIZWIRE_USPR_____20261217_BW834470",
-      "image_url": null,
-      "raw_tickers": [
-        "NEE"
-      ],
-      "all_tickers": [
-        "NEE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NEE"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9379
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146917772",
-      "published_at": "2026-12-17T20:01:22Z",
-      "source": "fiscal.ai",
-      "title": "J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey",
-      "summary": "J.P. Morgan Asset Management published its 2026 Not-for-Profit Healthcare Investment Survey, highlighting trends in portfolio management and AI adoption.",
-      "url": "https://www.morningstar.com/news/pr-newswire/20261217ny23349/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities",
-      "image_url": null,
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "JPM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.6999
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146821621",
-      "published_at": "2026-12-17T19:01:42Z",
-      "source": "fiscal.ai",
-      "title": "Apple Launches Self Service Repair Program in India",
-      "summary": "Apple has expanded its Self Service Repair program to India, allowing customers to access genuine parts, tools, and manuals for device repairs.",
-      "url": "https://appleosophy.com/wire/ytg44h8/",
-      "image_url": null,
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8824
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146821622",
-      "published_at": "2026-12-17T19:01:42Z",
-      "source": "fiscal.ai",
-      "title": "John Newman Joins Board of Directors of First Responders Children's Foundation",
-      "summary": "John Newman, a Senior Vice President of Caterpillar Inc. and President & CEO of Progress Rail, has been appointed to the Board of Directors of the First Responders Children's Foundation.",
-      "url": "https://www.prnewswire.com/news-releases/first-responders-childrens-foundation-announces-three-new-members-to-their-distinguished-national-board-of-directors-302970947.html",
-      "image_url": null,
-      "raw_tickers": [
-        "CAT"
-      ],
-      "all_tickers": [
-        "CAT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CAT"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.9389
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146821616",
-      "published_at": "2026-12-17T19:01:34Z",
-      "source": "fiscal.ai",
-      "title": "Amazon Joins Voluntary AI Safety Agreement",
-      "summary": "Amazon has committed to a voluntary AI safety agreement with the U.S. government, pledging to implement internal controls and security testing for its AI models.",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70411124-jetzt-sind-es-acht-microsoft-und-amazon-schliessen-sich-trumps-ki-sicherheitspakt-an-049.htm",
-      "image_url": null,
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8987
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146821613",
-      "published_at": "2026-12-17T19:01:25Z",
-      "source": "fiscal.ai",
-      "title": "J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE)",
-      "summary": "J.P. Morgan Asset Management has launched the JPMorgan U.S. Analyst ETF (JUSE) on the Nasdaq exchange.",
-      "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html",
-      "image_url": null,
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "JPM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.914
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146568467",
-      "published_at": "2026-12-17T16:01:54Z",
-      "source": "fiscal.ai",
-      "title": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
-      "summary": "UPS has placed an order for 20 Boeing 777 and 777-8 freighters to expand its global cargo fleet.",
-      "url": "https://www.prnewswire.com/news-releases/ups-orders-20-boeing-777-and-777-8-freighters-302970891.html",
-      "image_url": null,
-      "raw_tickers": [
-        "BA"
-      ],
-      "all_tickers": [
-        "BA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BA"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9332
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146568452",
-      "published_at": "2026-12-17T16:01:39Z",
-      "source": "fiscal.ai",
-      "title": "JPMorgan Chase Increases Stake in Vistry Group",
-      "summary": "JPMorgan Chase & Co. disclosed an increase in its total interest in Vistry Group to 6.42% through a regulatory filing.",
-      "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9931182",
-      "image_url": null,
-      "raw_tickers": [
-        "JPM"
-      ],
-      "all_tickers": [
-        "JPM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "JPM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9414
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146568449",
-      "published_at": "2026-12-17T16:01:35Z",
-      "source": "fiscal.ai",
-      "title": "Amazon Opposes New York City Legislative Ordinance",
-      "summary": "Amazon is actively lobbying against proposed legislation in New York City, citing concerns over the ordinance's impact on its operations.",
-      "url": "https://www.prnewswire.com/news-releases/r-e-p-e-a-t----teamsters-to-rally-at-new-york-city-hall-ahead-of-delivery-protection-act-vote-302970150.html",
-      "image_url": null,
-      "raw_tickers": [
-        "AMZN"
-      ],
-      "all_tickers": [
-        "AMZN"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AMZN"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9436
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146568448",
-      "published_at": "2026-12-17T16:01:35Z",
-      "source": "fiscal.ai",
-      "title": "The Home Depot to Showcase Hubspace Smart Home and Outdoor Product Expansion",
-      "summary": "The Home Depot is set to present new advancements in its Hubspace smart home and outdoor product portfolio at an upcoming industry media event.",
-      "url": "https://www.einnews.com/pr_news/963021686/showstoppers-announces-4-power-session-briefings-before-press-event-at-ces-2027",
-      "image_url": null,
-      "raw_tickers": [
-        "HD"
-      ],
-      "all_tickers": [
-        "HD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "HD"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5635
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146456019",
-      "published_at": "2026-12-17T14:32:17Z",
-      "source": "fiscal.ai",
-      "title": "JPMorgan Adjusts Price Target on Bank of America to $56.50 From $59.50",
-      "summary": "JPMorgan has revised its price target for Bank of America Corporation, lowering it from $59.50 to $56.50.",
-      "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-bank-of-america-to-56-50-from-59-50-ce7850dddb8bf02c",
-      "image_url": null,
-      "raw_tickers": [
-        "BAC"
-      ],
-      "all_tickers": [
-        "BAC"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8878
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146456016",
-      "published_at": "2026-12-17T14:32:15Z",
-      "source": "fiscal.ai",
-      "title": "Argus Adjusts Pfizer Price Target to $34",
-      "summary": "Argus has lowered its price target for Pfizer Inc. from $40 to $34 while reaffirming its 'Buy' rating.",
-      "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-pfizer-to-34-from-40-ce7850ddd88ef123",
-      "image_url": null,
-      "raw_tickers": [
-        "PFE"
-      ],
-      "all_tickers": [
-        "PFE"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PFE"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.8779
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146454841",
-      "published_at": "2026-12-17T14:31:59Z",
-      "source": "fiscal.ai",
-      "title": "Goldman Sachs Initiates Coverage on RS Group with Buy Rating",
-      "summary": "Goldman Sachs has initiated research coverage on RS Group, assigning the stock a Buy rating.",
-      "url": "https://www.marketscreener.com/news/goldman-sachs-kicks-off-rs-group-coverage-with-buy-rating-ce7850ddd88dfe24",
-      "image_url": null,
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.8519
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146454826",
-      "published_at": "2026-12-17T14:31:50Z",
-      "source": "fiscal.ai",
-      "title": "Commerce Secretary Howard Lutnick to Testify on Nvidia Export Controls",
-      "summary": "Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee regarding Nvidia's export compliance and chip shipments.",
-      "url": "https://www.moomoo.com/news/post/1007910223/the-two-months-that-could-shape-jensen-huang-s-future",
-      "image_url": null,
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.9252
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146454813",
-      "published_at": "2026-12-17T14:31:38Z",
-      "source": "fiscal.ai",
-      "title": "Procter & Gamble Announces Donation to Feeding America",
-      "summary": "The Procter & Gamble Company has announced a donation to be distributed through the Feeding America network of partner food banks.",
-      "url": "https://www.prnewswire.com/news-releases/always-discreet-donates-more-than-437-000-bladder-leak-pads-to-feeding-america-helping-women-protect-the-moments-that-matter-this-holiday-season-302970078.html",
-      "image_url": null,
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.7098
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146454808",
-      "published_at": "2026-12-17T14:31:31Z",
-      "source": "fiscal.ai",
-      "title": "Microsoft and Bosch Expand Collaboration on AI-Powered Vehicle Cockpit",
-      "summary": "Microsoft and Bosch are expanding their partnership to integrate an AI-powered assistant into vehicle cockpits, leveraging Microsoft's cloud infrastructure and AI capabilities.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423431/0/en/from-voice-to-motion-bosch-and-microsoft-expand-collaboration-to-bring-ai-deeper-into-the-vehicle.html",
-      "image_url": null,
-      "raw_tickers": [
-        "MSFT"
-      ],
-      "all_tickers": [
-        "MSFT"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MSFT"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9131
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146384556",
-      "published_at": "2026-12-17T13:02:24Z",
-      "source": "fiscal.ai",
-      "title": "Reported Theft of NVIDIA Chips from Foxconn Subsidiary in Taiwan",
-      "summary": "NVIDIA chips were reportedly stolen from an Ingrasys facility, a subsidiary of Foxconn, in Taiwan.",
-      "url": "https://www.marketscreener.com/news/nvidia-chips-reportedly-stolen-from-foxconn-unit-in-taiwan-ce7850ddd980f62d",
-      "image_url": null,
-      "raw_tickers": [
-        "NVDA"
-      ],
-      "all_tickers": [
-        "NVDA"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9367
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146384533",
-      "published_at": "2026-12-17T13:02:10Z",
-      "source": "fiscal.ai",
-      "title": "Bank of America Cited in DOJ Debanking Investigation",
-      "summary": "Bank of America and several other major financial institutions were cited in a Department of Justice investigation regarding alleged politically motivated debanking practices.",
-      "url": "https://www.marketscreener.com/news/jpmorgan-capital-one-bank-of-america-wells-fargo-td-bank-cited-in-doj-debanking-investigation-ce7850dcd08ff524",
-      "image_url": null,
-      "raw_tickers": [
-        "BAC"
-      ],
-      "all_tickers": [
-        "BAC"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "BAC"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.4978
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146384512",
-      "published_at": "2026-12-17T13:02:01Z",
-      "source": "fiscal.ai",
-      "title": "Deutsche Bank Lowers Price Target on UnitedHealth Group to $415",
-      "summary": "Deutsche Bank has adjusted its price target for UnitedHealth Group, lowering it from $438 to $415 while maintaining a Hold rating.",
-      "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-price-target-on-unitedhealth-group-to-415-from-438-keeps-hold-rating-ce7850ddd980f725",
-      "image_url": null,
-      "raw_tickers": [
-        "UNH"
-      ],
-      "all_tickers": [
-        "UNH"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "UNH"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9067
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146383918",
-      "published_at": "2026-12-17T13:01:46Z",
-      "source": "fiscal.ai",
-      "title": "Canaccord Genuity Adjusts Alphabet Price Target to $400",
-      "summary": "Analyst firm Canaccord Genuity has lowered its price target for Alphabet Inc. from $450 to $400.",
-      "url": "https://www.marketscreener.com/news/canaccord-genuity-adjusts-alphabet-price-target-to-400-from-450-ce7850ddd98ff620",
-      "image_url": null,
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOGL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9214
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146368009",
-      "published_at": "2026-12-17T12:31:46Z",
-      "source": "fiscal.ai",
-      "title": "Piper Sandler Upgrades Procter & Gamble to Overweight",
-      "summary": "Piper Sandler has upgraded its rating for The Procter & Gamble Company to overweight, while simultaneously adjusting ratings for other consumer goods companies.",
-      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_a172fc84-12a0-471a-9335-411c3ff9b2c3",
-      "image_url": null,
-      "raw_tickers": [
-        "PG"
-      ],
-      "all_tickers": [
-        "PG"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "PG"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9521
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146367990",
-      "published_at": "2026-12-17T12:31:24Z",
-      "source": "fiscal.ai",
-      "title": "Researchers Identify New iOS Malware Targeting Keychain and Apple Notes",
-      "summary": "Cybersecurity firm ESET has discovered a new iOS malware family, DarkSwordBroker, designed to compromise keychain data and Apple Notes.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423302/0/en/ghostbroker-roots-android-devices-and-darkswordbroker-targets-ios-eset-research-discovers.html",
-      "image_url": null,
-      "raw_tickers": [
-        "AAPL"
-      ],
-      "all_tickers": [
-        "AAPL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "AAPL"
-      ],
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.77
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146342836",
-      "published_at": "2026-12-17T11:32:06Z",
-      "source": "fiscal.ai",
-      "title": "Goldman Sachs Downgrades Bright Horizons Family Solutions to Neutral",
-      "summary": "Goldman Sachs has downgraded its rating for Bright Horizons Family Solutions from Buy to Neutral, setting a price target of $53.",
-      "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-bright-horizons-family-solutions-to-neutral-from-buy-price-target-53-ce7850dcd080f027",
-      "image_url": null,
-      "raw_tickers": [
-        "GS"
-      ],
-      "all_tickers": [
-        "GS"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GS"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9394
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146342416",
-      "published_at": "2026-12-17T11:31:32Z",
-      "source": "fiscal.ai",
-      "title": "The Coca-Cola Company and Coca-Cola Europacific Partners Announce Proposed Bottling Rights Transition",
-      "summary": "The Coca-Cola Company and Coca-Cola Europacific Partners (CCEP) have signed a non-binding letter of intent to transition TCCC's bottling franchise rights for Finland and Denmark to CCEP.",
-      "url": "https://www.newswire.com/newsroom/en/food-and-beverage-products/coca-cola-europacific-partners-plc-proposed-denmark-and-finland-franchise-tran-1554944",
-      "image_url": null,
-      "raw_tickers": [
-        "KO"
-      ],
-      "all_tickers": [
-        "KO"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "KO"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9082
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146342408",
-      "published_at": "2026-12-17T11:31:23Z",
-      "source": "fiscal.ai",
-      "title": "McDonald's Named Brand of the Year at SMARTIES™ X Global 2026 Awards",
-      "summary": "McDonald's Corporation was recognized as the 'Brand of the Year' at the Marketing + Media Alliance (MMA) SMARTIES™ X Global 2026 Awards, receiving four Gold honors.",
-      "url": "https://themalaysianreserve.com/2026/12/17/marketing-media-alliance-mma-unveils-smarties-x-global-2026-winners-celebrating-marketing-excellence-and-business-impact/",
-      "image_url": null,
-      "raw_tickers": [
-        "MCD"
-      ],
-      "all_tickers": [
-        "MCD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MCD"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9256
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146342405",
-      "published_at": "2026-12-17T11:31:20Z",
-      "source": "fiscal.ai",
-      "title": "ExxonMobil and Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
-      "summary": "ExxonMobil has announced a final investment decision for the $13.85 billion Papua LNG project in Papua New Guinea, which is expected to begin production in 2031.",
-      "url": "https://www.marketscreener.com/news/exxonmobil-partners-reach-final-investment-decision-on-13-85-billion-papua-lng-project--ce7850dcd180f02d",
-      "image_url": null,
-      "raw_tickers": [
-        "XOM"
-      ],
-      "all_tickers": [
-        "XOM"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "XOM"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.6242
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146267834",
-      "published_at": "2026-12-17T08:02:14Z",
-      "source": "fiscal.ai",
-      "title": "Carvolix Advances DRY Pivotal Study of ARTUS® and Expands into Western Europe",
-      "summary": "Carvolix is accelerating the clinical development of its ARTUS® system in Europe, focusing on the DRY pivotal study to build clinical evidence for future partnerships.",
-      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_ae58ce2a-bb98-4a36-962b-7c8032621dcb",
-      "image_url": null,
-      "raw_tickers": [
-        "CVX"
-      ],
-      "all_tickers": [
-        "CVX"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "CVX"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.8432
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146239348",
-      "published_at": "2026-12-17T01:01:37Z",
-      "source": "fiscal.ai",
-      "title": "Analyst Stephan Lingnau Upgrades McDonald's Rating",
-      "summary": "Erste Group analyst Stephan Lingnau has upgraded the rating for McDonald's Corporation, reflecting a positive outlook on the stock.",
-      "url": "https://www.moomoo.com/ja/news/post/1007803454/erste-group-upgrades-mcdonald-s-mcdus-to-buy-rating",
-      "image_url": null,
-      "raw_tickers": [
-        "MCD"
-      ],
-      "all_tickers": [
-        "MCD"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "MCD"
-      ],
-      "sentiment": {
-        "label": "positive",
-        "score": 0.9535
-      },
-      "sentiment_model": "ProsusAI/finbert"
-    },
-    {
-      "id": "alpaca-146238796",
-      "published_at": "2026-12-17T00:01:30Z",
-      "source": "fiscal.ai",
-      "title": "Alphabet to Pay $1 Billion Fine Over AI Features in School Search Engine",
-      "summary": "Alphabet's Google has agreed to pay a $1 billion fine to the FTC and will offer a version of its school search engine without AI features following allegations of unauthorized data usage.",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/alphabet-aktie-wenig-bewegt-google-zahlt-rekordstrafe-wegen-ki-in-schul-suchmaschine-1036844680",
-      "image_url": null,
-      "raw_tickers": [
-        "GOOGL"
-      ],
-      "all_tickers": [
-        "GOOGL"
-      ],
-      "is_spam": false,
-      "tickers": [
-        "GOOGL"
-      ],
-      "sentiment": {
-        "label": "negative",
-        "score": 0.9089
       },
       "sentiment_model": "ProsusAI/finbert"
     }

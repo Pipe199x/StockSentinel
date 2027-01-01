@@ -120,6 +120,14 @@
       "n": 0,
       "fingerprint": "e6a1c2ee124cd6df41f0f38bb8274260a6e8e019419d0b70330de34d0471333a",
       "reveal_after": "2027-02-02"
+    },
+    {
+      "signal_date": "2026-12-31",
+      "seq": 1,
+      "committed_utc": "2027-01-01T08:51:30.999662+00:00",
+      "n": 0,
+      "fingerprint": "3dcfcf9b9c227c8e0f755e4e0bdceaf33f4b042b4a282c366185d4fb1a3a5e18",
+      "reveal_after": "2027-02-03"
     }
   ],
   "reveals": []
